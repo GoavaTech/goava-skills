@@ -1,0 +1,22 @@
+{
+  "name": "goava-ndi",
+  "version": "0.1.0",
+  "description": "Skills for SDAIA's National Data Index (NDI v2.0, November 2026): check a draft evidence file against its question and level, plan the evidence for target levels, and run an internal gap assessment over its maturity questions. Outputs are internal estimates, never NDI scores. Independent; not affiliated with SDAIA or NDMO.",
+  "author": {
+    "name": "Goava",
+    "url": "https://goava.sa"
+  },
+  "homepage": "https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "ndi",
+    "nudhee",
+    "sdaia",
+    "ndmo",
+    "data-governance",
+    "saudi-arabia",
+    "evidence",
+    "maturity-assessment"
+  ]
+}

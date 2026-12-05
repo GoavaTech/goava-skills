@@ -1,0 +1,43 @@
+goava-skills
+Copyright 2026 Goava (غوافا), https://goava.sa
+
+This product includes content written by Goava.
+
+LICENSING
+---------
+Everything in this repository (SKILL.md files, reference files, evaluation
+cases, documentation, manifests and icons) is licensed under the Creative
+Commons Attribution 4.0 International licence (CC BY 4.0); see LICENSE. Reuse
+must credit Goava as set out there. The repository contains no code.
+
+MATERIAL EXCLUDED FROM THE LICENCE
+------------------------------------
+Goava grants no rights in the following, which belong to their owners:
+
+1. Material of the Saudi Data and AI Authority (SDAIA) and the National Data
+   Management Office (NDMO), including the National Data Index (NDI), the
+   Data Management and Personal Data Protection Standards, the NDI platform
+   user guide, and SDAIA's guidelines, templates and forms. This repository
+   summarises and cites that material. It reproduces only identifiers (such
+   as DG.MQ.1 or DG.1.1), counts, level names, page numbers, single terms and
+   short quotations with their source, to refer the reader to the original.
+   It does not restate the NDI's acceptance evidence or acceptance criteria;
+   the skills ask users to read those from their own copy of the NDI. Read
+   and use the original documents under SDAIA's own terms.
+
+2. Laws and regulations, including the Personal Data Protection Law, its
+   Implementing Regulation, the Regulation on Personal Data Transfer outside
+   the Kingdom and any draft amendments. Article numbers and short quotations
+   are given for reference only. Consult the official texts.
+
+3. Names and marks. "Goava" and «غوافا» are Goava's names. SDAIA, NDMO,
+   «سدايا», «نضيء», "National Data Index" and the names of national platforms
+   belong to their owners. The licence grants no trademark right.
+
+INDEPENDENCE
+------------
+This repository is independent. It is not affiliated with, endorsed,
+sponsored or approved by SDAIA, NDMO or any government entity, and it is not
+an official tool. Its outputs are drafts for review by a qualified person.
+They are not legal advice, not SDAIA's position, not an NDI score or result,
+and not a determination of compliance with any law.
