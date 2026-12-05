@@ -1,0 +1,31 @@
+# Contributing
+
+Thank you for helping. Corrections from practitioners are the most valuable contribution: a wrong page number, a misread criterion, a rule that changed.
+
+## Before you open a pull request
+
+1. **Open an issue first** for anything larger than a typo, and say which source (document, version, page or article) supports the change.
+2. **Summarise, do not copy.** From SDAIA's documents copy only identifiers, counts, level names, page numbers, single terms and short quotations with their source. Never restate the NDI's acceptance evidence or criteria item by item, or rebuild its templates: a level summary is one or two sentences of themes. Laws and regulations: cite the article and paraphrase; keep quotations short.
+3. **Cite everything.** Every requirement in a reference file carries its question ID, specification ID or article, and the page.
+4. **Markdown only.** No scripts, hooks, servers or instructions to fetch URLs (see [SECURITY.md](SECURITY.md)).
+5. **Language.** British English; formal Modern Standard Arabic. Arabic NDI terms come only from SDAIA's Arabic edition, never from your own translation.
+6. **No promotion.** No product claims, prices, customer or partner names.
+
+## Keeping copies in step
+
+Each skill must work on its own (for example when uploaded to Claude.ai as a zip), so some reference files are copied into several skills. When you change one, change every copy:
+
+| File | Copies in |
+|---|---|
+| `references/questions-*.md` (14 files), `index-method.md`, `evidence-rules.md`, `terms-ar.md` | all three `goava-ndi` skills |
+| `references/pdpl-basics.md`, `references/pending-draft-2026.md` | all three `goava-pdpl` skills |
+| `LICENSE`, `NOTICE` | the repository root and both plugin folders |
+
+## When a source changes
+
+- Update the reference files, the `sources` and `last_verified` metadata of each affected skill, the README's sources table and CHANGELOG.md.
+- Add or update evaluation cases in `evals/` that would catch the old answer.
+
+## Licence of contributions
+
+By contributing you agree that your contribution is licensed under CC BY 4.0, as described in [LICENSE](LICENSE) and [NOTICE](NOTICE). Code contributions are not accepted (see [SECURITY.md](SECURITY.md)).

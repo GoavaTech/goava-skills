@@ -1,0 +1,153 @@
+# Arabic NDI terms
+
+Sources: SDAIA, «المؤشر الوطني للبيانات», version 2.0, November 2026, Arabic edition (pages given where known), and its v1.1 Arabic edition (November 2024) for terms v2.0 left unchanged. Single terms only, copied so that answers in Arabic use SDAIA's own wording.
+
+Use these terms as written; do not translate NDI terms yourself. If a term you need is not here, write the English term in brackets after your Arabic sentence and say that the official Arabic term was not checked.
+
+## The index
+
+| English | Arabic |
+|---|---|
+| National Data Index (NDI) | المؤشر الوطني للبيانات «نضيء» |
+| Saudi Data and AI Authority (SDAIA) | الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) |
+| National Data Management Office (NDMO) | مكتب إدارة البيانات الوطنية |
+| National Data Governance Platform | منصة حوكمة البيانات الوطنية |
+| DM Practices Maturity Assessment | قياس نضج تطبيق الممارسات في إدارة البيانات (short: قياس النضج) |
+| Operational Excellence (OE) | التميز التشغيلي |
+| Compliance Status Report | تقرير حالة الامتثال |
+| compliance status | حالة الامتثال |
+| Compliant / Non-Compliant | ممتثلة / غير ممتثلة |
+| consolidated score | النتيجة الموحدة |
+| maturity assessment form | نموذج قياس النضج |
+| question; maturity questions | سؤال؛ أسئلة النضج |
+| domain; DM domains | مجال؛ مجالات إدارة البيانات |
+| specification; related specifications | مواصفة؛ المواصفات ذات العلاقة |
+| regulatory requirements issued by SDAIA | المتطلبات التنظيمية الصادرة عن سدايا |
+| supporting evidence | الأدلة الداعمة |
+| acceptance evidence | أدلة القبول |
+| acceptance criteria | معايير القبول |
+| Approval Mechanism for Supporting Documents/Evidence | آلية اعتماد الوثائق/الأدلة الداعمة |
+| approved authority matrix | مصفوفة الصلاحيات المعتمدة |
+| authority holder | صاحب الصلاحية |
+| on-site assessments by specialised audit teams | الزيارات الميدانية لفرق التدقيق المتخصصة |
+| Data Management and PDP Standards | ضوابط ومواصفات إدارة البيانات الوطنية وحوكمتها وحماية البيانات الشخصية |
+| Key Performance Indicators (KPIs) | مؤشرات الأداء الرئيسية (KPIs) |
+| continuous improvement | التحسين المستمر |
+| entity; government entity | الجهة؛ الجهة الحكومية |
+
+## The 14 domains (v2.0 scope figure, AR p. 8)
+
+| Code | English | Arabic |
+|---|---|---|
+| DG | Data Governance | حوكمة البيانات |
+| MCM | Metadata and Data Catalog | البيانات الوصفية ودليل البيانات |
+| DQ | Data Quality | جودة البيانات |
+| DO | Data Storage & Operations | تخزين وتشغيل البيانات |
+| DCM | Document and Content Management | إدارة المحتوى والوثائق |
+| DAM | Data Architecture and Modelling | النمذجة وهيكلة البيانات |
+| DSI | Data Sharing & Interoperability | تكامل البيانات ومشاركتها |
+| RMD | Reference and Master Data Management | إدارة البيانات المرجعية والرئيسية |
+| BIA | Business Intelligence and Analytics | ذكاء الأعمال والتحليلات |
+| DVR | Data Value Realization | تحقيق القيمة من البيانات |
+| OD | Open Data | البيانات المفتوحة |
+| FOI | Freedom of Information | حرية المعلومات |
+| DC | Data Classification | تصنيف البيانات |
+| PDP | Personal Data Protection | حماية البيانات الشخصية |
+
+## Maturity levels (AR p. 15)
+
+| Level | English | Arabic |
+|---|---|---|
+| 0 | Absence of Capabilities | غياب القدرات |
+| 1 | Establishing | البناء |
+| 2 | Defined | التعريف |
+| 3 | Activated | التفعيل |
+| 4 | Managed | التمكن |
+| 5 | Pioneer | الريادة |
+
+Write a level as «المستوى 2: التعريف» or «مستوى 2: التعريف». In Arabic «التعريف» is both level 2 and level 1's coverage label, so name the level number too.
+
+## Roles and documents often needed
+
+| English | Arabic |
+|---|---|
+| Data Management Office | مكتب إدارة البيانات |
+| Data Management and Governance Committee | لجنة إدارة البيانات وحوكمتها |
+| Data Governance Officer; Data Management Officer | مسؤول حوكمة البيانات؛ مسؤول إدارة البيانات |
+| Data Quality Officer | مسؤول جودة البيانات |
+| Data Analytics Officer | مسؤول تحليل البيانات |
+| Compliance Officer | مسؤول الامتثال |
+| Personal Data Protection (PDP) Officer | مسؤول حماية البيانات الشخصية |
+| data owners | ملاك البيانات |
+| DM guiding principles | المبادئ التوجيهية لإدارة البيانات |
+| Data Strategy Approval Decision | قرار اعتماد استراتيجية البيانات |
+| DM & PDP implementation plan | خطة العمل التنفيذية لإدارة البيانات وحماية البيانات الشخصية |
+| Gap Analysis document | وثيقة تحليل الفجوات |
+| Compliance Monitoring Report | تقرير مراقبة / متابعة الامتثال |
+| National Register of Data Quality Challenges | السجل الوطني لحصر تحديات جودة البيانات |
+| Data Classification Policy | سياسة تصنيف البيانات |
+| Public; Restricted; Secret; Top Secret | عام؛ مقيد؛ سري؛ سري للغاية |
+| the Personal Data Protection Law and its Regulations | نظام حماية البيانات الشخصية ولوائحه |
+| data subject rights | حقوق صاحب البيانات |
+| privacy notice | إشعارات الخصوصية |
+
+## Platform roles (source: SDAIA's NDI platform user guide v1.0, February 2024, p. 6 — not the NDI document)
+
+| English (Goava's rendering) | Arabic |
+|---|---|
+| entity data entry user | مدخل بيانات الجهة |
+| entity auditor | مدقق الجهة |
+| entity approver | معتمد الجهة |
+| national single sign-on (Nafath) | النفاذ الوطني الموحد |
+
+## Fixed Arabic lines for outputs
+
+The NDI terms in these lines come from the tables above; the rest is Goava's formal Arabic for the skills' own labels.
+
+**Every skill**
+- Disclaimer: «مسودة للمراجعة من قِبل شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.»
+- Footer: «تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills»
+- Not checked against the full criteria: «لم يُجرَ التحقق مقابل معايير القبول الكاملة في المؤشر: لم تُرفق صفحات الملحق الثاني الرسمية.»
+- Declining a score: «لا يصدر الدرجة أو المستوى أو حالة الامتثال إلا تقييم سدايا، القائم على تدقيق الأدلة الداعمة والزيارات الميدانية لفرق التدقيق المتخصصة.»
+
+**ndi-evidence-check**
+| English | Arabic |
+|---|---|
+| NDI evidence check | مراجعة دليل داعم للمؤشر الوطني للبيانات |
+| Internal review of this evidence item — not an NDI score, result or acceptance decision. | مراجعة داخلية لهذا الدليل — ليست درجة أو نتيجة في المؤشر الوطني للبيانات ولا قراراً بقبول الدليل. |
+| Document · Proposed file name · Related specification · Changed in v2.0 · Criteria read from | الوثيقة · اسم الملف المقترح · المواصفات ذات العلاقة · تغيّر في الإصدار 2.0 · مصدر معايير القبول |
+| Verdict for this evidence item | الحكم على هذا الدليل |
+| Ready to upload (internal review) | جاهز للرفع (مراجعة داخلية) |
+| Fix before upload | يحتاج إلى تصحيح قبل الرفع |
+| Not usable for this level | لا يصلح لهذا المستوى |
+| Cannot judge yet | لا يمكن الحكم بعد |
+| File and submission checks | فحص الملف وقواعد الرفع |
+| Acceptance criteria | معايير القبول |
+| Check · Result · Note · Rule | الفحص · النتيجة · ملاحظة · القاعدة |
+| Met · Partly met · Not met · Cannot determine | مستوفى · مستوفى جزئياً · غير مستوفى · يتعذر التحديد |
+| Fixes, in order | التصحيحات المطلوبة بحسب الأولوية |
+| Lower levels | المستويات الأدنى |
+| Questions for you | أسئلة لكم |
+
+**ndi-evidence-plan**
+| English | Arabic |
+|---|---|
+| NDI evidence plan | خطة الأدلة الداعمة للمؤشر الوطني للبيانات |
+| Working plan — not an NDI score or a guarantee of acceptance. | خطة عمل — ليست درجة في المؤشر الوطني للبيانات ولا ضماناً لقبول الأدلة. |
+| Not based on the full NDI criteria: the official Appendix I pages were not provided. | لم تُبنَ الخطة على قائمة الأدلة الكاملة في المؤشر: لم تُرفق صفحات الملحق الأول الرسمية. |
+| Closing date · Evidence items read from · Assumptions | موعد إغلاق فترة التعبئة · مصدر قائمة الأدلة · الافتراضات |
+| Summary · Evidence register · Milestones · Decisions for you | الملخص · سجل الأدلة الداعمة · المراحل الرئيسية · قرارات مطلوبة منكم |
+| Owner · Approver · Depends on · Draft due · Approval due · Upload due · Status | المسؤول · جهة الاعتماد · يعتمد على · موعد المسودة · موعد الاعتماد · موعد الرفع · الحالة |
+| Not started · Drafting · In review · Awaiting approval · Approved · Uploaded · Returned by auditor | لم يبدأ · قيد الإعداد · قيد المراجعة · بانتظار الاعتماد · معتمد · مرفوع · أعاده مدقق الجهة |
+
+**ndi-gap-assessment**
+| English | Arabic |
+|---|---|
+| NDI gap assessment | تحليل الفجوات للمؤشر الوطني للبيانات |
+| Internal estimate — not an NDI score or result. | تقدير داخلي — ليس درجة أو نتيجة في المؤشر الوطني للبيانات. |
+| Question estimates · Estimated level · Confidence · What the next level needs | تقدير أسئلة النضج · المستوى المقدَّر · درجة الثقة · متطلبات المستوى التالي |
+| Summary (counts only) | الملخص (أعداد فقط) |
+| Specification gaps by priority | فجوات المواصفات بحسب الأولوية |
+| Gap register · Roadmap (suggested) · What could change this estimate | سجل الفجوات · خارطة الطريق (مقترحة) · ما قد يغيّر هذا التقدير |
+| Seen · Stated · Partial · Missing · Unknown | اطُّلع عليه · مُفاد به · جزئي · غير موجود · غير معروف |
+| High · Medium · Low | عالية · متوسطة · منخفضة |
