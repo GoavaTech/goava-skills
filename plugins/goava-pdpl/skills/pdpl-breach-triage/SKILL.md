@@ -1,6 +1,6 @@
 ---
 name: pdpl-breach-triage
-description: Only for personal data under Saudi Arabia's Personal Data Protection Law (PDPL): a controller subject to it, or data subjects in Saudi Arabia. Not for the GDPR, UAE law or any other country's law, and not for National Data Index (NDI) questions. Triages a personal data breach: establishes the facts and when the controller became aware, applies the harm test in Implementing Regulation Art. 24, computes the 72-hour deadline for notifying SDAIA, decides whether data subjects must be told, and drafts the SDAIA notice, a data-subject notice in Arabic and English, and an incident record. Lists missing facts and never concludes that no notice is needed without reasoning and qualified review. Use when a breach, leak, ransomware attack, lost device, misdirected email or unauthorised access affects such data. Arabic triggers, in a Saudi PDPL context only: تسرب البيانات الشخصية، تسرب بيانات، تسريب بيانات، اختراق، انتهاك، الإشعار عن التسرب.
+description: Only for personal data under Saudi Arabia's Personal Data Protection Law (PDPL): a controller subject to it, or data subjects in Saudi Arabia. Not for the GDPR, UAE law or other countries' laws, nor National Data Index (NDI) questions. Triages a personal data breach: establishes the facts and when the controller became aware; applies the harm test (Implementing Regulation Art. 24), computes the 72-hour deadline for notifying SDAIA, decides whether data subjects must be told, and drafts the SDAIA and data-subject notices (Arabic and English) and an incident record. Lists missing facts; never rules out notice without reasons and qualified review. Use for a breach, leak, ransomware, lost device, misdirected email or unauthorised access affecting such data. Arabic triggers, in a Saudi PDPL context only: تسرب البيانات الشخصية، تسرب بيانات، تسريب بيانات، اختراق البيانات الشخصية، انتهاك الخصوصية، الإشعار عن التسرب.
 license: CC-BY-4.0
 metadata:
   version: "0.1.0"
@@ -112,7 +112,7 @@ Maintained by Goava (غوافا) — https://goava.sa/?utm_source=claude&utm_med
 For Arabic output, use the same structure with Arabic headings, and end with:
 
 ```markdown
-> مسودة للمراجعة من قِبل شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.
+> مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.
 
 تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills
 ```

@@ -76,12 +76,12 @@ Use these exact Arabic strings for headings, labels and verdict words in Arabic 
 
 | English | Arabic |
 |---|---|
-| Disclaimer line | > مسودة للمراجعة من قِبل شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما. |
+| Disclaimer line | > مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما. |
 | Footer line (deliverables and refusals only) | تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills |
 | Pending draft (not in force) | مسودة تعديلات قيد الدراسة (غير نافذة) |
 | Status: Draft | الحالة: مسودة |
-| Draft for qualified review | مسودة للمراجعة من شخص مؤهل |
-| Gaps | الثغرات |
+| Draft for qualified review | مسودة تتطلب مراجعة شخص مؤهل |
+| Gaps | الفجوات |
 | Open points and missing facts | نقاط مفتوحة ووقائع ناقصة |
 | Unknown: ask … | غير معروف: يُستوضح من … |
 | Yes / No / Unknown | نعم / لا / غير معروف |
@@ -110,7 +110,7 @@ Use these exact Arabic strings for headings, labels and verdict words in Arabic 
 
 | English | Arabic |
 |---|---|
-| Breach triage | فرز حادثة تسرب البيانات الشخصية |
+| Breach triage | التقييم الأولي لحادثة تسرب البيانات الشخصية |
 | Deadline | المهلة |
 | Immediate actions | الإجراءات العاجلة |
 | Facts established / missing | الوقائع الثابتة والناقصة |
@@ -132,7 +132,7 @@ Use these exact Arabic strings for headings, labels and verdict words in Arabic 
 | Risk register (suggested method, not prescribed by the Law or SDAIA) | سجل المخاطر (منهجية مقترحة، وليست مقررة في النظام أو من سدايا) |
 | Likelihood: Rare / Unlikely / Possible / Likely / Almost certain | الاحتمالية: نادر / غير مرجح / ممكن / مرجح / شبه مؤكد |
 | Impact: Minimal / Limited / Significant / Severe / Critical | الأثر: طفيف / محدود / ملموس / جسيم / حرج |
-| Bands: Low / Medium / High / Very high | الدرجات: منخفض / متوسط / مرتفع / مرتفع جداً |
+| Bands: Low / Medium / High / Very high | مستوى الخطورة: منخفض / متوسط / مرتفع / مرتفع جداً |
 | Measures | التدابير |
 | Residual risk | المخاطر المتبقية |
 | Related assessments | التقويمات ذات الصلة |

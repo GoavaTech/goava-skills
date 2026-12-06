@@ -66,7 +66,7 @@ Any agent that reads the Agent Skills format can use the folders under `plugins/
 
 ## What version 0.1.0 contains
 
-Six skills in two plugins, their reference files, evaluation cases (`evals/`) and documentation. All Markdown and JSON, plus a PNG icon per plugin; no code. Version 0.1.0 is unreleased.
+Six skills in two plugins, their reference files, evaluation cases (`evals/`) and documentation. All Markdown and JSON, plus a PNG icon per plugin; no code.
 
 ## Sources and versions
 
