@@ -1,5 +1,5 @@
 {
-  "name": "goava-pdpl",
+  "name": "pdpl",
   "version": "0.1.0",
   "description": "Agent Skills for the Saudi Personal Data Protection Law (PDPL): records of processing, breach triage with the 72-hour clock, and data protection impact assessments. Drafts for review by a qualified person; not legal advice; independent of SDAIA.",
   "author": {

@@ -1,5 +1,5 @@
 {
-  "name": "goava-ndi",
+  "name": "ndi",
   "version": "0.1.0",
   "description": "Skills for SDAIA's National Data Index (NDI v2.0, November 2026): check a draft evidence file against its question and level, plan the evidence for target levels, and run an internal gap assessment over its maturity questions. Outputs are internal estimates, never NDI scores. Independent; not affiliated with SDAIA or NDMO.",
   "author": {

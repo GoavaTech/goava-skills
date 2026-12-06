@@ -17,22 +17,22 @@ The skills follow the open [Agent Skills](https://agentskills.io) format: each i
 
 | Plugin | Skill | What it does |
 |---|---|---|
-| `goava-ndi` | [`ndi-evidence-check`](plugins/goava-ndi/skills/ndi-evidence-check/SKILL.md) | Reviews a draft evidence document against the acceptance criteria for its maturity question and level, read from your copy of the NDI, and against the submission rules (approval under the authority matrix, current version, naming, formats, size). Lists what is missing; the verdict is about that evidence item only. |
-| `goava-ndi` | [`ndi-evidence-plan`](plugins/goava-ndi/skills/ndi-evidence-plan/SKILL.md) | For each question and target level: the cumulative evidence list (read from your copy of the NDI), related specifications, file names, owners, approvers and a deadline plan worked back from the filling window's close. |
-| `goava-ndi` | [`ndi-gap-assessment`](plugins/goava-ndi/skills/ndi-gap-assessment/SKILL.md) | Interviews you domain by domain, estimates the level of each question, lists specification gaps by priority, and outputs a gap register and roadmap. Results are internal estimates per question with counts only: no score, percentage or band. |
-| `goava-pdpl` | [`pdpl-records-of-processing`](plugins/goava-pdpl/skills/pdpl-records-of-processing/SKILL.md) | Interviews you about a processing activity and produces record-of-processing (RoPA) entries with the fields the Implementing Regulation requires. |
-| `goava-pdpl` | [`pdpl-breach-triage`](plugins/goava-pdpl/skills/pdpl-breach-triage/SKILL.md) | Triages a personal data breach: harm test, the 72-hour clock, draft notices to SDAIA and to data subjects, and an incident record. |
-| `goava-pdpl` | [`pdpl-impact-assessment`](plugins/goava-pdpl/skills/pdpl-impact-assessment/SKILL.md) | Screens whether an impact assessment (DPIA) is required, then drafts one with the required minimum elements and a risk register. |
+| `ndi` | [`ndi-evidence-check`](plugins/ndi/skills/ndi-evidence-check/SKILL.md) | Reviews a draft evidence document against the acceptance criteria for its maturity question and level, read from your copy of the NDI, and against the submission rules (approval under the authority matrix, current version, naming, formats, size). Lists what is missing; the verdict is about that evidence item only. |
+| `ndi` | [`ndi-evidence-plan`](plugins/ndi/skills/ndi-evidence-plan/SKILL.md) | For each question and target level: the cumulative evidence list (read from your copy of the NDI), related specifications, file names, owners, approvers and a deadline plan worked back from the filling window's close. |
+| `ndi` | [`ndi-gap-assessment`](plugins/ndi/skills/ndi-gap-assessment/SKILL.md) | Interviews you domain by domain, estimates the level of each question, lists specification gaps by priority, and outputs a gap register and roadmap. Results are internal estimates per question with counts only: no score, percentage or band. |
+| `pdpl` | [`pdpl-records-of-processing`](plugins/pdpl/skills/pdpl-records-of-processing/SKILL.md) | Interviews you about a processing activity and produces record-of-processing (RoPA) entries with the fields the Implementing Regulation requires. |
+| `pdpl` | [`pdpl-breach-triage`](plugins/pdpl/skills/pdpl-breach-triage/SKILL.md) | Triages a personal data breach: harm test, the 72-hour clock, draft notices to SDAIA and to data subjects, and an incident record. |
+| `pdpl` | [`pdpl-impact-assessment`](plugins/pdpl/skills/pdpl-impact-assessment/SKILL.md) | Screens whether an impact assessment (DPIA) is required, then drafts one with the required minimum elements and a risk register. |
 
 ## Example prompts
 
-**NDI (`goava-ndi`)**
+**NDI (`ndi`)**
 - "I've attached our draft Data Management Policy and the NDI v2.0 PDF. Is the policy ready to upload as evidence for DG.MQ.2 Level 2? What is missing?"
 - «راجع قرار تشكيل مكتب إدارة البيانات المرفق كدليل للسؤال DG.MQ.3 المستوى الأول، وما الذي ينقصه قبل الرفع؟»
 - "Plan the evidence for Data Quality (DQ.MQ.1 to DQ.MQ.4) at Level 3. The NDI PDF is attached and the filling window closes on 15 March 2027. Give owners, file names and deadlines."
 - "Run an NDI self-assessment for the Data Governance and Personal Data Protection domains and give me a gap register and a 12-month roadmap." (This starts an interview: the skill asks about each question before it estimates anything.)
 
-**PDPL (`goava-pdpl`)**
+**PDPL (`pdpl`)**
 - "Help me write the record of processing for our payroll activity. We use an outsourced payroll provider in Bahrain."
 - «اكتشفنا صباح اليوم أن ملف إكسل يحتوي على أسماء وأرقام هويات 3,000 عميل أُرسل بالخطأ إلى جهة خارجية. ما الخطوات والمدد؟ وجهّز مسودة الإشعار لسدايا.»
 - "We are launching CCTV with facial recognition at our branches. Do we need an impact assessment under the PDPL? If so, draft it with a risk register."
@@ -46,16 +46,16 @@ The repository is a [Claude Code plugin marketplace](https://docs.claude.com/en/
 
 ```
 /plugin marketplace add GoavaTech/goava-skills
-/plugin install goava-ndi@goava-skills
-/plugin install goava-pdpl@goava-skills
+/plugin install ndi@goava-skills
+/plugin install pdpl@goava-skills
 ```
 
-From a terminal: `claude plugin marketplace add GoavaTech/goava-skills`, then `claude plugin install goava-ndi@goava-skills` and `claude plugin install goava-pdpl@goava-skills`.
+From a terminal: `claude plugin marketplace add GoavaTech/goava-skills`, then `claude plugin install ndi@goava-skills` and `claude plugin install pdpl@goava-skills`.
 
 ### Claude.ai and Claude Desktop (upload a skill)
 
 1. Download or clone this repository.
-2. Zip **one skill folder**, for example `plugins/goava-ndi/skills/ndi-evidence-check`, so that the zip contains the folder `ndi-evidence-check` with `SKILL.md` inside it.
+2. Zip **one skill folder**, for example `plugins/ndi/skills/ndi-evidence-check`, so that the zip contains the folder `ndi-evidence-check` with `SKILL.md` inside it.
 3. In Claude, open **Settings**, then **Capabilities**, and make sure code execution and skills are turned on.
 4. In the **Skills** section, choose **Upload skill** and select the zip.
 5. Repeat for each skill you want. Each skill folder is self-contained and carries its licence line; the plugin folders also hold a copy of `LICENSE` and `NOTICE`.
