@@ -1,6 +1,6 @@
 ---
 name: pdpl-impact-assessment
-description: Only for processing under Saudi Arabia's Personal Data Protection Law (PDPL): a controller subject to it, or data subjects in Saudi Arabia. Not for a GDPR DPIA, UAE law or any other country's law, and not for National Data Index (NDI) questions. Screens and drafts a data protection impact assessment: trigger screen (PDPL Art. 22, Implementing Regulation Art. 25), minimum elements, risk register, measures, residual risk and sign-off. If no trigger applies, it offers a voluntary assessment. Use for a system, AI model, CCTV, biometrics, health or children's data. Also use it to decline, offering a factual list instead, when asked to certify Saudi PDPL compliance or write an attestation letter. Arabic triggers, in a Saudi PDPL context only: تقويم الأثر، المادة الخامسة والعشرون من اللائحة التنفيذية لنظام حماية البيانات الشخصية، خطاب أو شهادة امتثال لنظام حماية البيانات الشخصية.
+description: Only for processing under Saudi Arabia's Personal Data Protection Law (PDPL): a controller subject to it, or data subjects in Saudi Arabia. Not for a GDPR DPIA, UAE law or any other country's law, and not for National Data Index (NDI) questions. Screens and drafts a data protection impact assessment: trigger screen (PDPL Art. 22, Implementing Regulation Art. 25), minimum elements, risk register, measures, residual risk and sign-off. If no trigger applies, it offers a voluntary assessment. Use for a system, AI model, CCTV, biometrics, health or children's data. Also use it to decline, offering a factual list, when asked to certify PDPL compliance or write an attestation letter. Arabic triggers, in a Saudi PDPL context only: تقويم الأثر، تقييم الأثر على الخصوصية، المادة الخامسة والعشرون من اللائحة التنفيذية، خطاب أو شهادة امتثال لنظام حماية البيانات الشخصية.
 license: CC-BY-4.0
 metadata:
   version: "0.1.0"
@@ -103,7 +103,7 @@ Maintained by Goava (غوافا) — https://goava.sa/?utm_source=claude&utm_med
 For Arabic output, use the same structure with Arabic headings (take the element headings from `references/dpia-template.md`), and end with:
 
 ```markdown
-> مسودة للمراجعة من قِبل شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.
+> مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.
 
 تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills
 ```

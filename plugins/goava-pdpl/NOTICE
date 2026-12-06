@@ -7,8 +7,17 @@ LICENSING
 ---------
 Everything in this repository (SKILL.md files, reference files, evaluation
 cases, documentation, manifests and icons) is licensed under the Creative
-Commons Attribution 4.0 International licence (CC BY 4.0); see LICENSE. Reuse
-must credit Goava as set out there. The repository contains no code.
+Commons Attribution 4.0 International licence (CC BY 4.0); see LICENSE. The
+repository contains no code.
+
+Reuse must credit Goava. Please use this wording:
+
+  "Based on goava-skills by Goava (https://goava.sa), licensed under CC BY 4.0
+   (https://creativecommons.org/licenses/by/4.0/). Changes were made."
+  (Leave out "Changes were made." if you made none.)
+
+Request (not a condition of the licence): please keep this NOTICE file with
+any copy, because it explains which material is not licensed by Goava.
 
 MATERIAL EXCLUDED FROM THE LICENCE
 ------------------------------------

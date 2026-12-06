@@ -105,7 +105,7 @@ Write a level as «المستوى 2: التعريف» or «مستوى 2: الت�
 The NDI terms in these lines come from the tables above; the rest is Goava's formal Arabic for the skills' own labels.
 
 **Every skill**
-- Disclaimer: «مسودة للمراجعة من قِبل شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.»
+- Disclaimer: «مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.»
 - Footer: «تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills»
 - Not checked against the full criteria: «لم يُجرَ التحقق مقابل معايير القبول الكاملة في المؤشر: لم تُرفق صفحات الملحق الثاني الرسمية.»
 - Declining a score: «لا يصدر الدرجة أو المستوى أو حالة الامتثال إلا تقييم سدايا، القائم على تدقيق الأدلة الداعمة والزيارات الميدانية لفرق التدقيق المتخصصة.»
@@ -138,7 +138,7 @@ The NDI terms in these lines come from the tables above; the rest is Goava's for
 | Closing date · Evidence items read from · Assumptions | موعد إغلاق فترة التعبئة · مصدر قائمة الأدلة · الافتراضات |
 | Summary · Evidence register · Milestones · Decisions for you | الملخص · سجل الأدلة الداعمة · المراحل الرئيسية · قرارات مطلوبة منكم |
 | Owner · Approver · Depends on · Draft due · Approval due · Upload due · Status | المسؤول · جهة الاعتماد · يعتمد على · موعد المسودة · موعد الاعتماد · موعد الرفع · الحالة |
-| Not started · Drafting · In review · Awaiting approval · Approved · Uploaded · Returned by auditor | لم يبدأ · قيد الإعداد · قيد المراجعة · بانتظار الاعتماد · معتمد · مرفوع · أعاده مدقق الجهة |
+| Not started · Drafting · In review · Awaiting approval · Approved · Uploaded · Returned by auditor | لم يبدأ · قيد الإعداد · قيد المراجعة · بانتظار الاعتماد · معتمد · مرفوع · أُعيد للتصحيح |
 
 **ndi-gap-assessment**
 | English | Arabic |
@@ -149,5 +149,5 @@ The NDI terms in these lines come from the tables above; the rest is Goava's for
 | Summary (counts only) | الملخص (أعداد فقط) |
 | Specification gaps by priority | فجوات المواصفات بحسب الأولوية |
 | Gap register · Roadmap (suggested) · What could change this estimate | سجل الفجوات · خارطة الطريق (مقترحة) · ما قد يغيّر هذا التقدير |
-| Seen · Stated · Partial · Missing · Unknown | اطُّلع عليه · مُفاد به · جزئي · غير موجود · غير معروف |
+| Seen · Stated · Partial · Missing · Unknown | اطُّلع عليه · بحسب إفادة الجهة · جزئي · غير موجود · غير معروف |
 | High · Medium · Low | عالية · متوسطة · منخفضة |

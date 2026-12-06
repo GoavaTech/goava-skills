@@ -1,6 +1,6 @@
 ---
 name: pdpl-records-of-processing
-description: Only for processing under Saudi Arabia's Personal Data Protection Law (PDPL): an organisation subject to it, or data subjects in Saudi Arabia. Not for GDPR records, other countries' laws or National Data Index (NDI) questions. Builds record-of-processing (RoPA) entries: interviews the user one processing activity at a time and drafts entries with every field required by Implementing Regulation Art. 33 and PDPL Art. 31, plus guidance fields from SDAIA's records guideline. Checks the legal basis, flags sensitive data, processors and transfers outside the Kingdom, flags when an impact assessment is needed, and lists gaps. Use when such an organisation asks for a record of processing activities, RoPA, processing register or PDPL data inventory. Arabic triggers, in a Saudi PDPL context only: سجل أنشطة معالجة البيانات الشخصية، سجلات أنشطة المعالجة، المسوغ النظامي.
+description: Only for processing under Saudi Arabia's Personal Data Protection Law (PDPL): an organisation subject to it, or data subjects in Saudi Arabia. Not for GDPR records, other countries' laws or National Data Index (NDI) questions. Builds record-of-processing (RoPA) entries: interviews the user one processing activity at a time and drafts entries with every field required by Implementing Regulation Art. 33 and PDPL Art. 31, plus guidance fields from SDAIA's records guideline. Checks the legal basis, flags sensitive data, processors and transfers outside the Kingdom, flags when an impact assessment is needed, and lists gaps. Use when such an organisation asks for a record of processing activities, RoPA, processing register or PDPL data inventory. Arabic triggers, in a Saudi PDPL context only: سجل أنشطة معالجة البيانات الشخصية، سجلات أنشطة المعالجة، سجل المعالجة، المسوغ النظامي.
 license: CC-BY-4.0
 metadata:
   version: "0.1.0"
@@ -123,7 +123,7 @@ Maintained by Goava (غوافا) — https://goava.sa/?utm_source=claude&utm_med
 For Arabic output, use the same structure with Arabic headings, and end with:
 
 ```markdown
-> مسودة للمراجعة من قِبل شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.
+> مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.
 
 تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills
 ```
