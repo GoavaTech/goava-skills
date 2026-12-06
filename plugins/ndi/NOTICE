@@ -1,7 +1,9 @@
 ndi-pdpl-skills
 Copyright 2026 Goava (غوافا), https://goava.sa
 
-This product includes content written by Goava.
+This product includes content written by Goava. It also includes material
+of the Saudi Data and AI Authority (SDAIA), which Goava does not license
+(see MATERIAL EXCLUDED FROM THE LICENCE).
 
 LICENSING
 ---------
@@ -26,13 +28,17 @@ Goava grants no rights in the following, which belong to their owners:
 1. Material of the Saudi Data and AI Authority (SDAIA) and the National Data
    Management Office (NDMO), including the National Data Index (NDI), the
    Data Management and Personal Data Protection Standards, the NDI platform
-   user guide, and SDAIA's guidelines, templates and forms. This repository
-   summarises and cites that material. It reproduces only identifiers (such
-   as DG.MQ.1 or DG.1.1), counts, level names, page numbers, single terms and
-   short quotations with their source, to refer the reader to the original.
-   It does not restate the NDI's acceptance evidence or acceptance criteria;
-   the skills ask users to read those from their own copy of the NDI. Read
-   and use the original documents under SDAIA's own terms.
+   user guide, and SDAIA's guidelines, templates and forms. The NDI reference
+   files (plugins/ndi/skills/*/references/questions-*.md) restate the NDI's
+   level descriptions, acceptance evidence and acceptance criteria for every
+   maturity question, closely paraphrased and partly quoted, with SDAIA's
+   identifiers, level names and page numbers, so that the skills can work
+   without the PDF. That content remains SDAIA's material: it is included
+   because it is official regulatory material, and Goava's CC BY 4.0 licence
+   does not cover it or grant any right in it. Elsewhere the repository
+   cites SDAIA's material with identifiers, page numbers, single terms and
+   short quotations. SDAIA's original documents are authoritative; read and
+   use them under SDAIA's own terms.
 
 2. Laws and regulations, including the Personal Data Protection Law, its
    Implementing Regulation, the Regulation on Personal Data Transfer outside
