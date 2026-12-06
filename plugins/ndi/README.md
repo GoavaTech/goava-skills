@@ -17,6 +17,21 @@ Install in Claude Code:
 /plugin install ndi@ndi-pdpl-skills
 ```
 
-See the [repository README](../../README.md) for other ways to install, example prompts, sources and the full disclaimer. Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); SDAIA material and the laws are excluded ([NOTICE](NOTICE)).
+## Example prompts
+
+- "I've attached our draft Data Management Policy. Is it ready to upload as evidence for DG.MQ.2 Level 2? What is missing?"
+- «راجع قرار تشكيل مكتب إدارة البيانات المرفق كدليل للسؤال DG.MQ.3 المستوى الأول، وما الذي ينقصه قبل الرفع؟»
+- "Plan the evidence for Data Quality (DQ.MQ.1 to DQ.MQ.4) at Level 3. The filling window closes on 15 March 2027. Give owners, file names and deadlines."
+- "Run an NDI self-assessment for the Data Governance and Personal Data Protection domains and give me a gap register and a 12-month roadmap." (This starts an interview: the skill asks about each question before it estimates anything.)
+
+## What the plugin runs and what it does with your data
+
+The plugin is Markdown only: skill instructions and reference files. It runs no code, has no hooks or MCP servers, makes no network calls and fetches nothing at run time. It stores nothing: the documents and answers you give it stay in your conversation with your AI tool, and Goava receives none of them. Follow your organisation's rules before you share documents with any AI tool.
+
+## Disclaimer
+
+Every output is a draft for review by a qualified person. NDI outputs are internal reviews or estimates, never an NDI score, level, percentage or result, and they do not predict SDAIA's assessment. Outputs are not legal advice and not SDAIA's position. This plugin is independent of SDAIA and NDMO and is not affiliated with or endorsed by them. Full text: [DISCLAIMER.md](https://github.com/GoavaTech/ndi-pdpl-skills/blob/main/DISCLAIMER.md).
+
+See the [repository README](https://github.com/GoavaTech/ndi-pdpl-skills/blob/main/README.md) for other ways to install, including a zip of each skill for Claude.ai, and for sources and versions. Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); SDAIA material, the laws, Goava's name and the plugin icon are excluded ([NOTICE](NOTICE)). Report a problem: [issues](https://github.com/GoavaTech/ndi-pdpl-skills/issues).
 
 Maintained by Goava (غوافا) — [goava.sa](https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills)

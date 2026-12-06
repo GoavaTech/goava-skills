@@ -3,7 +3,7 @@ name: ndi-evidence-check
 description: "Reviews one draft evidence document, or a few, for SDAIA's National Data Index (NDI v2.0, «المؤشر الوطني للبيانات», «نضيء», «قياس النضج») against the acceptance evidence and criteria of its maturity question and level (for example DG.MQ.1 Level 2), which the skill carries for all 42 questions, and against the submission rules (approval under the authority matrix, current-year version, file naming such as DG_C_1_1 or DG_M_1, allowed formats, 5 MB limit). Lists what is missing before upload. Use when someone shares a strategy, policy, plan, report, register or appointment decision and asks whether it is good enough as NDI evidence («الأدلة الداعمة», «دليل داعم»), including when they also ask what score, level or percentage it will get («درجتنا في المؤشر», «نسبة النضج»): review it and decline the score. Gives an internal review per evidence item only, never an official NDI score, level or acceptance decision."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   sources: "SDAIA National Data Index v2.0 (Nov 2026, English and Arabic editions); NDMO Data Management and Personal Data Protection Standards v1.5 (Jan 2021); SDAIA NDI platform user guide v1.0 (Feb 2024)"
   last_verified: "2026-12-06"
   maintainer: "Goava"
@@ -44,7 +44,7 @@ Ask only for what is missing, in one short message. If the document is there, re
 
 ## Method
 
-1. **Locate.** Open only the domain file you need, `references/questions-<domain>.md` (for example `questions-dg.md` for DG.MQ.2). Find the question and level: its related specifications, pages, whether it changed in v2.0, what it builds on, and any private-organisation note.
+1. **Locate.** Open only the domain file you need, `references/questions-<domain>.md` (for example `questions-dg.md` for DG.MQ.2). Find the question and level: its related specifications, pages, whether it changed in substance in v2.0 (the "changed in v2.0" flag, which names the parts that changed), what it builds on, and any private-organisation note. If the level is flagged, check the changed parts with particular care: a document written for NDI v1.1 may miss them.
 2. **Take the criteria.** Pick the evidence item the document is meant to be. Split its "must show:" text into separate criteria, one per element, keeping the reference file's wording; words in quotation marks there are SDAIA's own. If the user attached NDI pages, check them against the reference file (see Before you start).
 3. **File checks** from `references/review-checklist.md` section B and `references/evidence-rules.md` (N1–N5, G1–G14).
 4. **Content checks** (section C): one line per criterion, Met, Partly met, Not met or Cannot determine, with where in the user's document you found it.
@@ -60,7 +60,7 @@ Ask only for what is missing, in one short message. If the document is there, re
 Internal review of this evidence item — not an NDI score, result or acceptance decision.
 
 **Document:** <title, version, date> · **Proposed file name:** <name>
-**Related specification:** <ID or "none (maturity evidence)"> · **Changed in v2.0:** <yes/no> · **Criteria from:** <NDI v2.0 Appendix II p. x | the user's NDI edition, pp. x–y>
+**Related specification:** <ID or "none (maturity evidence)"> · **Changed in v2.0:** <no | yes: the parts the level's flag names> · **Criteria from:** <NDI v2.0 Appendix II p. x | the user's NDI edition, pp. x–y>
 
 ### Verdict for this evidence item: <Ready to upload (internal review) | Fix before upload | Not usable for this level | Cannot judge yet>
 
@@ -109,4 +109,4 @@ Read a file when the step that needs it comes; do not load them all.
 - `references/index-method.md` — step 5, or when the user asks how the NDI measures: components, levels, which levels are cumulative, compliance status.
 - `references/terms-ar.md` — whenever the answer is in Arabic: Arabic NDI terms and every fixed Arabic line.
 
-Licence: CC BY 4.0, © 2026 Goava (goava.sa). SDAIA material and the laws are excluded (see NOTICE). Independent of SDAIA and NDMO; not affiliated with or endorsed by them.
+Licence: CC BY 4.0, © 2026 Goava (goava.sa). SDAIA material and the laws are excluded (see the NOTICE file in this skill's folder). Independent of SDAIA and NDMO; not affiliated with or endorsed by them.

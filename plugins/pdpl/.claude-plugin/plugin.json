@@ -1,13 +1,17 @@
 {
   "name": "pdpl",
-  "version": "0.1.0",
+  "displayName": "Saudi PDPL records, breaches and DPIAs",
+  "version": "0.1.1",
   "description": "Agent Skills for the Saudi Personal Data Protection Law (PDPL): records of processing, breach triage with the 72-hour clock, and data protection impact assessments. Drafts for review by a qualified person; not legal advice; independent of SDAIA.",
   "author": {
     "name": "Goava",
     "url": "https://goava.sa"
   },
   "homepage": "https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills",
-  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/GoavaTech/ndi-pdpl-skills",
+  "documentationUrl": "https://github.com/GoavaTech/ndi-pdpl-skills/blob/main/plugins/pdpl/README.md",
+  "supportUrl": "https://github.com/GoavaTech/ndi-pdpl-skills/issues",
+  "icon": "./icon.png",
   "license": "CC-BY-4.0",
   "keywords": [
     "pdpl",

@@ -2,6 +2,22 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] — 2026-12-06
+
+### Changed
+- NDI references: every level's "changed in v2.0" flag checked against a level-by-level comparison of NDI v1.1 and v2.0 for all 252 levels. The flags already matched; the header of each `questions-*.md` file now says what the flag means (a change in substance, naming the parts changed: description, acceptance evidence or acceptance criteria; wording-only and reference-only changes are not flagged). `ndi-evidence-check` reports which parts changed instead of yes or no.
+- NOTICE: the plugin icons, which carry Goava's logo, are no longer under CC BY 4.0, in the same way as the names and marks. The READMEs say so.
+- Plugin icons moved from `.claude-plugin/` to the plugin folder root, as Claude Code's plugin documentation recommends.
+- Plugin manifests: added `displayName`, `repository`, `documentationUrl` and `supportUrl`.
+- Plugin READMEs: example prompts, what the plugin runs and does with data, and the disclaimer, with links that work outside the repository.
+- Each `SKILL.md` licence line points to the NOTICE in its own folder.
+
+### Added
+- A copy of NOTICE in each of the six skill folders, so a skill uploaded on its own keeps it. CONTRIBUTING.md has the checksum check for the nine copies.
+- "Download a skill" in both READMEs: from this version, each release carries a zip of every skill and of each plugin.
+- Install steps for `npx skills` and `gh skill` in both READMEs.
+- CONTRIBUTING.md: every content change bumps the version in all manifests and adds a CHANGELOG entry, because installs follow `main`.
+
 ## [0.1.0] — 2026-12-06
 
 ### Added

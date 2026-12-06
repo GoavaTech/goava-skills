@@ -17,8 +17,21 @@ Install in Claude Code:
 /plugin install pdpl@ndi-pdpl-skills
 ```
 
-**Disclaimer.** Every output is a draft for review by a qualified person. It is not legal advice and not SDAIA's position. These skills are independent of SDAIA and NDMO and are not affiliated with or endorsed by them. See the [root README](../../README.md) and [DISCLAIMER](../../DISCLAIMER.md).
+## Example prompts
 
-Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); the laws and SDAIA material are excluded ([NOTICE](NOTICE)).
+- "Help me write the record of processing for our payroll activity. We use an outsourced payroll provider in Bahrain."
+- «اكتشفنا صباح اليوم أن ملف إكسل يحتوي على أسماء وأرقام هويات 3,000 عميل أُرسل بالخطأ إلى جهة خارجية. ما الخطوات والمدد؟ وجهّز مسودة الإشعار لسدايا.»
+- "We are launching CCTV with facial recognition at our branches. Do we need an impact assessment under the PDPL? If so, draft it with a risk register."
+- "A laptop with an encrypted disk was stolen last night. Do we have to notify SDAIA within 72 hours?"
+
+## What the plugin runs and what it does with your data
+
+The plugin is Markdown only: skill instructions and reference files. It runs no code, has no hooks or MCP servers, makes no network calls and fetches nothing at run time. It stores nothing: the facts you give it, which may include personal data, stay in your conversation with your AI tool, and Goava receives none of them. Share only what is needed, and use dummy or redacted data when you test.
+
+## Disclaimer
+
+Every output is a draft for review by a qualified person. It is not legal advice and not SDAIA's position, and the skills do not certify that an organisation complies with the PDPL. Breach deadlines run in real time: do not wait for a skill's output to start your incident process. These skills are independent of SDAIA and NDMO and are not affiliated with or endorsed by them. Full text: [DISCLAIMER.md](https://github.com/GoavaTech/ndi-pdpl-skills/blob/main/DISCLAIMER.md); other ways to install, including a zip of each skill for Claude.ai: [repository README](https://github.com/GoavaTech/ndi-pdpl-skills/blob/main/README.md).
+
+Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); the laws, SDAIA material, Goava's name and the plugin icon are excluded ([NOTICE](NOTICE)). Report a problem: [issues](https://github.com/GoavaTech/ndi-pdpl-skills/issues).
 
 Maintained by Goava (غوافا) — https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills
