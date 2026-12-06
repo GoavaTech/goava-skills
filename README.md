@@ -64,6 +64,20 @@ From a terminal: `claude plugin marketplace add GoavaTech/goava-skills`, then `c
 
 Any agent that reads the Agent Skills format can use the folders under `plugins/*/skills/`. Copy a skill folder to wherever your tool loads skills from.
 
+## Use with ChatGPT and Gemini
+
+The skills are plain Markdown, so other assistants can use them too. Full steps, limits and sources are in [docs/chatgpt.md](docs/chatgpt.md) and [docs/gemini.md](docs/gemini.md). In short, as of 6 December 2026:
+
+| Product | How | Tested |
+|---|---|---|
+| ChatGPT Business, Enterprise, Healthcare, Edu | **Plugins** → **Skills** → **Add** → **Upload from your computer**, one zipped skill folder at a time. | No |
+| ChatGPT Go, Plus, Pro | One project per skill: upload `SKILL.md` and its `references/` files as project files and paste a short instruction. ChatGPT Free allows 5 files per project, too few for any skill. | No |
+| Codex CLI | `codex plugin marketplace add GoavaTech/goava-skills`, then `codex plugin add ndi@goava-skills` and `codex plugin add pdpl@goava-skills`; or copy skill folders to `~/.agents/skills/`. | Install and skill discovery only |
+| Gemini app | **Customize** → **Skills** → **Create** → **Upload**, one skill folder at a time. | No |
+| Gemini CLI | `gemini skills install https://github.com/GoavaTech/goava-skills.git --path plugins/ndi/skills` (and `plugins/pdpl/skills`). | Install and skill discovery only |
+
+Custom GPTs and Gems are being retired, so the guides do not use them (Gems only as a fallback for Workspace accounts that have no skills yet). "Tested" means we ran the install without signing in and checked that the tool lists the skills; we have not run a conversation in any of these products. Whatever the product, every output is a draft for review by a qualified person.
+
 ## What version 0.1.0 contains
 
 Six skills in two plugins, their reference files, evaluation cases (`evals/`) and documentation. All Markdown and JSON, plus a PNG icon per plugin; no code.

@@ -66,6 +66,20 @@
 
 يمكن لأي وكيل يقرأ صيغة Agent Skills استخدام المجلدات الموجودة تحت `plugins/*/skills/`. انسخ مجلد المهارة إلى المكان الذي تحمّل منه أداتك المهارات.
 
+## الاستخدام مع ChatGPT وGemini
+
+المهارات ملفات Markdown عادية، ولذلك يمكن استخدامها مع مساعدات أخرى. وتجد الخطوات الكاملة والحدود والمصادر في [docs/chatgpt.ar.md](docs/chatgpt.ar.md) و[docs/gemini.ar.md](docs/gemini.ar.md). وباختصار، حتى 6 ديسمبر 2026:
+
+| المنتج | الطريقة | الاختبار |
+|---|---|---|
+| ChatGPT Business وEnterprise وHealthcare وEdu | **Plugins** ← **Skills** ← **Add** ← **Upload from your computer**، بمجلد مهارة واحدة مضغوط في كل مرة. | لم تُختبر |
+| ChatGPT Go وPlus وPro | مشروع لكل مهارة: ارفع `SKILL.md` وملفات `references/` التابعة له ملفاتٍ للمشروع، والصق تعليمات قصيرة. ويسمح ChatGPT Free بخمسة ملفات لكل مشروع، وهي أقل مما تحتاجه أي مهارة. | لم تُختبر |
+| Codex CLI | `codex plugin marketplace add GoavaTech/goava-skills`، ثم `codex plugin add ndi@goava-skills` و`codex plugin add pdpl@goava-skills`؛ أو انسخ مجلدات المهارات إلى `~/.agents/skills/`. | التثبيت واكتشاف المهارات فقط |
+| تطبيق Gemini | **Customize** ← **Skills** ← **Create** ← **Upload**، بمجلد مهارة واحدة في كل مرة. | لم تُختبر |
+| Gemini CLI | `gemini skills install https://github.com/GoavaTech/goava-skills.git --path plugins/ndi/skills` (و`plugins/pdpl/skills`). | التثبيت واكتشاف المهارات فقط |
+
+يجري إيقاف نماذج GPT المخصصة (Custom GPTs) وGems، ولذلك لا تعتمد عليها هذه الأدلة (ولا تُذكر Gems إلا بديلاً لحسابات Workspace التي لم تتوافر فيها المهارات بعدُ). ويعني الاختبار هنا أننا أجرينا التثبيت دون تسجيل الدخول وتحققنا من أن الأداة تُدرج المهارات، ولم نُجرِ أي محادثة في أي من هذه المنتجات. وأياً كان المنتج، فكل مخرج مسودة يجب أن يراجعها شخص مؤهل.
+
 ## محتوى الإصدار 0.1.0
 
 ست مهارات في إضافتين، مع ملفاتها المرجعية وحالات التقييم (`evals/`) والوثائق. كلها ملفات Markdown وJSON، إضافة إلى أيقونة PNG لكل إضافة؛ ولا توجد شيفرة برمجية.
