@@ -8,7 +8,7 @@ of the Saudi Data and AI Authority (SDAIA), which Goava does not license
 LICENSING
 ---------
 Goava's own content in this repository (SKILL.md files, reference files,
-evaluation cases, documentation, manifests and icons) is licensed under the
+evaluation cases, documentation and manifests) is licensed under the
 Creative Commons Attribution 4.0 International licence (CC BY 4.0); see
 LICENSE. The material listed under MATERIAL EXCLUDED FROM THE LICENCE is not.
 The repository contains no code.
@@ -20,7 +20,10 @@ Reuse must credit Goava. Please use this wording:
   (Leave out "Changes were made." if you made none.)
 
 Request (not a condition of the licence): please keep this NOTICE file with
-any copy, because it explains which material is not licensed by Goava.
+any copy, because it explains which material is not licensed by Goava. An
+identical copy sits in the repository root, in each plugin folder and in
+each skill folder, so that a single skill copied or uploaded on its own
+keeps it.
 
 MATERIAL EXCLUDED FROM THE LICENCE
 ------------------------------------
@@ -30,7 +33,8 @@ Goava grants no rights in the following, which belong to their owners:
    Management Office (NDMO), including the National Data Index (NDI), the
    Data Management and Personal Data Protection Standards, the NDI platform
    user guide, and SDAIA's guidelines, templates and forms. The NDI reference
-   files (plugins/ndi/skills/*/references/questions-*.md) restate the NDI's
+   files (references/questions-*.md in each NDI skill folder, that is
+   plugins/ndi/skills/*/references/ in the repository) restate the NDI's
    level descriptions, acceptance evidence and acceptance criteria for every
    maturity question, closely paraphrased and partly quoted, with SDAIA's
    identifiers, level names and page numbers, so that the skills can work
@@ -51,7 +55,9 @@ Goava grants no rights in the following, which belong to their owners:
    the Kingdom and any draft amendments. Article numbers and short quotations
    are given for reference only. Consult the official texts.
 
-3. Names and marks. "Goava" and «غوافا» are Goava's names. SDAIA, NDMO,
+3. Names, marks and icons. "Goava" and «غوافا» are Goava's names. The
+   plugin icons (plugins/*/icon.png) carry Goava's logo and are not
+   licensed under CC BY 4.0; all rights reserved. SDAIA, NDMO,
    «سدايا», «نضيء», "National Data Index" and the names of national platforms
    belong to their owners. The licence grants no trademark right.
 

@@ -56,13 +56,29 @@
 
 ومن سطر الأوامر: `claude plugin marketplace add GoavaTech/ndi-pdpl-skills`، ثم `claude plugin install ndi@ndi-pdpl-skills` و`claude plugin install pdpl@ndi-pdpl-skills`.
 
+### تنزيل مهارة
+
+ابتداءً من الإصدار 0.1.1، تتضمن مرفقات كل [إصدار](https://github.com/GoavaTech/ndi-pdpl-skills/releases/latest) ملف zip لكل مهارة، يحمل اسم المهارة ورقم الإصدار، مثل `ndi-evidence-check-0.1.1.zip`. ويحتوي كل ملف على مجلد مهارة واحدة وبداخله `SKILL.md` ومجلد `references/` ونسخة من `NOTICE`. ويحتوي الملفان `ndi-plugin-0.1.1.zip` و`pdpl-plugin-0.1.1.zip` على مجلد الإضافة كاملاً بمهاراته الثلاث.
+
+ولإعداد ملف المهارة بنفسك، اضغط مجلد مهارة واحدة في ملف zip، مثل `plugins/ndi/skills/ndi-evidence-check`، بحيث يحتوي الملف المضغوط على المجلد `ndi-evidence-check` وبداخله `SKILL.md`.
+
 ### Claude.ai وتطبيق Claude لسطح المكتب (رفع مهارة)
 
-1. نزّل المستودع أو انسخه.
-2. اضغط **مجلد مهارة واحدة** في ملف zip، مثل `plugins/ndi/skills/ndi-evidence-check`، بحيث يحتوي الملف المضغوط على المجلد `ndi-evidence-check` وبداخله `SKILL.md`.
-3. افتح **الإعدادات** ثم **القدرات** في Claude، وتأكد من تفعيل تنفيذ الشيفرة والمهارات.
-4. من قسم **المهارات** اختر **رفع مهارة** وحدد ملف zip.
-5. كرر ذلك لكل مهارة تريدها؛ فكل مجلد مهارة مكتفٍ بذاته ويتضمن سطر الترخيص الخاص به، ويحتوي مجلد كل إضافة أيضاً على نسخة من `LICENSE` و`NOTICE`.
+1. [نزّل](#تنزيل-مهارة) ملف zip للمهارة التي تريدها.
+2. افتح **الإعدادات** ثم **القدرات** في Claude، وتأكد من تفعيل تنفيذ الشيفرة والمهارات.
+3. من قسم **المهارات** اختر **رفع مهارة** وحدد ملف zip.
+4. كرر ذلك لكل مهارة تريدها؛ فكل مجلد مهارة مكتفٍ بذاته ويتضمن سطر الترخيص الخاص به ونسخة من `NOTICE`.
+
+### الأداة `npx skills` وواجهة GitHub CLI
+
+تعثر الأداة [`npx skills`](https://github.com/vercel-labs/skills) (وتتطلب Node.js) والأمر [`gh skill`](https://cli.github.com/manual/gh_skill) (في GitHub CLI، وما زال في مرحلة المعاينة) على المهارات الست في `plugins/*/skills/`، وتثبّتانها لـ Claude Code وCodex وCursor وGemini CLI وGitHub Copilot وغيرها من الوكلاء:
+
+```
+npx skills add GoavaTech/ndi-pdpl-skills
+gh skill install GoavaTech/ndi-pdpl-skills --all
+```
+
+وتسألك كل منهما عن المهارات والوكلاء الذين تريدهم. ولتثبيت مهارة واحدة لـ Claude Code استخدم `npx skills add GoavaTech/ndi-pdpl-skills --skill ndi-evidence-check -a claude-code` أو `gh skill install GoavaTech/ndi-pdpl-skills ndi-evidence-check --agent claude-code`. ويثبّت `gh skill` أحدث إصدار، بينما يثبّت `npx skills` من الفرع `main`. اختُبرت (عرض المهارات وتثبيتها دون تسجيل الدخول، `skills` بالإصدار 1.10.1 وGitHub CLI بالإصدار 2.106.1).
 
 ### أدوات أخرى
 
@@ -78,7 +94,7 @@
 
 تتاح [المهارات في ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) في هذه الخطط وحدها، إذا سمح بها مسؤول مساحة العمل.
 
-1. اضغط **مجلد مهارة واحدة** في ملف zip، كما في طريقة Claude.ai أعلاه.
+1. [نزّل](#تنزيل-مهارة) ملف zip لـ**مهارة واحدة**، أو أعدّه بنفسك.
 2. افتح في ChatGPT **Plugins** ← **Skills** ← **Add** ← **Upload from your computer**، وحدد ملف zip.
 
 لم تُختبر. ولا تذكر OpenAI صيغة الرفع المقبولة.
@@ -114,7 +130,7 @@ codex plugin add pdpl@ndi-pdpl-skills
 يُشترط لاستخدام [المهارات في تطبيق Gemini](https://support.google.com/gemini/answer/17094296) أن يكون عمرك 18 عاماً فأكثر وأن تسجّل الدخول. وتنتقل Gems إلى المهارات، وستُزال من الحسابات الشخصية في 17 ديسمبر 2026 ([Google](https://support.google.com/gemini/answer/18560919)).
 
 1. افتح [gemini.google.com](https://gemini.google.com) ثم **Customize** ← **Skills** ← **Create** ← **Upload**.
-2. حدد **مجلد مهارة واحدة** (أو ملف zip له)، ثم **Open** و**Upload** و**Create**.
+2. حدد **مجلد مهارة واحدة** (أو [ملف zip](#تنزيل-مهارة) الخاص به)، ثم **Open** و**Upload** و**Create**.
 3. في المحادثة اكتب `/` واختر المهارة.
 
 لم تُختبر.
@@ -130,7 +146,7 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 وتحقق بالأمر `gemini skills list`. اختُبرت (التثبيت واكتشاف المهارات، Gemini CLI بالإصدار 0.72.0).
 
-## محتوى الإصدار 0.1.0
+## محتوى الإصدار 0.1.1
 
 ست مهارات في إضافتين، مع ملفاتها المرجعية وحالات التقييم (`evals/`) والوثائق. كلها ملفات Markdown وJSON، إضافة إلى أيقونة PNG لكل إضافة؛ ولا توجد شيفرة برمجية. وتتضمن ملفات المؤشر المرجعية أدلة القبول ومعايير القبول لجميع المستويات البالغة 252 مستوى في الإصدار 2.0.
 
@@ -155,6 +171,7 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 - محتوى غوافا: [CC BY 4.0](LICENSE)، عدا المواد المستثناة من الترخيص المبيّنة في [NOTICE](NOTICE). ولا يتضمن المستودع أي شيفرة برمجية. وعند إعادة الاستخدام انسب العمل بهذه الصيغة: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (واحذف عبارة "Changes were made." إن لم تُجرِ أي تغيير.)
 - مواد سدايا ومكتب إدارة البيانات الوطنية، ومنها أدلة القبول ومعايير القبول الواردة في ملفات المؤشر المرجعية، ونصوص الأنظمة غير مشمولة بالترخيص؛ انظر [NOTICE](NOTICE).
+- ولا يشمل الترخيص كذلك الأسماء والعلامات، ولا أيقونات الإضافات التي تحمل شعار غوافا.
 
 انظر أيضاً [CONTRIBUTING.md](CONTRIBUTING.md) و[SECURITY.md](SECURITY.md) و[CHANGELOG.md](CHANGELOG.md).
 

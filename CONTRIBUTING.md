@@ -19,9 +19,20 @@ Each skill must work on its own (for example when uploaded to Claude.ai as a zip
 |---|---|
 | `references/questions-*.md` (14 files), `index-method.md`, `evidence-rules.md`, `terms-ar.md` | all three `ndi` skills |
 | `references/pdpl-basics.md`, `references/pending-draft-2026.md` | all three `pdpl` skills |
-| `LICENSE`, `NOTICE` | the repository root and both plugin folders |
+| `LICENSE` | the repository root and both plugin folders |
+| `NOTICE` | the repository root, both plugin folders and all six skill folders |
 
-To check that the copies match, compare checksums, for example `md5sum plugins/ndi/skills/*/references/questions-dg.md`: every copy must print the same value.
+To check that the copies match, compare checksums, for example `md5sum plugins/ndi/skills/*/references/questions-dg.md`: every copy must print the same value. For `NOTICE`, run `md5sum NOTICE plugins/*/NOTICE plugins/*/skills/*/NOTICE`: all nine copies must print the same value.
+
+## Versions
+
+Installs follow `main`, so users only see that something changed when the version does. Every pull request that changes content (a skill, a reference file, an evaluation case, NOTICE, LICENSE or a README):
+
+- bumps `version` in the three manifests: `.claude-plugin/marketplace.json` (three times: `metadata.version` and each plugin entry) and both `plugins/*/.claude-plugin/plugin.json` files, plus `metadata.version` in each `SKILL.md`;
+- adds a CHANGELOG.md entry for the new version;
+- updates the README lines that name the current version (English and Arabic) and the current release in SECURITY.md.
+
+Use a patch version (0.1.x) for corrections and packaging, a minor version for new skills or new source editions.
 
 ## When a source changes
 

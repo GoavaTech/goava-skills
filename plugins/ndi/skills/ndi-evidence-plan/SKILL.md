@@ -3,7 +3,7 @@ name: ndi-evidence-plan
 description: "Builds an evidence plan for SDAIA's National Data Index (NDI v2.0, «المؤشر الوطني للبيانات», «نضيء», «قياس النضج»). For each maturity question and target level it lists every cumulative acceptance evidence item and what it must show (carried in the skill for all 42 questions), with related NDMO specifications, file names (DG_C_1_1, DG_M_1), owners, approvers under the authority matrix, dependencies and deadlines worked back from the filling window's close. Use when a data management office or consultant asks what documents to prepare for a domain or level, who owns them, how to name them or how to schedule the submission («خطة الأدلة الداعمة», «تجهيز الأدلة», «المستوى المستهدف»), including when they also ask what score the plan will bring («درجتنا في المؤشر», «نسبة النضج»): plan, and decline the score. Never promises a level or predicts an NDI score."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   sources: "SDAIA National Data Index v2.0 (Nov 2026, English and Arabic editions); NDMO Data Management and Personal Data Protection Standards v1.5 (Jan 2021); SDAIA NDI platform user guide v1.0 (Feb 2024)"
   last_verified: "2026-12-06"
   maintainer: "Goava"
@@ -107,4 +107,4 @@ Read a file when the step that needs it comes; do not load them all.
 - `references/plan-template.md` — steps 4–9: register columns, owner suggestions, back-scheduling lead times.
 - `references/terms-ar.md` — whenever the answer is in Arabic: Arabic NDI terms and every fixed Arabic line.
 
-Licence: CC BY 4.0, © 2026 Goava (goava.sa). SDAIA material and the laws are excluded (see NOTICE). Independent of SDAIA and NDMO; not affiliated with or endorsed by them.
+Licence: CC BY 4.0, © 2026 Goava (goava.sa). SDAIA material and the laws are excluded (see the NOTICE file in this skill's folder). Independent of SDAIA and NDMO; not affiliated with or endorsed by them.

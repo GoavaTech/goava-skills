@@ -54,13 +54,29 @@ The repository is a [Claude Code plugin marketplace](https://docs.claude.com/en/
 
 From a terminal: `claude plugin marketplace add GoavaTech/ndi-pdpl-skills`, then `claude plugin install ndi@ndi-pdpl-skills` and `claude plugin install pdpl@ndi-pdpl-skills`.
 
+### Download a skill
+
+From version 0.1.1, each [release](https://github.com/GoavaTech/ndi-pdpl-skills/releases/latest) has a zip of every skill among its assets, named after the skill and the version, for example `ndi-evidence-check-0.1.1.zip`. Each zip holds one skill folder with its `SKILL.md`, its `references/` folder and a copy of `NOTICE`. The assets `ndi-plugin-0.1.1.zip` and `pdpl-plugin-0.1.1.zip` hold a whole plugin folder with its three skills.
+
+To build a skill zip yourself, zip one skill folder, for example `plugins/ndi/skills/ndi-evidence-check`, so that the zip contains the folder `ndi-evidence-check` with `SKILL.md` inside it.
+
 ### Claude.ai and Claude Desktop (upload a skill)
 
-1. Download or clone this repository.
-2. Zip **one skill folder**, for example `plugins/ndi/skills/ndi-evidence-check`, so that the zip contains the folder `ndi-evidence-check` with `SKILL.md` inside it.
-3. In Claude, open **Settings**, then **Capabilities**, and make sure code execution and skills are turned on.
-4. In the **Skills** section, choose **Upload skill** and select the zip.
-5. Repeat for each skill you want. Each skill folder is self-contained and carries its licence line; the plugin folders also hold a copy of `LICENSE` and `NOTICE`.
+1. [Download](#download-a-skill) the zip of the skill you want.
+2. In Claude, open **Settings**, then **Capabilities**, and make sure code execution and skills are turned on.
+3. In the **Skills** section, choose **Upload skill** and select the zip.
+4. Repeat for each skill you want. Each skill folder is self-contained and carries its licence line and a copy of `NOTICE`.
+
+### `npx skills` and GitHub CLI
+
+[`npx skills`](https://github.com/vercel-labs/skills) (needs Node.js) and [`gh skill`](https://cli.github.com/manual/gh_skill) (GitHub CLI, in preview) find the six skills under `plugins/*/skills/` and install them for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents:
+
+```
+npx skills add GoavaTech/ndi-pdpl-skills
+gh skill install GoavaTech/ndi-pdpl-skills --all
+```
+
+Both ask which skills and agents you want; to install one skill for Claude Code, use `npx skills add GoavaTech/ndi-pdpl-skills --skill ndi-evidence-check -a claude-code` or `gh skill install GoavaTech/ndi-pdpl-skills ndi-evidence-check --agent claude-code`. `gh skill` installs the latest release; `npx skills` installs from `main`. Tested (listing and installing skills without signing in, `skills` 1.10.1 and GitHub CLI 2.106.1).
 
 ### Other tools
 
@@ -76,7 +92,7 @@ The skills are plain Markdown, so other assistants can use them too. These steps
 
 [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) are available on these plans only, if the workspace admin allows them.
 
-1. Zip **one skill folder**, as for Claude.ai above.
+1. [Download](#download-a-skill) the zip of **one skill**, or build it yourself.
 2. In ChatGPT, open **Plugins** → **Skills** → **Add** → **Upload from your computer**, and choose the zip.
 
 Untested. OpenAI does not say which upload format it accepts.
@@ -112,7 +128,7 @@ Or copy skill folders from `plugins/*/skills/` into `~/.agents/skills/`. Mention
 [Skills in the Gemini app](https://support.google.com/gemini/answer/17094296) need you to be 18 or over and signed in. Gems are moving to skills and will be removed from personal accounts on 17 December 2026 ([Google](https://support.google.com/gemini/answer/18560919)).
 
 1. On [gemini.google.com](https://gemini.google.com), open **Customize** → **Skills** → **Create** → **Upload**.
-2. Select **one skill folder** (or a zip of it), then **Open**, **Upload** and **Create**.
+2. Select **one skill folder** (or its [zip](#download-a-skill)), then **Open**, **Upload** and **Create**.
 3. In a chat, type `/` and choose the skill.
 
 Untested.
@@ -128,7 +144,7 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 Check with `gemini skills list`. Tested (install and skill discovery, Gemini CLI 0.72.0).
 
-## What version 0.1.0 contains
+## What version 0.1.1 contains
 
 Six skills in two plugins, their reference files, evaluation cases (`evals/`) and documentation. All Markdown and JSON, plus a PNG icon per plugin; no code. The NDI reference files hold the acceptance evidence and criteria for all 252 levels of NDI v2.0.
 
@@ -153,6 +169,7 @@ These skills draft; people decide. A qualified person must review every output b
 
 - Goava's own content: [CC BY 4.0](LICENSE), except the material listed under "Material excluded from the licence" in [NOTICE](NOTICE). The repository contains no code. When you reuse it, credit it as: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
 - SDAIA and NDMO material, including the NDI acceptance evidence and criteria restated in the NDI reference files, and the laws themselves are not covered by the licence: see [NOTICE](NOTICE).
+- Names, marks and the plugin icons, which carry Goava's logo, are not covered by the licence either.
 
 See also [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).
 
