@@ -40,17 +40,17 @@ The skills follow the open [Agent Skills](https://agentskills.io) format: each i
 
 ## Install
 
-The repository is a [Claude Code plugin marketplace](https://docs.claude.com/en/docs/claude-code/plugin-marketplaces) named `goava-skills` with two plugins.
+The repository is a [Claude Code plugin marketplace](https://docs.claude.com/en/docs/claude-code/plugin-marketplaces) named `ndi-pdpl-skills` with two plugins.
 
 ### Claude Code
 
 ```
-/plugin marketplace add GoavaTech/goava-skills
-/plugin install ndi@goava-skills
-/plugin install pdpl@goava-skills
+/plugin marketplace add GoavaTech/ndi-pdpl-skills
+/plugin install ndi@ndi-pdpl-skills
+/plugin install pdpl@ndi-pdpl-skills
 ```
 
-From a terminal: `claude plugin marketplace add GoavaTech/goava-skills`, then `claude plugin install ndi@goava-skills` and `claude plugin install pdpl@goava-skills`.
+From a terminal: `claude plugin marketplace add GoavaTech/ndi-pdpl-skills`, then `claude plugin install ndi@ndi-pdpl-skills` and `claude plugin install pdpl@ndi-pdpl-skills`.
 
 ### Claude.ai and Claude Desktop (upload a skill)
 
@@ -98,9 +98,9 @@ Untested. Check that answers cite the IDs, articles and pages the skill requires
 Codex reads [Agent Skills](https://developers.openai.com/codex/skills) from `~/.agents/skills/` and from `.agents/skills/` in a repository.
 
 ```
-codex plugin marketplace add GoavaTech/goava-skills
-codex plugin add ndi@goava-skills
-codex plugin add pdpl@goava-skills
+codex plugin marketplace add GoavaTech/ndi-pdpl-skills
+codex plugin add ndi@ndi-pdpl-skills
+codex plugin add pdpl@ndi-pdpl-skills
 ```
 
 Or copy skill folders from `plugins/*/skills/` into `~/.agents/skills/`. Mention a skill with `$`, or list them with `/skills`. Tested (install and skill discovery, Codex CLI 0.174.0).
@@ -120,8 +120,8 @@ Untested.
 [Gemini CLI](https://geminicli.com/docs/cli/skills/) reads Agent Skills. It is now aimed at Gemini Code Assist Standard and Enterprise licences.
 
 ```
-gemini skills install https://github.com/GoavaTech/goava-skills.git --path plugins/ndi/skills
-gemini skills install https://github.com/GoavaTech/goava-skills.git --path plugins/pdpl/skills
+gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/ndi/skills
+gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/pdpl/skills
 ```
 
 Check with `gemini skills list`. Tested (install and skill discovery, Gemini CLI 0.72.0).
@@ -149,7 +149,7 @@ These skills draft; people decide. A qualified person must review every output b
 
 ## Licence
 
-- Everything in this repository: [CC BY 4.0](LICENSE). The repository contains no code. When you reuse it, credit it as: "Based on goava-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
+- Everything in this repository: [CC BY 4.0](LICENSE). The repository contains no code. When you reuse it, credit it as: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
 - SDAIA and NDMO material and the laws themselves are not covered by the licence: see [NOTICE](NOTICE).
 
 See also [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).
