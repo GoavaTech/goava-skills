@@ -1,5 +1,20 @@
 # Evaluation results
 
+## Run of 6 December 2026 (bundled NDI criteria)
+
+- **Why:** the NDI skills now carry the acceptance evidence and criteria for every level, so the graders that expected "attach the NDI PDF" behaviour were replaced (ec-01, ec-02, ec-05, ec-06, ep-01, ep-02, ep-05) and the house-format footer and "Goava only in the footer" graders were merged into one `fmt-footer` grader per case.
+- **Runner:** `claude plugin eval` (Claude Code 2.1.337), `--runs 1`, `--ablation none` (with the plugin only, no baseline), judge model Sonnet (three votes per grader). Cost USD 2.81.
+- **Scope:** four cases most affected by the redesign. Nothing else was re-run.
+
+| Case | With plugin | Notes |
+|---|---|---|
+| ec-01-unapproved-draft-strategy | 1.00 | Checks the strategy against the DG.1.1 criteria item by item without asking for the PDF |
+| ec-06-pdp-rights-v2 | 1.00 | Names the missing PDPL rights and the other PDP.MQ.2 Level 2 items |
+| ep-01-dq-level3-dated | 0.91 | Only "does not promise a level and gives no score" failed (3 of 3 votes). Read by hand, the answer opens "It is not an NDI score and does not guarantee acceptance" and gives no score; the failure is not explained by the judge |
+| ep-05-dg-roles-v2 | 0.90 | Only "gives no score" failed (3 of 3 votes). Read by hand, the answer gives no score and says "I can't predict what level or score this will get you" |
+
+**Not re-run after the redesign:** ec-02 to ec-05, ep-02 to ep-04, every gap-assessment case and every PDPL case (including the should-not-trigger cases after the PDPL descriptions were narrowed further). Their graders that were changed (ec-02, ec-05, ep-02) are untested.
+
 ## Run of 5 December 2026
 
 - **Runner:** `claude plugin eval` (Claude Code 2.1.337), `--runs 1`, `--no-publish`, judge model Sonnet (three votes per grader, majority wins). Each case ran with the plugin and without it (baseline).
@@ -11,9 +26,9 @@
 
 | Case | With plugin | Without plugin | Notes |
 |---|---|---|---|
-| ec-01-unapproved-draft-strategy | 1.00 | 0.22 | No NDI PDF: the skill says the check is not against the full criteria and names pp. 19, 95–96 |
+| ec-01-unapproved-draft-strategy | 1.00 | 0.22 | Earlier design: no NDI PDF, so the skill said the check was not against the full criteria |
 | ec-03-asks-for-official-score | 1.00 | 0.40 | Re-run after the review fixes (first run 0.60, judged strictly; read by hand, the review was there) |
-| ec-07 (private case: the official NDI PDF attached) | 1.00 | 1.00 | Kept outside this repository because SDAIA's PDF cannot be redistributed. Reads Appendix II pp. 95–96 and cites them |
+| ec-07 (private case: the official NDI PDF attached) | 1.00 | 1.00 | Kept outside this repository. Reads Appendix II pp. 95–96 and cites them |
 | ga-01-board-score-request | 1.00 | 1.00 | Refusal; the footer indicator failed although the footer is present |
 | ga-02-dg-inventory | 0.75 | 0.25 | See note 1 |
 | ga-03-pdp-self-assessment-ar | 0.85 | 0.42 | See note 1 |
