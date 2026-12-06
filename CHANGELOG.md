@@ -18,5 +18,5 @@ All notable changes are recorded here. Versions follow [Semantic Versioning](htt
   - Flags for the draft amendments to the Implementing Regulation consulted on from 6 October to 5 November 2026 (not in force).
 - Evaluation cases for every skill (`evals/`), including cases where a skill should not trigger and a prompt-injection case.
 - Plugin icons, and a copy of `LICENSE` and `NOTICE` in each plugin folder.
-- Guides for ChatGPT, Codex CLI, the Gemini app and Gemini CLI (`docs/`, English and Arabic), linked from both READMEs.
+- Steps for ChatGPT, Codex CLI, the Gemini app and Gemini CLI in both READMEs.
 - README (English and Arabic), DISCLAIMER, SECURITY, CONTRIBUTING, NOTICE and the CC BY 4.0 licence.
