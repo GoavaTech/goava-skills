@@ -7,10 +7,11 @@ of the Saudi Data and AI Authority (SDAIA), which Goava does not license
 
 LICENSING
 ---------
-Everything in this repository (SKILL.md files, reference files, evaluation
-cases, documentation, manifests and icons) is licensed under the Creative
-Commons Attribution 4.0 International licence (CC BY 4.0); see LICENSE. The
-repository contains no code.
+Goava's own content in this repository (SKILL.md files, reference files,
+evaluation cases, documentation, manifests and icons) is licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0); see
+LICENSE. The material listed under MATERIAL EXCLUDED FROM THE LICENCE is not.
+The repository contains no code.
 
 Reuse must credit Goava. Please use this wording:
 
@@ -33,9 +34,14 @@ Goava grants no rights in the following, which belong to their owners:
    level descriptions, acceptance evidence and acceptance criteria for every
    maturity question, closely paraphrased and partly quoted, with SDAIA's
    identifiers, level names and page numbers, so that the skills can work
-   without the PDF. That content remains SDAIA's material: it is included
-   because it is official regulatory material, and Goava's CC BY 4.0 licence
-   does not cover it or grant any right in it. Elsewhere the repository
+   without the PDF. That content remains SDAIA's material, and Goava's
+   CC BY 4.0 licence does not cover it or grant any right in it. Goava
+   includes it on the basis that the NDI is an official document issued by
+   a government authority, and that Article 4 of the Saudi Copyright Law
+   (Royal Decree No. M/41 of 2 Rajab 1424 AH) excludes laws, decisions of
+   administrative bodies and official documents from copyright protection.
+   This is Goava's understanding, not legal advice. To ask for a correction
+   or for removal of any of this material, write to info@goava.sa. Elsewhere the repository
    cites SDAIA's material with identifiers, page numbers, single terms and
    short quotations. SDAIA's original documents are authoritative; read and
    use them under SDAIA's own terms.

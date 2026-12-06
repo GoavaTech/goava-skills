@@ -12,7 +12,7 @@
     {
       "name": "ndi",
       "source": "./plugins/ndi",
-      "description": "National Data Index (NDI v2.0) skills: check a draft evidence file, plan the evidence for target levels, and run an internal gap assessment. Outputs are internal estimates, never NDI scores.",
+      "description": "National Data Index (NDI v2.0) skills: check a draft evidence file, plan the evidence for target levels, and run an internal gap assessment. Outputs are internal estimates, never NDI scores. SDAIA material is excluded from the licence (see NOTICE).",
       "version": "0.1.0",
       "license": "CC-BY-4.0",
       "keywords": ["ndi", "nudhee", "sdaia", "ndmo", "data-governance", "saudi-arabia", "evidence", "maturity-assessment"],

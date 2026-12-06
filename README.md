@@ -143,7 +143,7 @@ Six skills in two plugins, their reference files, evaluation cases (`evals/`) an
 | PDPL | Implementing Regulation; Regulation on Personal Data Transfer outside the Kingdom; SDAIA guidelines | as listed in each skill |
 | PDPL | Draft amendments to the Implementing Regulation (public consultation 6 October to 5 November 2026) | **not in force**; flagged only |
 
-All content was last verified on **4 December 2026**. Each skill warns you when it is more than six months older than the conversation date. The NDI references restate SDAIA's level descriptions, acceptance evidence and acceptance criteria, closely paraphrased with SDAIA's wording in quotation marks where quoted, and were checked against the English and Arabic PDFs of NDI v2.0 on 6 December 2026. That material is SDAIA's and is not covered by Goava's licence: see [NOTICE](NOTICE).
+The PDPL content was last verified on **4 December 2026** and the NDI content on **6 December 2026**. Each skill warns you when it is more than six months older than the conversation date. The NDI references restate SDAIA's level descriptions, acceptance evidence and acceptance criteria, closely paraphrased with SDAIA's wording in quotation marks where quoted, and were checked against the English and Arabic PDFs of NDI v2.0 on 6 December 2026. That material is SDAIA's and is not covered by Goava's licence: see [NOTICE](NOTICE).
 
 ## Human in the loop
 
@@ -151,7 +151,7 @@ These skills draft; people decide. A qualified person must review every output b
 
 ## Licence
 
-- Everything in this repository: [CC BY 4.0](LICENSE). The repository contains no code. When you reuse it, credit it as: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
+- Goava's own content: [CC BY 4.0](LICENSE), except the material listed under "Material excluded from the licence" in [NOTICE](NOTICE). The repository contains no code. When you reuse it, credit it as: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
 - SDAIA and NDMO material, including the NDI acceptance evidence and criteria restated in the NDI reference files, and the laws themselves are not covered by the licence: see [NOTICE](NOTICE).
 
 See also [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).
