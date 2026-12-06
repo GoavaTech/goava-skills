@@ -5,7 +5,7 @@ Thank you for helping. Corrections from practitioners are the most valuable cont
 ## Before you open a pull request
 
 1. **Open an issue first** for anything larger than a typo, and say which source (document, version, page or article) supports the change.
-2. **Summarise, do not copy.** From SDAIA's documents copy only identifiers, counts, level names, page numbers, single terms and short quotations with their source. Never restate the NDI's acceptance evidence or criteria item by item, or rebuild its templates: a level summary is one or two sentences of themes. Laws and regulations: cite the article and paraphrase; keep quotations short.
+2. **Stay close to the source.** The NDI reference files (`questions-*.md`) restate each level's meaning, acceptance evidence and acceptance criteria: keep them faithful to SDAIA's text, put SDAIA's exact words in double quotation marks, give the page, and note any anomaly in the source rather than correcting it silently. Elsewhere, from SDAIA's documents copy only identifiers, counts, level names, page numbers, single terms and short quotations with their source. Laws and regulations: cite the article and paraphrase; keep quotations short. SDAIA's material stays SDAIA's (see [NOTICE](NOTICE)).
 3. **Cite everything.** Every requirement in a reference file carries its question ID, specification ID or article, and the page.
 4. **Markdown only.** No scripts, hooks, servers or instructions to fetch URLs (see [SECURITY.md](SECURITY.md)).
 5. **Language.** British English; formal Modern Standard Arabic. Arabic NDI terms come only from SDAIA's Arabic edition, never from your own translation.
@@ -20,6 +20,8 @@ Each skill must work on its own (for example when uploaded to Claude.ai as a zip
 | `references/questions-*.md` (14 files), `index-method.md`, `evidence-rules.md`, `terms-ar.md` | all three `ndi` skills |
 | `references/pdpl-basics.md`, `references/pending-draft-2026.md` | all three `pdpl` skills |
 | `LICENSE`, `NOTICE` | the repository root and both plugin folders |
+
+To check that the copies match, compare checksums, for example `md5sum plugins/ndi/skills/*/references/questions-dg.md`: every copy must print the same value.
 
 ## When a source changes
 

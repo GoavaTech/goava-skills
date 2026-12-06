@@ -1,13 +1,15 @@
-# Goava skills for Saudi data governance
+# NDI and PDPL skills for Saudi data governance
 
-Agent skills that help data governance, privacy and compliance practitioners in Saudi Arabia work with two sets of rules:
+Six free agent skills for data management offices, privacy officers and consultants in Saudi Arabia. They check NDI evidence before upload, plan the evidence for a target level, run an NDI gap assessment, and draft PDPL records of processing, breach triage and impact assessments, in Arabic or English. Install in Claude Code with `/plugin marketplace add GoavaTech/ndi-pdpl-skills`, then `/plugin install ndi@ndi-pdpl-skills` and `/plugin install pdpl@ndi-pdpl-skills` (other tools: [Install](#install)).
+
+They cover two sets of rules:
 
 - **SDAIA's National Data Index (NDI, «المؤشر الوطني للبيانات», «نضيء»), version 2.0 (November 2026)** and the NDMO Data Management and Personal Data Protection Standards it cites.
 - **The Personal Data Protection Law (PDPL)** and its Implementing Regulation, as in force on 4 December 2026, with the pending draft amendments flagged.
 
 The skills follow the open [Agent Skills](https://agentskills.io) format: each is a folder with a `SKILL.md` and reference files. They are plain Markdown, contain no code and fetch nothing at run time. They answer in Arabic or English, following the user.
 
-**The NDI skills work from your copy of SDAIA's NDI.** To respect SDAIA's terms, they hold only identifiers, page numbers and short summaries of each level, not SDAIA's acceptance evidence or criteria. For an exact check, attach SDAIA's *National Data Index* v2.0 PDF (from SDAIA's National Data Index page on sdaia.gov.sa) or paste the pages the skill names. Without it, a skill works from its summaries and says that its check is not against the full criteria.
+**The NDI skills carry the NDI's acceptance evidence and criteria.** For all 42 maturity questions and 252 levels, their reference files give what each level means, every acceptance evidence item and what its acceptance criteria require, with the English and Arabic page numbers, so you do not need to attach the NDI PDF. The items are a close paraphrase of SDAIA's English edition, partly quoted; SDAIA's document remains the authority. If SDAIA issues a newer edition, attach it and the skills follow it.
 
 [العربية](README.ar.md)
 
@@ -17,9 +19,9 @@ The skills follow the open [Agent Skills](https://agentskills.io) format: each i
 
 | Plugin | Skill | What it does |
 |---|---|---|
-| `ndi` | [`ndi-evidence-check`](plugins/ndi/skills/ndi-evidence-check/SKILL.md) | Reviews a draft evidence document against the acceptance criteria for its maturity question and level, read from your copy of the NDI, and against the submission rules (approval under the authority matrix, current version, naming, formats, size). Lists what is missing; the verdict is about that evidence item only. |
-| `ndi` | [`ndi-evidence-plan`](plugins/ndi/skills/ndi-evidence-plan/SKILL.md) | For each question and target level: the cumulative evidence list (read from your copy of the NDI), related specifications, file names, owners, approvers and a deadline plan worked back from the filling window's close. |
-| `ndi` | [`ndi-gap-assessment`](plugins/ndi/skills/ndi-gap-assessment/SKILL.md) | Interviews you domain by domain, estimates the level of each question, lists specification gaps by priority, and outputs a gap register and roadmap. Results are internal estimates per question with counts only: no score, percentage or band. |
+| `ndi` | [`ndi-evidence-check`](plugins/ndi/skills/ndi-evidence-check/SKILL.md) | Reviews a draft evidence document against the acceptance criteria for its maturity question and level and against the submission rules (approval under the authority matrix, current version, naming, formats, size). Lists what is missing; the verdict is about that evidence item only. |
+| `ndi` | [`ndi-evidence-plan`](plugins/ndi/skills/ndi-evidence-plan/SKILL.md) | For each question and target level: the cumulative evidence list and what each item must show, related specifications, file names, owners, approvers and a deadline plan worked back from the filling window's close. |
+| `ndi` | [`ndi-gap-assessment`](plugins/ndi/skills/ndi-gap-assessment/SKILL.md) | Interviews you domain by domain, checks what exists against each level's acceptance evidence, estimates the level of each question, lists specification gaps by priority, and outputs a gap register and roadmap. Results are internal estimates per question with counts only: no score, percentage or band. |
 | `pdpl` | [`pdpl-records-of-processing`](plugins/pdpl/skills/pdpl-records-of-processing/SKILL.md) | Interviews you about a processing activity and produces record-of-processing (RoPA) entries with the fields the Implementing Regulation requires. |
 | `pdpl` | [`pdpl-breach-triage`](plugins/pdpl/skills/pdpl-breach-triage/SKILL.md) | Triages a personal data breach: harm test, the 72-hour clock, draft notices to SDAIA and to data subjects, and an incident record. |
 | `pdpl` | [`pdpl-impact-assessment`](plugins/pdpl/skills/pdpl-impact-assessment/SKILL.md) | Screens whether an impact assessment (DPIA) is required, then drafts one with the required minimum elements and a risk register. |
@@ -27,9 +29,9 @@ The skills follow the open [Agent Skills](https://agentskills.io) format: each i
 ## Example prompts
 
 **NDI (`ndi`)**
-- "I've attached our draft Data Management Policy and the NDI v2.0 PDF. Is the policy ready to upload as evidence for DG.MQ.2 Level 2? What is missing?"
+- "I've attached our draft Data Management Policy. Is it ready to upload as evidence for DG.MQ.2 Level 2? What is missing?"
 - «راجع قرار تشكيل مكتب إدارة البيانات المرفق كدليل للسؤال DG.MQ.3 المستوى الأول، وما الذي ينقصه قبل الرفع؟»
-- "Plan the evidence for Data Quality (DQ.MQ.1 to DQ.MQ.4) at Level 3. The NDI PDF is attached and the filling window closes on 15 March 2027. Give owners, file names and deadlines."
+- "Plan the evidence for Data Quality (DQ.MQ.1 to DQ.MQ.4) at Level 3. The filling window closes on 15 March 2027. Give owners, file names and deadlines."
 - "Run an NDI self-assessment for the Data Governance and Personal Data Protection domains and give me a gap register and a 12-month roadmap." (This starts an interview: the skill asks about each question before it estimates anything.)
 
 **PDPL (`pdpl`)**
@@ -128,7 +130,7 @@ Check with `gemini skills list`. Tested (install and skill discovery, Gemini CLI
 
 ## What version 0.1.0 contains
 
-Six skills in two plugins, their reference files, evaluation cases (`evals/`) and documentation. All Markdown and JSON, plus a PNG icon per plugin; no code.
+Six skills in two plugins, their reference files, evaluation cases (`evals/`) and documentation. All Markdown and JSON, plus a PNG icon per plugin; no code. The NDI reference files hold the acceptance evidence and criteria for all 252 levels of NDI v2.0.
 
 ## Sources and versions
 
@@ -141,7 +143,7 @@ Six skills in two plugins, their reference files, evaluation cases (`evals/`) an
 | PDPL | Implementing Regulation; Regulation on Personal Data Transfer outside the Kingdom; SDAIA guidelines | as listed in each skill |
 | PDPL | Draft amendments to the Implementing Regulation (public consultation 6 October to 5 November 2026) | **not in force**; flagged only |
 
-All content was last verified on **4 December 2026**. Each skill warns you when it is more than six months older than the conversation date. SDAIA's material is summarised and cited, not reproduced: the NDI references give identifiers, page numbers and short summaries, and the skills read SDAIA's criteria from your own copy of the document. See [NOTICE](NOTICE).
+All content was last verified on **4 December 2026**. Each skill warns you when it is more than six months older than the conversation date. The NDI references restate SDAIA's level descriptions, acceptance evidence and acceptance criteria, closely paraphrased with SDAIA's wording in quotation marks where quoted, and were checked against the English and Arabic PDFs of NDI v2.0 on 6 December 2026. That material is SDAIA's and is not covered by Goava's licence: see [NOTICE](NOTICE).
 
 ## Human in the loop
 
@@ -150,7 +152,7 @@ These skills draft; people decide. A qualified person must review every output b
 ## Licence
 
 - Everything in this repository: [CC BY 4.0](LICENSE). The repository contains no code. When you reuse it, credit it as: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
-- SDAIA and NDMO material and the laws themselves are not covered by the licence: see [NOTICE](NOTICE).
+- SDAIA and NDMO material, including the NDI acceptance evidence and criteria restated in the NDI reference files, and the laws themselves are not covered by the licence: see [NOTICE](NOTICE).
 
 See also [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).
 

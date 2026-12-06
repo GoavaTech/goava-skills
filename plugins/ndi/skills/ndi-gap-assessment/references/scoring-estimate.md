@@ -7,7 +7,7 @@ Every output that uses this method carries the label: **Internal estimate — no
 ## 1. Estimate the level of one question
 
 1. Start at level 0.
-2. Go up one level at a time. A level counts as **reached** only if everything it needs is in place **and**, where the level is cumulative (see `index-method.md`), every lower level is reached. Take the evidence items from Appendix I of the user's NDI v2.0 PDF when provided; otherwise judge against the level summary in `questions-<domain>.md` and say so.
+2. Go up one level at a time. A level counts as **reached** only if everything it needs is in place **and**, where the level is cumulative (see `index-method.md`), every lower level is reached. Take the evidence items and their criteria from the level's evidence list in `questions-<domain>.md` (or from NDI pages the user attached, where they differ).
 3. For each item, record what the user told you:
    - **Seen**: the user shared the document or quoted it and it meets the criteria listed.
    - **Stated**: the user says it exists and is approved, but you have not seen it.
@@ -29,7 +29,7 @@ For each specification cited at a level up to the target level:
 - **Gap** if the level that cites it is not reached, or the user says the requirement is not implemented.
 - **Likely met** if its level is reached with Seen evidence; **Unverified** if only Stated.
 - Do not grade specifications as partly compliant. Where the user's evidence covers only part of a specification, mark it a gap and say which part is missing.
-- Note that a specification's own text (NDMO standards) can ask for more than the NDI acceptance criteria. These skills summarise the NDI criteria only; recommend reading the specification itself before claiming compliance.
+- Note that a specification's own text (NDMO standards) can ask for more than the NDI acceptance criteria. These skills carry the NDI acceptance criteria only, not the specifications' full text; recommend reading the specification itself before claiming compliance.
 
 ## 4. Priorities for the roadmap
 

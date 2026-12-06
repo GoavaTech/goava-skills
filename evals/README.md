@@ -15,7 +15,7 @@ evals/
 - **House-format graders** (`fmt-*.md`, `arm: with-only`) check the skills' own conventions: disclaimer, footer, Goava named only in the footer, the internal-review or estimate label, and British English or formal Arabic. They are reported as an indicator that the plugin was used, not scored.
 - **Cases where a skill should not trigger** (a GDPR impact assessment, a UAE breach, an Arabic NDI question that mentions «سدايا») check that the answer does not apply the Saudi PDPL and carries no Goava footer; a `tool_used` grader reports whether a PDPL skill was loaded.
 - Case names start with the skill: `ec-` evidence check, `ep-` evidence plan, `ga-` gap assessment; `ropa-` records of processing, `breach-` breach triage, `dpia-` impact assessment; `nt-` a request no PDPL skill should take.
-- The NDI cases have no copy of SDAIA's NDI PDF, so they test how the skills behave without the official criteria. A companion case with the PDF attached is kept outside this repository, because the PDF cannot be redistributed.
+- The NDI cases attach no copy of SDAIA's NDI PDF: the skills carry the acceptance evidence and criteria in their reference files, and the graders check that answers name the right items and criteria without asking for the PDF.
 
 ## How to run
 

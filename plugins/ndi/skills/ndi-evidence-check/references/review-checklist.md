@@ -5,7 +5,7 @@ Sources: SDAIA, *National Data Index*, version 2.0, November 2026, English editi
 ## A. Identify
 
 1. Question ID and level the file is meant for (e.g. DQ.MQ.1 L2). If the user does not know, propose the most likely one from the document's content and ask them to confirm before giving a verdict.
-2. Which evidence item of that level it is, read from Appendix I of the user's NDI v2.0 PDF at the pages given in `questions-<domain>.md`, and its related specification, if any. Without the official pages, say the check rests on the level summary only.
+2. Which evidence item of that level it is, from the level's evidence list in `questions-<domain>.md`, and its related specification, if any. If the user attached NDI pages, prefer them where they differ, and say so.
 3. Whether the same file is meant to serve several items or levels. Allowed, but every item's criteria must be met.
 
 ## B. File checks (submission rules)
@@ -22,7 +22,7 @@ Sources: SDAIA, *National Data Index*, version 2.0, November 2026, English editi
 
 ## C. Content checks (acceptance criteria)
 
-For each acceptance criterion of the evidence item, as read from Appendix II of the official NDI v2.0 (cite item and page):
+For each acceptance criterion of the evidence item (the elements after "must show:" in `questions-<domain>.md`, from Appendix II of NDI v2.0; cite the page):
 - **Met**: the document clearly contains it. Quote the section heading or page of the user's document as proof.
 - **Partly met**: something is there but incomplete (for example KPIs without targets, a plan without dates).
 - **Not met**: absent.

@@ -7,10 +7,10 @@ All notable changes are recorded here. Versions follow [Semantic Versioning](htt
 ### Added
 - Marketplace `ndi-pdpl-skills` with two plugins.
 - `ndi` (SDAIA National Data Index v2.0, November 2026):
-  - `ndi-evidence-check` — review a draft evidence file against its question and level (criteria read from the user's copy of the NDI) and the submission rules; verdict per evidence item only.
-  - `ndi-evidence-plan` — evidence list, owners, file names and deadline plan per question and target level.
+  - `ndi-evidence-check` — review a draft evidence file against the acceptance criteria of its question and level and the submission rules; verdict per evidence item only.
+  - `ndi-evidence-plan` — evidence list with what each item must show, owners, file names and deadline plan per question and target level.
   - `ndi-gap-assessment` — internal self-assessment interview, estimates per question with counts only (no score, percentage or band), specification gaps by priority, gap register and roadmap.
-  - References for all 42 questions and 252 levels (IDs, level names, related specifications, English and Arabic page numbers, changed-in-v2.0 flags and a short summary per level; not SDAIA's acceptance evidence or criteria), the 191 cited specifications with priorities and government-only flags, the evidence rules, and Arabic NDI terms and fixed lines.
+  - References for all 42 questions and 252 levels: IDs, level names, related specifications, English and Arabic page numbers, changed-in-v2.0, builds-on and private-organisation flags, and each level's meaning, acceptance evidence items and acceptance criteria (a close paraphrase of SDAIA's English edition, partly quoted, checked against the English and Arabic PDFs on 6 December 2026). The skills work from these by default; the user's copy of the NDI is optional and overrides them if attached. Plus the 191 cited specifications with priorities and government-only flags, the evidence rules, and Arabic NDI terms and fixed lines.
 - `pdpl` (Personal Data Protection Law and Implementing Regulation, as in force on 4 December 2026):
   - `pdpl-records-of-processing` — record of processing activities entries.
   - `pdpl-breach-triage` — breach triage, 72-hour clock, draft notices and incident record.

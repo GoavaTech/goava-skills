@@ -107,7 +107,7 @@ The NDI terms in these lines come from the tables above; the rest is Goava's for
 **Every skill**
 - Disclaimer: «مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.»
 - Footer: «تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills»
-- Not checked against the full criteria: «لم يُجرَ التحقق مقابل معايير القبول الكاملة في المؤشر: لم تُرفق صفحات الملحق الثاني الرسمية.»
+- Edition used, when the user mentions a newer edition without attaching it: «تستند هذه الإجابة إلى الإصدار 2.0 من المؤشر الوطني للبيانات (نوفمبر 2026)، وقد لا تعكس إصداراً أحدث. أرفقوا الإصدار الأحدث لتُبنى الإجابة عليه.»
 - Declining a score: «لا يصدر الدرجة أو المستوى أو حالة الامتثال إلا تقييم سدايا، القائم على تدقيق الأدلة الداعمة والزيارات الميدانية لفرق التدقيق المتخصصة.»
 
 **ndi-evidence-check**
@@ -115,7 +115,7 @@ The NDI terms in these lines come from the tables above; the rest is Goava's for
 |---|---|
 | NDI evidence check | مراجعة دليل داعم للمؤشر الوطني للبيانات |
 | Internal review of this evidence item — not an NDI score, result or acceptance decision. | مراجعة داخلية لهذا الدليل — ليست درجة أو نتيجة في المؤشر الوطني للبيانات ولا قراراً بقبول الدليل. |
-| Document · Proposed file name · Related specification · Changed in v2.0 · Criteria read from | الوثيقة · اسم الملف المقترح · المواصفات ذات العلاقة · تغيّر في الإصدار 2.0 · مصدر معايير القبول |
+| Document · Proposed file name · Related specification · Changed in v2.0 · Criteria from | الوثيقة · اسم الملف المقترح · المواصفات ذات العلاقة · تغيّر في الإصدار 2.0 · مصدر معايير القبول |
 | Verdict for this evidence item | الحكم على هذا الدليل |
 | Ready to upload (internal review) | جاهز للرفع (مراجعة داخلية) |
 | Fix before upload | يحتاج إلى تصحيح قبل الرفع |
@@ -134,9 +134,9 @@ The NDI terms in these lines come from the tables above; the rest is Goava's for
 |---|---|
 | NDI evidence plan | خطة الأدلة الداعمة للمؤشر الوطني للبيانات |
 | Working plan — not an NDI score or a guarantee of acceptance. | خطة عمل — ليست درجة في المؤشر الوطني للبيانات ولا ضماناً لقبول الأدلة. |
-| Not based on the full NDI criteria: the official Appendix I pages were not provided. | لم تُبنَ الخطة على قائمة الأدلة الكاملة في المؤشر: لم تُرفق صفحات الملحق الأول الرسمية. |
-| Closing date · Evidence items read from · Assumptions | موعد إغلاق فترة التعبئة · مصدر قائمة الأدلة · الافتراضات |
+| Closing date · Evidence items from · Assumptions | موعد إغلاق فترة التعبئة · مصدر قائمة الأدلة · الافتراضات |
 | Summary · Evidence register · Milestones · Decisions for you | الملخص · سجل الأدلة الداعمة · المراحل الرئيسية · قرارات مطلوبة منكم |
+| What each item must show | ما يجب أن يتضمنه كل دليل |
 | Owner · Approver · Depends on · Draft due · Approval due · Upload due · Status | المسؤول · جهة الاعتماد · يعتمد على · موعد المسودة · موعد الاعتماد · موعد الرفع · الحالة |
 | Not started · Drafting · In review · Awaiting approval · Approved · Uploaded · Returned by auditor | لم يبدأ · قيد الإعداد · قيد المراجعة · بانتظار الاعتماد · معتمد · مرفوع · أُعيد للتصحيح |
 

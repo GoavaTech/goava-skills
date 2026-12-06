@@ -11,7 +11,7 @@ Sources: SDAIA, *National Data Index*, version 2.0, November 2026, English editi
 Rules for filling it:
 - One row per evidence **file**. If one specification needs several files, number them (`DG_C_1_4_1`, `DG_C_1_4_2`).
 - Include every level from 1 up to the target level where the level is cumulative (G10; see `index-method.md`).
-- Give the item a short name and the NDI page of its criteria; do not copy SDAIA's criteria into the register.
+- Give the item a short name and the NDI page of its criteria. Put what the item must show in the section below the register, by row number, not in a register column, so the table stays readable.
 - Maturity evidence without a specification: `<DOMAIN>_M_<n>`, numbered in order within the domain; keep the mapping (e.g. `DG_M_1` = DG.MQ.1 L1) in this register.
 - Add **one row for the approved authority matrix** (p. 95). It has no NDI naming example; suggest `DG_M_<n> Approved Authority Matrix.pdf` and tell the user the code is Goava's suggestion.
 - Status values: Not started, Drafting, In review, Awaiting approval, Approved, Uploaded, Returned by auditor.
