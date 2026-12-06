@@ -13,8 +13,8 @@ The references hold question and specification IDs, page numbers and short summa
 Install in Claude Code:
 
 ```
-/plugin marketplace add GoavaTech/goava-skills
-/plugin install ndi@goava-skills
+/plugin marketplace add GoavaTech/ndi-pdpl-skills
+/plugin install ndi@ndi-pdpl-skills
 ```
 
 See the [repository README](../../README.md) for other ways to install, example prompts, sources and the full disclaimer. Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); SDAIA material and the laws are excluded ([NOTICE](NOTICE)).

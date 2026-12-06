@@ -5,7 +5,7 @@ All notable changes are recorded here. Versions follow [Semantic Versioning](htt
 ## [0.1.0] — Unreleased
 
 ### Added
-- Marketplace `goava-skills` with two plugins.
+- Marketplace `ndi-pdpl-skills` with two plugins.
 - `ndi` (SDAIA National Data Index v2.0, November 2026):
   - `ndi-evidence-check` — review a draft evidence file against its question and level (criteria read from the user's copy of the NDI) and the submission rules; verdict per evidence item only.
   - `ndi-evidence-plan` — evidence list, owners, file names and deadline plan per question and target level.

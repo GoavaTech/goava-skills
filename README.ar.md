@@ -42,17 +42,17 @@
 
 ## التثبيت
 
-المستودع سوق إضافات لـ Claude Code ([plugin marketplace](https://docs.claude.com/en/docs/claude-code/plugin-marketplaces)) باسم `goava-skills` يضم إضافتين.
+المستودع سوق إضافات لـ Claude Code ([plugin marketplace](https://docs.claude.com/en/docs/claude-code/plugin-marketplaces)) باسم `ndi-pdpl-skills` يضم إضافتين.
 
 ### Claude Code
 
 ```
-/plugin marketplace add GoavaTech/goava-skills
-/plugin install ndi@goava-skills
-/plugin install pdpl@goava-skills
+/plugin marketplace add GoavaTech/ndi-pdpl-skills
+/plugin install ndi@ndi-pdpl-skills
+/plugin install pdpl@ndi-pdpl-skills
 ```
 
-ومن سطر الأوامر: `claude plugin marketplace add GoavaTech/goava-skills`، ثم `claude plugin install ndi@goava-skills` و`claude plugin install pdpl@goava-skills`.
+ومن سطر الأوامر: `claude plugin marketplace add GoavaTech/ndi-pdpl-skills`، ثم `claude plugin install ndi@ndi-pdpl-skills` و`claude plugin install pdpl@ndi-pdpl-skills`.
 
 ### Claude.ai وتطبيق Claude لسطح المكتب (رفع مهارة)
 
@@ -100,9 +100,9 @@
 يقرأ Codex [المهارات](https://developers.openai.com/codex/skills) من `~/.agents/skills/` ومن `.agents/skills/` داخل المستودع.
 
 ```
-codex plugin marketplace add GoavaTech/goava-skills
-codex plugin add ndi@goava-skills
-codex plugin add pdpl@goava-skills
+codex plugin marketplace add GoavaTech/ndi-pdpl-skills
+codex plugin add ndi@ndi-pdpl-skills
+codex plugin add pdpl@ndi-pdpl-skills
 ```
 
 أو انسخ مجلدات المهارات من `plugins/*/skills/` إلى `~/.agents/skills/`. وأشر إلى المهارة بكتابة `$`، أو اعرض المهارات بالأمر `/skills`. اختُبرت (التثبيت واكتشاف المهارات، Codex CLI بالإصدار 0.174.0).
@@ -122,8 +122,8 @@ codex plugin add pdpl@goava-skills
 يقرأ [Gemini CLI](https://geminicli.com/docs/cli/skills/) صيغة Agent Skills، وقد صار مخصصاً لتراخيص Gemini Code Assist Standard وEnterprise.
 
 ```
-gemini skills install https://github.com/GoavaTech/goava-skills.git --path plugins/ndi/skills
-gemini skills install https://github.com/GoavaTech/goava-skills.git --path plugins/pdpl/skills
+gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/ndi/skills
+gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/pdpl/skills
 ```
 
 وتحقق بالأمر `gemini skills list`. اختُبرت (التثبيت واكتشاف المهارات، Gemini CLI بالإصدار 0.72.0).
@@ -151,7 +151,7 @@ gemini skills install https://github.com/GoavaTech/goava-skills.git --path plugi
 
 ## الترخيص
 
-- كل محتوى المستودع: [CC BY 4.0](LICENSE)، ولا يتضمن المستودع أي شيفرة برمجية. وعند إعادة الاستخدام انسب العمل بهذه الصيغة: "Based on goava-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (واحذف عبارة "Changes were made." إن لم تُجرِ أي تغيير.)
+- كل محتوى المستودع: [CC BY 4.0](LICENSE)، ولا يتضمن المستودع أي شيفرة برمجية. وعند إعادة الاستخدام انسب العمل بهذه الصيغة: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (واحذف عبارة "Changes were made." إن لم تُجرِ أي تغيير.)
 - مواد سدايا ومكتب إدارة البيانات الوطنية ونصوص الأنظمة غير مشمولة بالترخيص؛ انظر [NOTICE](NOTICE).
 
 انظر أيضاً [CONTRIBUTING.md](CONTRIBUTING.md) و[SECURITY.md](SECURITY.md) و[CHANGELOG.md](CHANGELOG.md).

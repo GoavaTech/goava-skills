@@ -19,7 +19,7 @@ Pull requests that add any of the above will be declined, unless the maintainers
 Report a security issue, a harmful or wrong instruction in a skill, or content that should not be here (for example copied third-party text or personal data):
 
 - through GitHub's private vulnerability reporting on this repository (it will be enabled when the repository is published), or
-- by email to **security@goava.sa**, with the subject "goava-skills security".
+- by email to **security@goava.sa**, with the subject "ndi-pdpl-skills security".
 
 Please do not open a public issue for a security problem. Include the file, the line or section, and what happens. We acknowledge reports within five working days.
 

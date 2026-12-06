@@ -13,8 +13,8 @@ The skills apply the texts in force on 4 December 2026. Where the draft amendmen
 Install in Claude Code:
 
 ```
-/plugin marketplace add GoavaTech/goava-skills
-/plugin install pdpl@goava-skills
+/plugin marketplace add GoavaTech/ndi-pdpl-skills
+/plugin install pdpl@ndi-pdpl-skills
 ```
 
 **Disclaimer.** Every output is a draft for review by a qualified person. It is not legal advice and not SDAIA's position. These skills are independent of SDAIA and NDMO and are not affiliated with or endorsed by them. See the [root README](../../README.md) and [DISCLAIMER](../../DISCLAIMER.md).
