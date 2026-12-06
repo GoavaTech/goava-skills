@@ -4,10 +4,10 @@ Test cases for the six skills, in the format of Claude Code's `claude plugin eva
 
 ```
 evals/
-  goava-ndi/<case>/prompt.md              # the user prompt, with any input document inline
-  goava-ndi/<case>/graders/NN-<name>.md   # one property per file, LLM-graded
-  goava-ndi/<case>/graders/fmt-<name>.md  # house-format properties (arm: with-only), reported, not scored
-  goava-pdpl/<case>/...
+  ndi/<case>/prompt.md              # the user prompt, with any input document inline
+  ndi/<case>/graders/NN-<name>.md   # one property per file, LLM-graded
+  ndi/<case>/graders/fmt-<name>.md  # house-format properties (arm: with-only), reported, not scored
+  pdpl/<case>/...
 ```
 
 - `prompt.md` has front matter (`max_turns`, `allowed_tools`) and a realistic prompt in English or Arabic. Each prompt asks for a complete answer in one turn, so it can be graded without follow-up questions.
@@ -23,8 +23,8 @@ evals/
 
 ```
 mkdir -p /tmp/goava-eval
-cp -r plugins/goava-ndi /tmp/goava-eval/ && cp -r evals/goava-ndi /tmp/goava-eval/goava-ndi/evals
-claude plugin eval /tmp/goava-eval/goava-ndi --no-publish --runs 1 -j 3 --judge-model sonnet --threshold 0 --max-cost-usd 10
+cp -r plugins/ndi /tmp/goava-eval/ && cp -r evals/ndi /tmp/goava-eval/ndi/evals
+claude plugin eval /tmp/goava-eval/ndi --no-publish --runs 1 -j 3 --judge-model sonnet --threshold 0 --max-cost-usd 10
 ```
 
 - `--no-publish` keeps the HTML report on your machine. Without it the command publishes the report to claude.ai by default.

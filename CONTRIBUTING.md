@@ -17,8 +17,8 @@ Each skill must work on its own (for example when uploaded to Claude.ai as a zip
 
 | File | Copies in |
 |---|---|
-| `references/questions-*.md` (14 files), `index-method.md`, `evidence-rules.md`, `terms-ar.md` | all three `goava-ndi` skills |
-| `references/pdpl-basics.md`, `references/pending-draft-2026.md` | all three `goava-pdpl` skills |
+| `references/questions-*.md` (14 files), `index-method.md`, `evidence-rules.md`, `terms-ar.md` | all three `ndi` skills |
+| `references/pdpl-basics.md`, `references/pending-draft-2026.md` | all three `pdpl` skills |
 | `LICENSE`, `NOTICE` | the repository root and both plugin folders |
 
 ## When a source changes

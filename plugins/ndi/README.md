@@ -1,4 +1,4 @@
-# goava-ndi
+# ndi
 
 Three skills for SDAIA's National Data Index (NDI, «المؤشر الوطني للبيانات», «نضيء»), version 2.0 (November 2026):
 
@@ -14,7 +14,7 @@ Install in Claude Code:
 
 ```
 /plugin marketplace add GoavaTech/goava-skills
-/plugin install goava-ndi@goava-skills
+/plugin install ndi@goava-skills
 ```
 
 See the [repository README](../../README.md) for other ways to install, example prompts, sources and the full disclaimer. Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); SDAIA material and the laws are excluded ([NOTICE](NOTICE)).
