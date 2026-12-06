@@ -26,7 +26,7 @@ each skill folder, so that a single skill copied or uploaded on its own
 keeps it.
 
 MATERIAL EXCLUDED FROM THE LICENCE
-------------------------------------
+----------------------------------
 Goava grants no rights in the following, which belong to their owners:
 
 1. Material of the Saudi Data and AI Authority (SDAIA) and the National Data
@@ -41,14 +41,15 @@ Goava grants no rights in the following, which belong to their owners:
    without the PDF. That content remains SDAIA's material, and Goava's
    CC BY 4.0 licence does not cover it or grant any right in it. Goava
    includes it on the basis that the NDI is an official document issued by
-   a government authority, and that Article 4 of the Saudi Copyright Law
-   (Royal Decree No. M/41 of 2 Rajab 1424 AH) excludes laws, decisions of
-   administrative bodies and official documents from copyright protection.
-   This is Goava's understanding, not legal advice. To ask for a correction
-   or for removal of any of this material, write to info@goava.sa. Elsewhere the repository
-   cites SDAIA's material with identifiers, page numbers, single terms and
-   short quotations. SDAIA's original documents are authoritative; read and
-   use them under SDAIA's own terms.
+   a government authority, and that Article 4(1) of the Saudi Copyright Law
+   (Royal Decree No. M/41 of 2 Rajab 1424 AH, as amended) excludes laws,
+   decisions of administrative bodies and all official documents from
+   copyright protection. This is Goava's understanding, not legal advice.
+   To ask for a correction or for removal of any of this material, write to
+   info@goava.sa. Elsewhere the repository cites SDAIA's material with
+   identifiers, page numbers, single terms and short quotations. SDAIA's
+   original documents are authoritative; read and use them under SDAIA's
+   own terms.
 
 2. Laws and regulations, including the Personal Data Protection Law, its
    Implementing Regulation, the Regulation on Personal Data Transfer outside

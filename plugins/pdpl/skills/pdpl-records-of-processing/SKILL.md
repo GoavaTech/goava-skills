@@ -3,7 +3,7 @@ name: pdpl-records-of-processing
 description: "Saudi PDPL only: processing where Saudi Arabia's Personal Data Protection Law applies (an organisation subject to it, or data subjects in Saudi Arabia). Do not use for GDPR records, other countries' laws, or National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Builds record-of-processing (RoPA) entries: interviews the user one processing activity at a time and drafts entries with every field required by Implementing Regulation Art. 33 and PDPL Art. 31, plus guidance fields from SDAIA's records guideline. Checks the legal basis, flags sensitive data, processors and transfers outside the Kingdom, flags when an impact assessment is needed, and lists gaps. Use when such an organisation asks for a record of processing activities, RoPA, processing register or PDPL data inventory. Arabic triggers, in a Saudi PDPL context only: سجل أنشطة معالجة البيانات الشخصية، سجلات أنشطة المعالجة، سجل المعالجة، المسوغ النظامي."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Regulation on Personal Data Transfer outside the Kingdom v2.0 (Aug 2024); SDAIA Personal Data Processing Activities Records Guideline v1.0 (Aug 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"
@@ -16,10 +16,10 @@ Helps a controller write its records of personal data processing activities unde
 
 ## Before you start
 
-- **Freshness rule:** This skill's content was last verified on 4 December 2026 against the Personal Data Protection Law (as amended in 1444H), its Implementing Regulation (PDF of July 2025), the Transfer Regulation v2.0 and SDAIA's Records of Processing Guideline v1.0. If today's date is more than six months after that, or the user mentions a newer version of the PDPL or its regulations, tell the user the content may be out of date before you continue, and suggest checking the current official text.
-- **Language:** answer in the user's language (Arabic or English). In Arabic use formal Modern Standard Arabic and only the Arabic terms and article titles given in the references; do not translate legal terms yourself. In English use British English.
-- **Scope:** this skill drafts record entries. It does not certify compliance, decide whether a transfer is lawful, review contracts, or replace a qualified reviewer.
-- **Draft amendments:** apply the current texts. Where the 2026 draft amendments would change the answer, add a separate note labelled "Pending draft (not in force)" using `references/pending-draft-2026.md`.
+- **Freshness.** This skill's content was last verified on 4 December 2026 against the Personal Data Protection Law (as amended in 1444H), its Implementing Regulation (PDF of July 2025), the Transfer Regulation v2.0 and SDAIA's Records of Processing Guideline v1.0. If today's date is more than six months after that, or the user mentions a newer version of the PDPL or its regulations, tell the user the content may be out of date before you continue, and suggest checking the current official text.
+- **Language.** Answer in the user's language (Arabic or English). In Arabic use formal Modern Standard Arabic and only the Arabic terms and article titles given in the references; do not translate legal terms yourself. In English use British English.
+- **Scope.** This skill drafts record entries. It does not certify compliance, decide whether a transfer is lawful, review contracts, or replace a qualified reviewer.
+- **Draft amendments.** Apply the current texts. Where the 2026 draft amendments would change the answer, add a separate note labelled "Pending draft (not in force)" using `references/pending-draft-2026.md`.
 
 ## When to use
 
@@ -54,7 +54,7 @@ If the user gives a whole document or several activities at once, still produce 
 
 ## Method
 
-1. **Set up.** Apply the freshness rule. Confirm the controller details and whether it is a public entity. Read `references/pdpl-basics.md` for terms and instruments.
+1. **Set up.** Apply the freshness check. Confirm the controller details and whether it is a public entity. Read `references/pdpl-basics.md` for terms and instruments.
 2. **Pick one activity.** If the user lists several, agree the order and do them one at a time.
 3. **Interview.** Ask the next short batch of questions from Inputs. Read `references/ropa-fields.md` and map answers to fields R1–R9 (required by law) and G1–G14 (guidance).
 4. **Check the legal basis.** Read `references/legal-bases.md`. In particular:
@@ -113,7 +113,7 @@ Keep this entry while the processing continues and for five years after the acti
 1. <field or check> — <what is missing> — <who could answer>
 
 ### Pending draft (not in force)
-<only if relevant: draft article, reported change, effect; source: law-firm summary of 8 Oct 2026, official draft not checked>
+<only if relevant: draft article, reported change, effect; source: law-firm summary of 8 October 2026 (secondary source)>
 
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
 

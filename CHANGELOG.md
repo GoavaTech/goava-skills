@@ -2,6 +2,15 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] — 2026-12-06
+
+### Changed
+- READMEs (English and Arabic): the opening now gives the sources, their versions and verification dates, and the maintainer; the disclaimer is stated once, near the top. Install notes for other tools name the versions with which installation was verified.
+- Evaluation cases: `evals/README.md` describes the 36 cases by skill and what each tests; `evals/results.md` gives the recorded results with the date of each run.
+- NOTICE: the Copyright Law citation now names Article 4(1) and notes that the Law has been amended.
+- PDPL skills: notes on the 2026 draft amendments name their source as a law-firm summary of 8 October 2026 (secondary source). The impact assessment skill lists the Rules Governing the National Register of Controllers and the Rules for Appointing Personal Data Protection Officer among its sources.
+- README.ar.md: the Arabic title of the Regulation on Personal Data Transfer outside the Kingdom now matches the official text («لائحة نقل البيانات الشخصية إلى خارج المملكة»).
+
 ## [0.1.1] — 2026-12-06
 
 ### Changed

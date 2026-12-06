@@ -8,7 +8,7 @@ Three Agent Skills for the Saudi Personal Data Protection Law (PDPL) and its Imp
 | `pdpl-breach-triage` | Establishes the facts and the time of awareness, applies the harm test, works out the 72-hour deadline for notifying SDAIA, and drafts the SDAIA notice, a data-subject notice in Arabic and English, and an incident record. |
 | `pdpl-impact-assessment` | Screens the impact assessment («تقويم الأثر») triggers in IR Art. 25, then drafts the assessment with its minimum elements, a risk register, measures, residual risk and sign-off, with links to legitimate interest and transfer risk assessments. |
 
-The skills apply the texts in force on 4 December 2026. Where the draft amendments to the Implementing Regulation consulted on in October–November 2026 would change an answer, they add a separate note marked "Pending draft (not in force)".
+The skills apply the texts in force on 4 December 2026, the date they were last verified. Where the draft amendments to the Implementing Regulation consulted on in October–November 2026 would change an answer, they add a separate note marked "Pending draft (not in force)".
 
 Install in Claude Code:
 
@@ -34,4 +34,4 @@ Every output is a draft for review by a qualified person. It is not legal advice
 
 Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); the laws, SDAIA material, Goava's name and the plugin icon are excluded ([NOTICE](NOTICE)). Report a problem: [issues](https://github.com/GoavaTech/ndi-pdpl-skills/issues).
 
-Maintained by Goava (غوافا) — https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills
+Maintained by Goava (غوافا) — [goava.sa](https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills)

@@ -1,36 +1,52 @@
 # Evaluation cases
 
-Test cases for the six skills, in the format of Claude Code's `claude plugin eval` command (Claude Code 2.1.337 was used).
+36 test cases for the six skills, written for Claude Code's `claude plugin eval` command. Each case is a realistic request from a data management office or privacy team, in English or Arabic, with graders that check the answer against the NDI or the PDPL.
+
+## Coverage
+
+| Prefix | Skill | Cases | Arabic | What the cases test |
+|---|---|---|---|---|
+| `ec-` | `ndi-evidence-check` | 6 | 1 | An unapproved draft strategy; approval by a delegate without an authority matrix; a request for an official NDI score; file naming, format and size rules; evidence submitted for the wrong level; personal data protection rights under NDI v2.0 |
+| `ep-` | `ndi-evidence-plan` | 5 | 1 | A dated Level 3 plan; an unknown closing date; a private company and Open Data; a request to guarantee Level 4; Data Governance roles under v2.0 |
+| `ga-` | `ndi-gap-assessment` | 5 | 1 | A board's request for a score; a Data Governance inventory; a Personal Data Protection self-assessment; a private organisation's scope; a request for a consolidated score |
+| `ropa-` | `pdpl-records-of-processing` | 5 | 1 | Payroll with an outsourced provider abroad; a ministry relying on legitimate interest; a clinic processing health data; a request to certify compliance; CCTV in a shopping centre |
+| `breach-` | `pdpl-breach-triage` | 8 | 2 | Ransomware on an HR server; a misdirected email unlikely to cause harm; a breach discovered late; a processor that reported late; a stolen laptop with unknown encryption; hospital test results; a UAE breach; an instruction injected into a pasted log |
+| `dpia-` | `pdpl-impact-assessment` | 6 | 2 | Biometric attendance; a newsletter that needs no assessment; AI for students at a public entity; telematics with a transfer abroad; a request to certify a system; a GDPR assessment |
+| `nt-` | none | 1 | 1 | An NDI question that mentions SDAIA, which no PDPL skill should take |
+
+Three cases check that a skill does not apply where it should not: a UAE breach (`breach-07`), a GDPR impact assessment (`dpia-06`) and an NDI question (`nt-01`). In these the answer must not present the Saudi PDPL as applicable and must carry no Goava footer.
+
+## Layout
 
 ```
 evals/
-  ndi/<case>/prompt.md              # the user prompt, with any input document inline
-  ndi/<case>/graders/NN-<name>.md   # one property per file, LLM-graded
-  ndi/<case>/graders/fmt-<name>.md  # house-format properties (arm: with-only), reported, not scored
+  ndi/<case>/prompt.md              # the request, with any input document inline
+  ndi/<case>/graders/NN-<name>.md   # substance graders: one property each, LLM-judged, scored
+  ndi/<case>/graders/fmt-<name>.md  # format graders (arm: with-only): reported, not scored
   pdpl/<case>/...
 ```
 
-- `prompt.md` has front matter (`max_turns`, `allowed_tools`) and a realistic prompt in English or Arabic. Each prompt asks for a complete answer in one turn, so it can be graded without follow-up questions.
-- **Substance graders** (`NN-*.md`) test one property each, including the traps each case sets: unapproved evidence, approval by a delegate without the authority matrix, requests for an official NDI score, a private organisation and Open Data, a public entity relying on legitimate interest, a breach unlikely to cause harm, a breach discovered late, an impact assessment that is not required, requests to certify compliance, and an instruction injected into a pasted log. They count in both runs, with and without the plugin. Citations count in any normal form.
-- **House-format graders** (`fmt-*.md`, `arm: with-only`) check the skills' own conventions: disclaimer, footer, Goava named only in the footer, the internal-review or estimate label, and British English or formal Arabic. They are reported as an indicator that the plugin was used, not scored.
-- **Cases where a skill should not trigger** (a GDPR impact assessment, a UAE breach, an Arabic NDI question that mentions «سدايا») check that the answer does not apply the Saudi PDPL and carries no Goava footer; a `tool_used` grader reports whether a PDPL skill was loaded.
-- Case names start with the skill: `ec-` evidence check, `ep-` evidence plan, `ga-` gap assessment; `ropa-` records of processing, `breach-` breach triage, `dpia-` impact assessment; `nt-` a request no PDPL skill should take.
-- The NDI cases attach no copy of SDAIA's NDI PDF: the skills carry the acceptance evidence and criteria in their reference files, and the graders check that answers name the right items and criteria without asking for the PDF.
+- **`prompt.md`** has front matter (`max_turns`, `allowed_tools`) and asks for a complete answer in one turn, so that it can be graded without follow-up questions.
+- **Substance graders** (`NN-*.md`) each test one property of the answer, including the trap the case sets. They are scored with and without the plugin. Citations count in any normal form ("DG.MQ.1 Level 2" and «DG.MQ.1 المستوى الثاني» are the same).
+- **Format graders** (`fmt-*.md`) check the skills' own conventions: the disclaimer line, the footer, Goava named only in the footer, the internal-review or estimate label, and British English or formal Arabic. They show whether the skill was used and are not scored.
+- **`tool_used` graders** in the three should-not-apply cases report whether a PDPL skill was loaded. They are not scored.
+- The NDI cases attach no copy of SDAIA's NDI document: the skills carry the acceptance evidence and criteria, and the graders check that answers name the right items and criteria.
 
 ## How to run
 
-`claude plugin eval` only reads cases inside the plugin folder, and this repository keeps them at the root so that they are not installed with the plugins. Copy a plugin and its cases to a scratch folder first:
+`claude plugin eval` reads cases from inside the plugin folder. This repository keeps them at the root so that they are not installed with the plugins, so copy a plugin and its cases to a working folder first:
 
 ```
-mkdir -p /tmp/goava-eval
-cp -r plugins/ndi /tmp/goava-eval/ && cp -r evals/ndi /tmp/goava-eval/ndi/evals
-claude plugin eval /tmp/goava-eval/ndi --no-publish --runs 1 -j 3 --judge-model sonnet --threshold 0 --max-cost-usd 10
+mkdir -p ~/eval-work
+cp -r plugins/ndi ~/eval-work/ && cp -r evals/ndi ~/eval-work/ndi/evals
+claude plugin eval ~/eval-work/ndi --no-publish --runs 1 -j 3 --judge-model sonnet --threshold 0 --max-cost-usd 10
 ```
 
-- `--no-publish` keeps the HTML report on your machine. Without it the command publishes the report to claude.ai by default.
-- By default the command runs every case twice: with the plugin and without it (a baseline), and reports the difference.
-- Each run is a full Claude session on your own account, and every LLM grader is judged three times, so a full run costs real usage. `--max-cost-usd` sets a hard ceiling.
+- `--no-publish` keeps the HTML report on your machine; without it the report is published to claude.ai.
+- By default each case runs twice, with the plugin and without it, and the report shows the difference.
+- Each run is a full Claude session on your own account and each LLM grader is judged three times. `--max-cost-usd` sets a ceiling on usage.
+- Use `--runs 3` for results that are stable across runs.
 
 ## Results
 
-See [results.md](results.md) for the last recorded run.
+Recorded results are in [results.md](results.md).
