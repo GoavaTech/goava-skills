@@ -1,6 +1,6 @@
 # Pending draft amendments to the Implementing Regulation (2026)
 
-Sources: Bird & Bird, "Saudi Arabia: SDAIA returns with a revised draft of changes to the Data Protection Regulations", published 8 October 2026 (law-firm summary; secondary source). The official draft text published by SDAIA for consultation was **not** checked.
+Source: Bird & Bird, "Saudi Arabia: SDAIA returns with a revised draft of changes to the Data Protection Regulations", published 8 October 2026. This is a law-firm summary, a secondary source; this file has not been verified against the consultation draft SDAIA published.
 Paraphrased by Goava; not SDAIA's text.
 
 This file is identical in the three pdpl skills.
@@ -9,11 +9,11 @@ This file is identical in the three pdpl skills.
 
 - SDAIA held a public consultation on revised draft amendments to the Implementing Regulation from 6 October to 5 November 2026. It follows an earlier draft consulted on in April 2025, which the summary says was not finalised.
 - As of 4 December 2026 the amendments are **not adopted and not in force**. The current Implementing Regulation applies.
-- Everything below comes from one law-firm summary. Article numbers are the draft's numbers as the summary reports them. The final text may differ or may never be adopted.
+- Everything below comes from that summary. Article numbers are the draft's numbers as the summary reports them. The final text may differ or may never be adopted.
 
 ## How to use this file
 
-Always answer on the current law first. Then, only where a point below would change the answer, add a separate note headed **Pending draft (not in force)** (Arabic: «مسودة تعديلات قيد الدراسة (غير نافذة)») that says what the draft would change, cites the draft article as "draft Art. n (secondary source)", and says the official draft was not checked.
+Always answer on the current law first. Then, only where a point below would change the answer, add a separate note headed **Pending draft (not in force)** (Arabic: «مسودة تعديلات قيد الدراسة (غير نافذة)») that says what the draft would change, cites the draft article as "draft Art. n (secondary source)", and names the source as a law-firm summary of 8 October 2026.
 
 ## All reported changes
 

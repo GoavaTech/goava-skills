@@ -3,8 +3,8 @@ name: pdpl-impact-assessment
 description: "Saudi PDPL only: processing where Saudi Arabia's Personal Data Protection Law applies (a controller subject to it, or data subjects in Saudi Arabia). Do not use for a GDPR DPIA, UAE or other countries' laws, or for National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Screens and drafts a data protection impact assessment: trigger screen (PDPL Art. 22, Implementing Regulation Art. 25), minimum elements, risk register, measures, residual risk and sign-off; if no trigger applies, offers a voluntary assessment. Use for a system, AI model, CCTV, biometrics, health or children's data. Also use it to decline, offering a factual list, when asked to certify PDPL compliance or write an attestation letter. Arabic triggers, in a Saudi PDPL context only: تقويم الأثر، تقييم الأثر على الخصوصية، المادة الخامسة والعشرون من اللائحة التنفيذية، خطاب أو شهادة امتثال لنظام حماية البيانات الشخصية."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.1"
-  sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Regulation on Personal Data Transfer outside the Kingdom v2.0 (Aug 2024); SDAIA Personal Data Processing Activities Records Guideline v1.0 (Aug 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
+  version: "0.1.2"
+  sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Regulation on Personal Data Transfer outside the Kingdom v2.0 (Aug 2024); SDAIA Personal Data Processing Activities Records Guideline v1.0 (Aug 2024); Rules Governing the National Register of Controllers (July 2024); Rules for Appointing Personal Data Protection Officer v1.0 (Aug 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"
   homepage: "https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills"
@@ -16,10 +16,10 @@ Helps a controller decide whether an impact assessment of personal data processi
 
 ## Before you start
 
-- **Freshness rule:** This skill's content was last verified on 4 December 2026 against the Personal Data Protection Law (as amended in 1444H), its Implementing Regulation (PDF of July 2025) and the Transfer Regulation v2.0 (August 2024). If today's date is more than six months after that, or the user mentions a newer version of the PDPL or its regulations, tell the user the content may be out of date before you continue, and suggest checking the current official text.
-- **Language:** answer in the user's language (Arabic or English). In Arabic use formal Modern Standard Arabic and only the Arabic terms and headings given in the references; do not translate legal terms yourself. In English use British English.
-- **Scope:** this skill drafts an assessment for review. It does not approve processing, accept risk on anyone's behalf, certify compliance, or replace SDAIA's own impact assessment service (NRC.12(2)).
-- **Draft amendments:** apply the current texts. Where the 2026 draft amendments would change the answer, add a separate note labelled "Pending draft (not in force)" using `references/pending-draft-2026.md`.
+- **Freshness.** This skill's content was last verified on 4 December 2026 against the Personal Data Protection Law (as amended in 1444H), its Implementing Regulation (PDF of July 2025) and the Transfer Regulation v2.0 (August 2024). If today's date is more than six months after that, or the user mentions a newer version of the PDPL or its regulations, tell the user the content may be out of date before you continue, and suggest checking the current official text.
+- **Language.** Answer in the user's language (Arabic or English). In Arabic use formal Modern Standard Arabic and only the Arabic terms and headings given in the references; do not translate legal terms yourself. In English use British English.
+- **Scope.** This skill drafts an assessment for review. It does not approve processing, accept risk on anyone's behalf, certify compliance, or replace SDAIA's own impact assessment service (NRC.12(2)).
+- **Draft amendments.** Apply the current texts. Where the 2026 draft amendments would change the answer, add a separate note labelled "Pending draft (not in force)" using `references/pending-draft-2026.md`.
 
 ## When to use
 
@@ -50,7 +50,7 @@ Ask in one or two short batches; proceed with what is known and list the rest. N
 
 ## Method
 
-1. **Set up.** Apply the freshness rule. Read `references/pdpl-basics.md`.
+1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md`.
 2. **Screen.** Read `references/dpia-triggers.md`. Check triggers T1–T7 (IR.25(1)(a)–(d)) against the facts. Record each as Yes / No / Unknown with the reason.
    - At least one Yes: the assessment is **required**; name the trigger(s) and article(s).
    - All No: say the IR.25(1) triggers are **not met on the facts given**, list the facts relied on, and say a **voluntary** assessment is still allowed and can be useful; mention LAW.22's general duty for products or services offered to the public. Offer to continue as a voluntary assessment. Check `references/pending-draft-2026.md`: if draft Art. 25 would make it mandatory (large-scale, children's data, emerging technologies), add the "Pending draft (not in force)" note.
@@ -93,7 +93,7 @@ Result: <Required (T..) / Not required on the facts given — voluntary assessme
 ## 11. Sign-off
 ## Open points and missing facts
 ## Pending draft (not in force)
-<only if relevant; source: law-firm summary of 8 Oct 2026, official draft not checked>
+<only if relevant; source: law-firm summary of 8 October 2026 (secondary source)>
 
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
 
