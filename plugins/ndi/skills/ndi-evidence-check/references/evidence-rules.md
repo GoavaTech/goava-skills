@@ -25,7 +25,7 @@ General criteria for supporting evidence (guide p. 5, §3.1):
 | G3 | **Accurate:** each piece of evidence matches the acceptance criteria given for it. |
 | G4 | **Clear:** the content is legible and understandable. |
 | G5 | **Current:** the latest version, including the current year. (These skills read "including the current year" as a point to confirm against the platform's current instructions, not as an automatic failure for an earlier date.) |
-| G6 | **Approved by the entity.** (Read with N1–N2.) |
+| G6 | **Approved by the entity.** (Read with N1–N2.) A general criterion of the guide that applies to every piece of evidence, not only to items whose own criteria mention approval. These skills read it cautiously: an unapproved or draft document is not ready (Partial in a gap assessment, never Seen or Stated). When G6 decides a result, say it is the 2024 guide's general approval criterion, to be confirmed against the platform's current instructions; call it an item criterion only where the item's own criteria also require approval. |
 | G7 | **Named** according to the naming rules below, which follow the NDI document. |
 | G8 | **Allowed formats only:** `.pdf`, `.docx`, `.xlsx`, `.xls`, `.pptx`, `.jpg`, `.jpeg`, `.png`. |
 | G9 | **Maximum file size: 5 MB.** |
