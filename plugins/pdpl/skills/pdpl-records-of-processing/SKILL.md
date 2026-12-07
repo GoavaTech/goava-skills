@@ -3,7 +3,7 @@ name: pdpl-records-of-processing
 description: "Saudi PDPL only: processing where Saudi Arabia's Personal Data Protection Law applies (an organisation subject to it, or data subjects in Saudi Arabia). Do not use for GDPR records, other countries' laws, or National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Builds record-of-processing (RoPA) entries: interviews the user one processing activity at a time and drafts entries with every field required by Implementing Regulation Art. 33 and PDPL Art. 31, plus guidance fields from SDAIA's records guideline. Checks the legal basis, flags sensitive data, processors and transfers outside the Kingdom, flags when an impact assessment is needed, and lists gaps. Use when such an organisation asks for a record of processing activities, RoPA, processing register or PDPL data inventory. Arabic triggers, in a Saudi PDPL context only: سجل أنشطة معالجة البيانات الشخصية، سجلات أنشطة المعالجة، سجل المعالجة، المسوغ النظامي."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.3"
+  version: "0.2.0"
   sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Regulation on Personal Data Transfer outside the Kingdom v2.0 (Aug 2024); SDAIA Personal Data Processing Activities Records Guideline v1.0 (Aug 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"
@@ -50,7 +50,7 @@ Ask in short batches (three to five questions per turn), one activity at a time.
 10. Retention period for the data, overall and per category; what happens at the end.
 11. Security measures (organisational, administrative, technical).
 
-If the user gives a whole document or several activities at once, still produce one entry per activity, and ask only for what is missing.
+If the user gives a whole document or several activities at once, still produce one entry per activity, and ask only for what is missing. If the user pastes a processing activity card (from this or another pdpl skill), take its facts as answers and ask only for what it does not cover (see `references/activity-card.md`).
 
 ## Method
 
@@ -67,7 +67,8 @@ If the user gives a whole document or several activities at once, still produce 
 8. **Impact-assessment indicators.** Fill G12. If any IR.25(1) trigger is present, say an impact assessment is required and name the trigger. If none is present, say "not required by IR.25(1) on the facts given" and then check `references/pending-draft-2026.md`: if the processing is large-scale, involves children's data at any scale, or uses emerging technologies, add the "Pending draft (not in force)" note that draft Art. 25 would require an assessment.
 9. **Gaps.** List every required field that is empty or unclear, every unverified basis or transfer condition, and every missing document. Never fill a gap with an assumption; write "Unknown: ask X".
 10. **Pending draft.** Read `references/pending-draft-2026.md`. Add a "Pending draft (not in force)" note only where it would change this entry (for example a transfer abroad and draft Art. 34, storage abroad and draft Art. 23(2), or large-scale, children's or emerging-technology processing and draft Art. 25).
-11. **Output.** Produce the entry in the template below, then offer to continue with the next activity.
+11. **Activity card.** Read `references/activity-card.md` and fill the card for the same activity from the entry, with the same facts and the same "Unknown" marks. Say in one line that the card can be pasted into pdpl-impact-assessment or pdpl-breach-triage so that they start from the same description.
+12. **Output.** Produce the entry in the template below, ending with the card, then offer to continue with the next activity.
 
 ## Output template
 
@@ -115,6 +116,10 @@ Keep this entry while the processing continues and for five years after the acti
 ### Pending draft (not in force)
 <only if relevant: draft article, reported change, effect; source: law-firm summary of 8 October 2026 (secondary source)>
 
+### Processing activity card: <activity name>
+<the card from references/activity-card.md, filled from this entry>
+Paste this card into the impact assessment or breach triage skill to reuse this description.
+
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
 ```
 
@@ -147,5 +152,6 @@ Take every Arabic heading, label and verdict word from the "Fixed Arabic lines" 
 - `references/legal-bases.md` — consent, LAW.6 cases, legitimate interest and the public-entity exclusion, sensitive data, new purposes.
 - `references/processors-and-transfers.md` — IR.17 processor points and the transfer conditions to flag.
 - `references/pending-draft-2026.md` — 2026 draft amendments (not in force), by skill, plus a general list.
+- `references/activity-card.md` — the processing activity card shared by the three pdpl skills: fields, where each comes from, how to reuse a pasted card and flag contradictions, Arabic labels.
 
 Licence: CC BY 4.0, © 2026 Goava (goava.sa). SDAIA material and the laws are excluded (see the NOTICE file in this skill's folder). Independent of SDAIA and NDMO; not affiliated with or endorsed by them.

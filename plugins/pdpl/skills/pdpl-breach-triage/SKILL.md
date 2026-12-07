@@ -3,7 +3,7 @@ name: pdpl-breach-triage
 description: "Saudi PDPL only: personal data breaches where Saudi Arabia's Personal Data Protection Law applies (a controller subject to it, or data subjects in Saudi Arabia). Do not use for the GDPR, UAE or other countries' laws, or for National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Triages a breach: the facts and when the controller became aware; the harm test (Implementing Regulation Art. 24); the 72-hour deadline for notifying SDAIA; whether data subjects must be told; draft SDAIA and data-subject notices (Arabic and English) and an incident record. Lists missing facts; never rules out notice without reasons and qualified review. Use for a breach, leak, ransomware, lost device, misdirected email or unauthorised access affecting such data. Arabic triggers, in a Saudi PDPL context only: تسرب البيانات الشخصية، تسرب بيانات، تسريب بيانات، اختراق البيانات الشخصية، انتهاك الخصوصية، الإشعار عن التسرب."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.3"
+  version: "0.2.0"
   sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Rules Governing the National Register of Controllers (July 2024); SDAIA Personal Data Breach Incidents Procedural Guide Issue 1.0 (Oct 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"
@@ -39,6 +39,8 @@ Helps a controller respond to a personal data breach under the Saudi Personal Da
 
 Ask only what is missing, in one short batch, and proceed with what is known. Never ask for the leaked data itself; descriptions, categories and counts are enough.
 
+In the same batch, ask whether the user has a processing activity card or a record of processing entry for the affected activity. If they paste one, read `references/activity-card.md`: take from it what it answers about the controller, the data subjects, the data, the systems, the processors and the location (items 4, 5 and 8 in part), and do not ask those again. The incident facts (items 1–3, 6, 7 and 9) still come from the user. Flag every contradiction between the card and the incident description.
+
 1. What happened (disclosure, destruction, unauthorised access), how, and whether confirmed or suspected.
 2. When it happened (or the best estimate).
 3. **When the controller became aware**, who learned it first and how (including when a processor learned it and when it told the controller).
@@ -64,6 +66,7 @@ Ask only what is missing, in one short batch, and proceed with what is known. Ne
 8. **Containment and other duties.** List immediate containment steps from G-BRE Stage Two (identify data and people affected, change changeable data such as passwords), keeping copies (IR.24(3)), and the reminder that other reporting duties such as to the National Cybersecurity Authority are separate (IR.24(4)).
 9. **Missing facts.** List every fact still missing, who could provide it, and whether it blocks the decision.
 10. **Pending draft.** Add the note wherever draft Art. 24 or Art. 1 changes the answer.
+11. **Card.** If a card was pasted, list the differences from it (field, card says, incident shows, effect) without delaying the deadline; in the drafts mark disputed facts "[to confirm: …]". If the incident shows the card is out of date, end with an updated card (`references/activity-card.md`).
 
 ## Output template
 
@@ -101,8 +104,14 @@ Conclusion for data subject notice (LAW.20(2), IR.24(5)): <...>
 ### Other duties
 - Keep copies of reports and corrective measures (IR.24(3)); other reporting duties, e.g. National Cybersecurity Authority, are separate (IR.24(4)).
 
+### Differences from the activity card
+<only if a card or record entry was pasted: field, card says, incident shows, effect>
+
 ### Pending draft (not in force)
 <draft Art. 24 and any other point that changes the answer; source: law-firm summary of 8 October 2026 (secondary source)>
+
+### Updated processing activity card
+<only if the incident shows the card is out of date; changed fields marked "(changed)">
 
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
 ```
@@ -129,6 +138,7 @@ Take every Arabic heading, label and verdict word from the "Fixed Arabic lines" 
 - When facts are missing, say so, and do not treat missing facts as "no harm".
 - Never invent a deadline or an SDAIA form field. Never say a regulator will or will not penalise; do not estimate fines.
 - Do not ask for or repeat the breached personal data.
+- Never choose silently between a pasted card or record entry and the incident description: list each difference and ask which is right.
 
 ## References
 
@@ -137,5 +147,6 @@ Take every Arabic heading, label and verdict word from the "Fixed Arabic lines" 
 - `references/harm-assessment.md` — the two harm tests, suggested screening questions and decision table, rules for "not notifiable".
 - `references/notice-templates.md` — SDAIA notice, data-subject notice in English and Arabic, incident record.
 - `references/pending-draft-2026.md` — 2026 draft amendments (not in force), by skill, plus a general list.
+- `references/activity-card.md` — the processing activity card shared by the three pdpl skills: fields, where each comes from, how to reuse a pasted card and flag contradictions, Arabic labels.
 
 Licence: CC BY 4.0, © 2026 Goava (goava.sa). SDAIA material and the laws are excluded (see the NOTICE file in this skill's folder). Independent of SDAIA and NDMO; not affiliated with or endorsed by them.

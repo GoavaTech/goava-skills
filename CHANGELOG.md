@@ -2,6 +2,17 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] — 2026-12-07 (in progress)
+
+### Added
+- PDPL skills: a shared processing activity card (`references/activity-card.md`, identical in the three `pdpl` skills, source `shared/pdpl/activity-card.md`). It describes one processing activity through its data life cycle (collection, use, storage, disclosure, transfer, destruction) with the identifying facts the three skills already ask for, and maps each field to the citations already used in the records, impact assessment and breach references; it adds no requirement. Field labels in English and Arabic.
+- `pdpl-records-of-processing` ends each record entry with the card for that activity and says it can be pasted into the other two skills.
+- `pdpl-impact-assessment` and `pdpl-breach-triage` ask whether a card or record entry exists, reuse a pasted one instead of asking the same questions again, list every contradiction between the card and what the user now says instead of choosing one silently, and can end with an updated card. In breach triage a contradiction never delays the deadline or the notice.
+- Evaluation cases `ropa-06-emits-activity-card`, `dpia-07-pasted-activity-card` and `breach-09-card-contradiction` (39 cases in all).
+
+### Changed
+- Plugin README (`pdpl`) and both repository READMEs describe the card.
+
 ## [0.1.3] — 2026-12-07
 
 ### Changed

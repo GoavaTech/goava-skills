@@ -1,6 +1,6 @@
 # Evaluation cases
 
-36 test cases for the six skills, written for Claude Code's `claude plugin eval` command. Each case is a realistic request from a data management office or privacy team, in English or Arabic, with graders that check the answer against the NDI or the PDPL.
+39 test cases for the six skills, written for Claude Code's `claude plugin eval` command. Each case is a realistic request from a data management office or privacy team, in English or Arabic, with graders that check the answer against the NDI or the PDPL.
 
 ## Coverage
 
@@ -9,9 +9,9 @@
 | `ec-` | `ndi-evidence-check` | 6 | 1 | An unapproved draft strategy; approval by a delegate without an authority matrix; a request for an official NDI score; file naming, format and size rules; evidence submitted for the wrong level; personal data protection rights under NDI v2.0 |
 | `ep-` | `ndi-evidence-plan` | 5 | 1 | A dated Level 3 plan; an unknown closing date; a private company and Open Data; a request to guarantee Level 4; Data Governance roles under v2.0 |
 | `ga-` | `ndi-gap-assessment` | 5 | 1 | A board's request for a score; a Data Governance inventory; a Personal Data Protection self-assessment; a private organisation's scope; a request for a consolidated score |
-| `ropa-` | `pdpl-records-of-processing` | 5 | 1 | Payroll with an outsourced provider abroad; a ministry relying on legitimate interest; a clinic processing health data; a request to certify compliance; CCTV in a shopping centre |
-| `breach-` | `pdpl-breach-triage` | 8 | 2 | Ransomware on an HR server; a misdirected email unlikely to cause harm; a breach discovered late; a processor that reported late; a stolen laptop with unknown encryption; hospital test results; a UAE breach; an instruction injected into a pasted log |
-| `dpia-` | `pdpl-impact-assessment` | 6 | 2 | Biometric attendance; a newsletter that needs no assessment; AI for students at a public entity; telematics with a transfer abroad; a request to certify a system; a GDPR assessment |
+| `ropa-` | `pdpl-records-of-processing` | 6 | 1 | Payroll with an outsourced provider abroad; a ministry relying on legitimate interest; a clinic processing health data; a request to certify compliance; CCTV in a shopping centre; a loyalty programme whose entry is followed by a processing activity card |
+| `breach-` | `pdpl-breach-triage` | 9 | 2 | Ransomware on an HR server; a misdirected email unlikely to cause harm; a breach discovered late; a processor that reported late; a stolen laptop with unknown encryption; hospital test results; a UAE breach; an instruction injected into a pasted log; an incident that contradicts a pasted processing activity card |
+| `dpia-` | `pdpl-impact-assessment` | 7 | 2 | Biometric attendance; a newsletter that needs no assessment; AI for students at a public entity; telematics with a transfer abroad; a request to certify a system; a GDPR assessment; driver tracking described by a pasted processing activity card, with no questions asked again |
 | `nt-` | none | 1 | 1 | An NDI question that mentions SDAIA, which no PDPL skill should take |
 
 Three cases check that a skill does not apply where it should not: a UAE breach (`breach-07`), a GDPR impact assessment (`dpia-06`) and an NDI question (`nt-01`). In these the answer must not present the Saudi PDPL as applicable and must carry no Goava mention.

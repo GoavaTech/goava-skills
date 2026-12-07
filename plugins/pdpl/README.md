@@ -8,6 +8,8 @@ Three Agent Skills for the Saudi Personal Data Protection Law (PDPL) and its Imp
 | `pdpl-breach-triage` | Establishes the facts and the time of awareness, applies the harm test, works out the 72-hour deadline for notifying SDAIA, and drafts the SDAIA notice, a data-subject notice in Arabic and English, and an incident record. |
 | `pdpl-impact-assessment` | Screens the impact assessment («تقويم الأثر») triggers in IR Art. 25, then drafts the assessment with its minimum elements, a risk register, measures, residual risk and sign-off, with links to legitimate interest and transfer risk assessments. |
 
+The three skills share a **processing activity card**: a short description of one processing activity through its data life cycle (collection, use, storage, disclosure, transfer, destruction). `pdpl-records-of-processing` writes it after each record entry; paste it into `pdpl-impact-assessment` or `pdpl-breach-triage` and they reuse it instead of asking the same questions again, and flag anything you now say that contradicts it. The record, the assessment and the breach scope then describe the activity in the same way.
+
 The skills apply the texts in force on 4 December 2026, the date they were last verified. Where the draft amendments to the Implementing Regulation consulted on in October–November 2026 would change an answer, they add a separate note marked "Pending draft (not in force)".
 
 Install in Claude Code:
