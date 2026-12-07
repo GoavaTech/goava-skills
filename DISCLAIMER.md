@@ -15,7 +15,7 @@ This repository and its skills are independent. They are not affiliated with, en
 
 ## NDI outputs
 
-- Levels, gaps and roadmaps produced by the NDI skills are **internal estimates**. They are never an NDI score, level, percentage, ranking, compliance status or result, and they do not predict SDAIA's assessment.
+- Levels, gaps and roadmaps produced by the `saudi-ndi` skill are **internal estimates**. They are never an NDI score, level, percentage, ranking, compliance status or result, and they do not predict SDAIA's assessment.
 - SDAIA's assessment audits the evidence, verifies it through on-site assessments, applies domain weights that are not published, and includes an Operational Excellence component that these skills do not measure.
 - An evidence review that finds no gaps does not mean SDAIA will accept the evidence.
 - The NDI reference files restate the acceptance evidence and acceptance criteria of NDI v2.0 (November 2026), closely paraphrased and partly quoted. A paraphrase can lose or change meaning, and SDAIA can issue a newer edition. SDAIA's official document prevails; check it before you rely on a criterion.

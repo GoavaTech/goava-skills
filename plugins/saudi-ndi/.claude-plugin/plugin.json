@@ -1,8 +1,8 @@
 {
   "name": "saudi-ndi",
   "displayName": "NDI evidence and gap assessment",
-  "version": "0.2.2",
-  "description": "Skills for SDAIA's National Data Index (NDI v2.0, November 2026): check a draft evidence file against its question and level, plan the evidence for target levels, and run an internal gap assessment over its maturity questions. Outputs are internal estimates, never NDI scores. SDAIA material is excluded from the licence (see NOTICE). Independent; not affiliated with SDAIA or NDMO.",
+  "version": "0.3.0",
+  "description": "One skill with three modes for SDAIA's National Data Index (NDI v2.0, November 2026): check a draft evidence file against its question and level, plan the evidence for target levels, and run an internal gap assessment over its maturity questions. Outputs are internal estimates, never NDI scores. SDAIA material is excluded from the licence (see NOTICE). Independent; not affiliated with SDAIA or NDMO.",
   "author": {
     "name": "Goava",
     "url": "https://goava.sa"

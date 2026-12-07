@@ -1,5 +1,7 @@
 # Evaluation results
 
+Results recorded before version 0.3.0 were for three separate NDI skills (`ndi-evidence-check`, `ndi-evidence-plan`, `ndi-gap-assessment`), which 0.3.0 merges into the one `saudi-ndi` skill.
+
 Two methods have been used, and each section says which. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each section gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md).
 
 ## All 42 cases, three runs each, 7 December 2026 (version 0.2.1)
