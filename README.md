@@ -131,7 +131,7 @@ codex plugin add saudi-ndi@ndi-pdpl-skills
 codex plugin add saudi-pdpl@ndi-pdpl-skills
 ```
 
-Or copy skill folders from `plugins/*/skills/` into `~/.agents/skills/`. Mention a skill with `$`, or list them with `/skills`. Install verified with Codex CLI 0.174.0.
+Or copy skill folders from `plugins/*/skills/` into `~/.agents/skills/`. Mention a skill with `$`, or list them with `/skills`. Install verified with Codex CLI 0.174.0, before the plugins were renamed in 0.2.2.
 
 ### Gemini app: skills
 
@@ -150,7 +150,7 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/saudi-pdpl/skills
 ```
 
-Check with `gemini skills list`. Install verified with Gemini CLI 0.72.0.
+Check with `gemini skills list`. Install verified with Gemini CLI 0.72.0, before the plugin folders were renamed in 0.2.2.
 
 ## What version 0.2.2 contains
 
