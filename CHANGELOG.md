@@ -2,6 +2,20 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.2] — 2026-12-07
+
+Changes for listing in Anthropic's plugin directory.
+
+### Changed
+- The plugins are renamed: `ndi` is now `saudi-ndi` and `pdpl` is now `saudi-pdpl`, in the marketplace, the manifests and the folders (`plugins/saudi-ndi`, `plugins/saudi-pdpl`). The skill names, the marketplace name `ndi-pdpl-skills` and the repository name do not change. Release zips of whole plugins are now named `saudi-ndi-plugin-<version>.zip` and `saudi-pdpl-plugin-<version>.zip`.
+- Upgrade: if you installed the old names, run `/plugin uninstall ndi@ndi-pdpl-skills` and `/plugin uninstall pdpl@ndi-pdpl-skills`, then `/plugin marketplace update ndi-pdpl-skills`, then `/plugin install saudi-ndi@ndi-pdpl-skills` and `/plugin install saudi-pdpl@ndi-pdpl-skills` (from a terminal, `claude plugin` in place of `/plugin`).
+- Plugin icons moved to `.claude-plugin/icon.png` in each plugin, with `icon` in `plugin.json` set to `./.claude-plugin/icon.png`, as the directory's validator asks.
+- NOTICE: says "the plugin icons" instead of naming the image file; the licence terms are unchanged. The NDI submission rules (G8) list the allowed formats without file extensions, so no file in the plugins names an image.
+- `scripts/maintain.py lint` also checks that each plugin's name equals its folder and its marketplace entry, that the icon exists, and that no text file in a plugin names an image file.
+
+### Known limitation
+- The `saudi-ndi` plugin is larger than the plugin directory's 500 KiB text limit for organisations that are not Verified, because each skill carries its own copy of the question files so that it works when installed alone. It is not yet listed there.
+
 ## [0.2.1] — 2026-12-07
 
 Changes following an independent review of the six skills.

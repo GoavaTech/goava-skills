@@ -17,22 +17,22 @@ The skills cite the source of every requirement they apply: the NDI question, le
 
 | Plugin | Skill | What it does |
 |---|---|---|
-| `ndi` | [`ndi-evidence-check`](plugins/ndi/skills/ndi-evidence-check/SKILL.md) | Reviews a draft evidence document against the acceptance criteria for its maturity question and level and against the submission rules (approval under the authority matrix, current version, naming, formats, size). Lists what is missing; the verdict is about that evidence item only. |
-| `ndi` | [`ndi-evidence-plan`](plugins/ndi/skills/ndi-evidence-plan/SKILL.md) | For each question and target level: the cumulative evidence list and what each item must show, related specifications, file names, owners, approvers and a deadline plan worked back from the filling window's close. |
-| `ndi` | [`ndi-gap-assessment`](plugins/ndi/skills/ndi-gap-assessment/SKILL.md) | Interviews you domain by domain, checks what exists against each level's acceptance evidence, estimates the level of each question, lists specification gaps by priority, and outputs a gap register and roadmap. Results are internal estimates per question with counts only: no score, percentage or band. |
-| `pdpl` | [`pdpl-records-of-processing`](plugins/pdpl/skills/pdpl-records-of-processing/SKILL.md) | Interviews you about a processing activity and produces record-of-processing (RoPA) entries with the fields the Implementing Regulation requires, each followed by a processing activity card that the other two PDPL skills can reuse. |
-| `pdpl` | [`pdpl-breach-triage`](plugins/pdpl/skills/pdpl-breach-triage/SKILL.md) | Triages a personal data breach: harm test, the 72-hour clock, draft notices to SDAIA and to data subjects, and an incident record. Lists the verified reporting duties to sector regulators (SAMA, CMA, NCA, CST) next to SDAIA's. Reuses a pasted processing activity card and flags any contradiction with it. |
-| `pdpl` | [`pdpl-impact-assessment`](plugins/pdpl/skills/pdpl-impact-assessment/SKILL.md) | Screens whether an impact assessment (DPIA) is required, then drafts one with the required minimum elements and a risk register. Reuses a pasted processing activity card and flags any contradiction with it. |
+| `saudi-ndi` | [`ndi-evidence-check`](plugins/saudi-ndi/skills/ndi-evidence-check/SKILL.md) | Reviews a draft evidence document against the acceptance criteria for its maturity question and level and against the submission rules (approval under the authority matrix, current version, naming, formats, size). Lists what is missing; the verdict is about that evidence item only. |
+| `saudi-ndi` | [`ndi-evidence-plan`](plugins/saudi-ndi/skills/ndi-evidence-plan/SKILL.md) | For each question and target level: the cumulative evidence list and what each item must show, related specifications, file names, owners, approvers and a deadline plan worked back from the filling window's close. |
+| `saudi-ndi` | [`ndi-gap-assessment`](plugins/saudi-ndi/skills/ndi-gap-assessment/SKILL.md) | Interviews you domain by domain, checks what exists against each level's acceptance evidence, estimates the level of each question, lists specification gaps by priority, and outputs a gap register and roadmap. Results are internal estimates per question with counts only: no score, percentage or band. |
+| `saudi-pdpl` | [`pdpl-records-of-processing`](plugins/saudi-pdpl/skills/pdpl-records-of-processing/SKILL.md) | Interviews you about a processing activity and produces record-of-processing (RoPA) entries with the fields the Implementing Regulation requires, each followed by a processing activity card that the other two PDPL skills can reuse. |
+| `saudi-pdpl` | [`pdpl-breach-triage`](plugins/saudi-pdpl/skills/pdpl-breach-triage/SKILL.md) | Triages a personal data breach: harm test, the 72-hour clock, draft notices to SDAIA and to data subjects, and an incident record. Lists the verified reporting duties to sector regulators (SAMA, CMA, NCA, CST) next to SDAIA's. Reuses a pasted processing activity card and flags any contradiction with it. |
+| `saudi-pdpl` | [`pdpl-impact-assessment`](plugins/saudi-pdpl/skills/pdpl-impact-assessment/SKILL.md) | Screens whether an impact assessment (DPIA) is required, then drafts one with the required minimum elements and a risk register. Reuses a pasted processing activity card and flags any contradiction with it. |
 
 ## Example prompts
 
-**NDI (`ndi`)**
+**NDI (`saudi-ndi`)**
 - "I've attached our draft Data Management Policy. Is it ready to upload as evidence for DG.MQ.2 Level 2? What is missing?"
 - «راجع قرار تشكيل مكتب إدارة البيانات المرفق كدليل للسؤال DG.MQ.3 المستوى الأول، وما الذي ينقصه قبل الرفع؟»
 - "Plan the evidence for Data Quality (DQ.MQ.1 to DQ.MQ.4) at Level 3. The filling window closes on 15 March 2027. Give owners, file names and deadlines."
 - "Run an NDI self-assessment for the Data Governance and Personal Data Protection domains and give me a gap register and a 12-month roadmap." (This starts an interview: the skill asks about each question before it estimates anything.)
 
-**PDPL (`pdpl`)**
+**PDPL (`saudi-pdpl`)**
 - "Help me write the record of processing for our payroll activity. We use an outsourced payroll provider in Bahrain."
 - «اكتشفنا صباح اليوم أن ملف إكسل يحتوي على أسماء وأرقام هويات 3,000 عميل أُرسل بالخطأ إلى جهة خارجية. ما الخطوات والمدد؟ وجهّز مسودة الإشعار لسدايا.»
 - "We are launching CCTV with facial recognition at our branches. Do we need an impact assessment under the PDPL? If so, draft it with a risk register."
@@ -46,17 +46,31 @@ The repository is a [Claude Code plugin marketplace](https://docs.claude.com/en/
 
 ```
 /plugin marketplace add GoavaTech/ndi-pdpl-skills
-/plugin install ndi@ndi-pdpl-skills
-/plugin install pdpl@ndi-pdpl-skills
+/plugin install saudi-ndi@ndi-pdpl-skills
+/plugin install saudi-pdpl@ndi-pdpl-skills
 ```
 
-From a terminal: `claude plugin marketplace add GoavaTech/ndi-pdpl-skills`, then `claude plugin install ndi@ndi-pdpl-skills` and `claude plugin install pdpl@ndi-pdpl-skills`.
+From a terminal: `claude plugin marketplace add GoavaTech/ndi-pdpl-skills`, then `claude plugin install saudi-ndi@ndi-pdpl-skills` and `claude plugin install saudi-pdpl@ndi-pdpl-skills`.
+
+#### Upgrading from 0.2.1 or earlier
+
+Up to 0.2.1 the plugins were called `ndi` and `pdpl`. If you installed them under those names, uninstall them, update the marketplace, then install the new names:
+
+```
+/plugin uninstall ndi@ndi-pdpl-skills
+/plugin uninstall pdpl@ndi-pdpl-skills
+/plugin marketplace update ndi-pdpl-skills
+/plugin install saudi-ndi@ndi-pdpl-skills
+/plugin install saudi-pdpl@ndi-pdpl-skills
+```
+
+From a terminal, use the same commands with `claude plugin` in place of `/plugin`.
 
 ### Download a skill
 
-Each [release](https://github.com/GoavaTech/ndi-pdpl-skills/releases/latest) from 0.1.1 onwards has a zip of every skill among its assets, named after the skill and the version, for example `ndi-evidence-check-<version>.zip`. Each zip holds one skill folder with its `SKILL.md`, its `references/` folder and a copy of `NOTICE`. The assets `ndi-plugin-<version>.zip` and `pdpl-plugin-<version>.zip` hold a whole plugin folder with its three skills.
+Each [release](https://github.com/GoavaTech/ndi-pdpl-skills/releases/latest) from 0.1.1 onwards has a zip of every skill among its assets, named after the skill and the version, for example `ndi-evidence-check-<version>.zip`. Each zip holds one skill folder with its `SKILL.md`, its `references/` folder and a copy of `NOTICE`. The assets `saudi-ndi-plugin-<version>.zip` and `saudi-pdpl-plugin-<version>.zip` hold a whole plugin folder with its three skills.
 
-To build a skill zip yourself, zip one skill folder, for example `plugins/ndi/skills/ndi-evidence-check`, so that the zip contains the folder `ndi-evidence-check` with `SKILL.md` inside it.
+To build a skill zip yourself, zip one skill folder, for example `plugins/saudi-ndi/skills/ndi-evidence-check`, so that the zip contains the folder `ndi-evidence-check` with `SKILL.md` inside it.
 
 ### Claude.ai and Claude Desktop (upload a skill)
 
@@ -113,8 +127,8 @@ Codex reads [Agent Skills](https://developers.openai.com/codex/skills) from `~/.
 
 ```
 codex plugin marketplace add GoavaTech/ndi-pdpl-skills
-codex plugin add ndi@ndi-pdpl-skills
-codex plugin add pdpl@ndi-pdpl-skills
+codex plugin add saudi-ndi@ndi-pdpl-skills
+codex plugin add saudi-pdpl@ndi-pdpl-skills
 ```
 
 Or copy skill folders from `plugins/*/skills/` into `~/.agents/skills/`. Mention a skill with `$`, or list them with `/skills`. Install verified with Codex CLI 0.174.0.
@@ -132,13 +146,13 @@ Or copy skill folders from `plugins/*/skills/` into `~/.agents/skills/`. Mention
 [Gemini CLI](https://geminicli.com/docs/cli/skills/) reads Agent Skills. It is now aimed at Gemini Code Assist Standard and Enterprise licences.
 
 ```
-gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/ndi/skills
-gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/pdpl/skills
+gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/saudi-ndi/skills
+gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/saudi-pdpl/skills
 ```
 
 Check with `gemini skills list`. Install verified with Gemini CLI 0.72.0.
 
-## What version 0.2.1 contains
+## What version 0.2.2 contains
 
 Six skills in two plugins, their reference files, 42 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon per plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source in `shared/` and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
 
