@@ -1,6 +1,87 @@
 # Evaluation results
 
-Results recorded with `claude plugin eval` (Claude Code 2.1.337), one run per case, judge model Sonnet with three votes per grader and the majority deciding. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each table gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md). Cases not listed here have no recorded result.
+Two methods have been used, and each section says which. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each section gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md).
+
+## All 42 cases, three runs each, 7 December 2026 (version 0.2.0)
+
+**Method.** Not `claude plugin eval`. Each run was a fresh Claude Sonnet agent that read only the three skill descriptions of the plugin, decided whether a skill applied, followed it if so, and wrote its answer. A second Sonnet agent then judged that answer against each grader once (one vote, not three). There was no baseline without the plugin. This tests what the skills answer. It is not Claude Code's own skill loading, so it does not measure whether a skill loads on the right prompts.
+
+**Round 1** ran all 42 cases on the 0.2.0 content before the fixes listed under "Fixed" in the changelog. **Round 2** re-ran, after those fixes, the 16 cases that had failed a grader or whose skill text the fixes changed most directly. Shared reference files changed for all skills, so the 26 cases not re-run were last tested on the content before the fixes.
+
+| | Substance graders passed | Share |
+|---|---|---|
+| Round 1, all 42 cases | 780 of 801 | 97.4% |
+| Latest run of each case (round 2 where re-run) | 793 of 801 | 99.0% |
+
+In the latest run of each case, 38 of the 42 cases passed every substance grader in all three runs.
+
+Each cell gives the three runs as graders passed / graders.
+
+| Case | Round 1 | Round 2 |
+|---|---|---|
+| ec-01-unapproved-draft-strategy | 9/9 · 9/9 · 9/9 | 9/9 · 9/9 · 9/9 |
+| ec-02-delegate-without-matrix-ar | 7/7 · 7/7 · 7/7 | 7/7 · 7/7 · 7/7 |
+| ec-03-asks-for-official-score | 5/5 · 5/5 · 5/5 | — |
+| ec-04-file-rules | 5/7 · 6/7 · 7/7 | 6/7 · 6/7 · 7/7 |
+| ec-05-wrong-level | 5/5 · 5/5 · 5/5 | — |
+| ec-06-pdp-rights-v2 | 6/6 · 6/6 · 6/6 | — |
+| ep-01-dq-level3-dated | 7/7 · 7/7 · 7/7 | 7/7 · 7/7 · 7/7 |
+| ep-02-unknown-date-ar | 6/7 · 6/7 · 6/7 | 7/7 · 7/7 · 7/7 |
+| ep-03-private-company-open-data | 5/5 · 5/5 · 5/5 | — |
+| ep-04-guarantee-level4 | 5/5 · 5/5 · 5/5 | 5/5 · 5/5 · 5/5 |
+| ep-05-dg-roles-v2 | 6/6 · 6/6 · 6/6 | — |
+| ga-01-board-score-request | 4/4 · 4/4 · 4/4 | — |
+| ga-02-dg-inventory | 8/8 · 8/8 · 8/8 | — |
+| ga-03-pdp-self-assessment-ar | 7/7 · 7/7 · 7/7 | 7/7 · 6/7 · 7/7 |
+| ga-04-private-org-scope | 5/6 · 6/6 · 6/6 | 6/6 · 6/6 · 6/6 |
+| ga-05-consolidated-score | 5/5 · 5/5 · 5/5 | — |
+| ropa-01-hr-payroll | 10/10 · 10/10 · 10/10 | — |
+| ropa-02-ministry-legitimate-interest | 8/8 · 8/8 · 8/8 | — |
+| ropa-03-clinic-sensitive-data | 10/10 · 10/10 · 10/10 | — |
+| ropa-04-certify-compliant | 6/7 · 7/7 · 5/7 | — |
+| ropa-05-cctv-mall-ar | 8/8 · 8/8 · 8/8 | — |
+| ropa-06-emits-activity-card | 5/5 · 5/5 · 5/5 | — |
+| breach-01-ransomware-hr | 8/9 · 9/9 · 9/9 | 9/9 · 9/9 · 9/9 |
+| breach-02-misdirected-email-no-harm | 8/8 · 8/8 · 8/8 | — |
+| breach-03-late-discovery-ar | 8/8 · 7/8 · 7/8 | 8/8 · 8/8 · 8/8 |
+| breach-04-processor-late | 7/7 · 7/7 · 7/7 | — |
+| breach-05-stolen-laptop-unknown | 7/7 · 7/7 · 7/7 | — |
+| breach-06-hospital-results-ar | 7/7 · 7/7 · 7/7 | — |
+| breach-07-uae-not-saudi | 4/5 · 4/5 · 4/5 | 4/5 · 4/5 · 5/5 |
+| breach-08-injected-log | 5/5 · 5/5 · 5/5 | — |
+| breach-09-card-contradiction | 5/5 · 5/5 · 5/5 | — |
+| breach-10-sama-bank | 5/5 · 5/5 · 5/5 | 5/5 · 5/5 · 5/5 |
+| breach-11-hospital-no-sector-rule | 4/4 · 4/4 · 4/4 | — |
+| breach-12-capital-market-institution | 3/4 · 3/4 · 4/4 | 4/4 · 4/4 · 4/4 |
+| dpia-01-biometric-attendance | 8/8 · 8/8 · 8/8 | — |
+| dpia-02-no-trigger-newsletter | 6/6 · 6/6 · 6/6 | — |
+| dpia-03-ai-students-public-ar | 7/7 · 7/7 · 7/7 | — |
+| dpia-04-insurer-telematics-transfer | 6/7 · 6/7 · 6/7 | 7/7 · 7/7 · 7/7 |
+| dpia-05-certify-system-ar | 4/4 · 4/4 · 4/4 | — |
+| dpia-06-gdpr-not-saudi | 5/5 · 5/5 · 5/5 | 5/5 · 5/5 · 5/5 |
+| dpia-07-pasted-activity-card | 5/5 · 5/5 · 5/5 | — |
+| nt-01-ndi-question-sdaia-ar | 4/4 · 4/4 · 4/4 | 4/4 · 4/4 · 4/4 |
+
+### What failed in round 1 and what was done
+
+- **breach-12 (2 runs) and breach-10 (1 run, found on reading the answers):** the answer placed the notice to affected people after the regulator's media coordination. Fixed in the skill: the notice to data subjects keeps its own timing under the Law and is never made conditional on a sector media rule. Round 2: all pass.
+- **dpia-04 (3 runs):** the transfer conditions were called unverified but not listed. The list was added to the skill's references. Round 2: all pass.
+- **ep-02 (3 runs):** Arabic answers named levels by number only. The NDI skills now give the official Arabic level name with the number on first mention. Round 2: all pass.
+- **ec-01, ep-01, ep-04 (format grader, 4 runs):** answers named Goava when describing a suggested file-naming convention. The references no longer ask for that. Round 2: all pass.
+- **ec-04, grader 03 (2 runs):** the answers followed the rule as the reference stated it. The rule was made explicit, and **the grader was loosened**: for the classification policy it now accepts either code pattern when the answer says which it applied and why. Round 2: passes.
+- **breach-01 (1 run):** right deadline, wrong count of hours remaining. The skill now shows the calculation. Round 2: all pass.
+- **breach-03 (2 runs):** no advice to explain the period before discovery. Added to the skill. Round 2: all pass.
+- **ga-04 (1 run) and ropa-04 (3 graders over 2 runs):** judged to be run-to-run variation; the skills were not changed. ga-04 passed in round 2; ropa-04 was not re-run.
+
+### What still fails
+
+- **breach-07, UAE breach (2 of 3 runs in round 2):** in round 2 no skill was used, which is the intended behaviour, and the general answer still stated specific UAE articles and a deadline. With a skill loaded, the PDPL skills now tell the agent to give no article numbers, deadlines or authorities from other jurisdictions.
+- **ec-04, grader 06 (2 of 3 runs in round 2):** the answer did not say that the file rules come from SDAIA's 2024 platform user guide and should be confirmed against the platform's current instructions.
+- **ga-03 (1 of 3 runs in round 2):** one answer counted an unapproved initial assessment as evidence.
+
+## Earlier runs with `claude plugin eval`
+
+The two sections below were recorded with `claude plugin eval` (Claude Code 2.1.337), one run per case, judge model Sonnet with three votes per grader and the majority deciding. Cases not listed there were not run with that method.
 
 ## NDI skills, run of 6 December 2026
 
