@@ -13,9 +13,10 @@ Every output that uses this method carries the label: **Internal estimate — no
    - **Stated**: the user says it exists and is approved, but you have not seen it.
    - **Partial**: it exists but misses at least one listed criterion (for example not approved, out of date, missing a required section).
    - **Missing** or **Unknown**.
-4. The estimated level is the highest level whose items are all Seen or Stated. Partial items do not count: acceptance needs every item, the NDI's compliance status per specification has no partial credit (p. 17), and an auditor will not accept an unapproved document where approval is required.
-5. Give a **confidence** for each question: High (all items for the estimated level Seen), Medium (some Stated), Low (mostly Stated or the user was unsure).
-6. Note the **next level's** missing items: these are the gaps to close.
+4. The estimated level is the highest level that counts as reached under step 2: all its items Seen or Stated and, where the level is cumulative, every lower level reached. Partial items do not count (the skills' cautious convention, not a published SDAIA rule: SDAIA publishes no partial-credit rule for maturity evidence), and an auditor will not accept an unapproved document where approval is required.
+5. Missing or Partial items of a lower level are gaps even when a higher, non-cumulative level is reached, because the platform asks for the evidence of the level claimed and every level below it (`index-method.md`).
+6. Give a **confidence** for each question: High (all items for the estimated level Seen), Medium (some Stated), Low (mostly Stated or the user was unsure).
+7. Note the **next level's** missing items: these are the gaps to close.
 
 ## 2. Summarise (counts only)
 

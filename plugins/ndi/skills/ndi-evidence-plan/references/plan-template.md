@@ -39,7 +39,7 @@ These are typical, not required by the NDI, except where a question asks for a n
 
 ## Back-scheduling from the window's closing date
 
-Nothing can be uploaded after the filling window closes (G12). Work back from that date (working days, suggested):
+Nothing can be uploaded after the filling window closes (G12). Work back from that date (working days, suggested). Working days here mean Sunday to Thursday; remove the entity's official holidays (for example the Eid breaks) and tell the user you have done so:
 
 | Milestone | Default lead time before closing | Why |
 |---|---|---|

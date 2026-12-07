@@ -140,7 +140,7 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 وتحقق بالأمر `gemini skills list`. وقد جرى التحقق من التثبيت باستخدام Gemini CLI بالإصدار 0.72.0.
 
-## محتوى الإصدار 0.2.0
+## محتوى الإصدار 0.2.1
 
 ست مهارات في إضافتين، مع ملفاتها المرجعية و42 [حالة تقييم](evals/README.md) والوثائق. والإضافتان ملفات Markdown وJSON، إضافة إلى أيقونة PNG لكل إضافة، ولا تتضمنان أي شيفرة برمجية. وخارج الإضافتين يضم المستودع برنامجاً نصياً واحداً للصيانة (`scripts/maintain.py`) يُبقي نسخ الملفات المكررة مطابقة لمصدرها الوحيد في `shared/` ويتحقق من بنية المستودع ([CONTRIBUTING](CONTRIBUTING.md)). والتغييرات مبيّنة في [CHANGELOG](CHANGELOG.md).
 
