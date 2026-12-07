@@ -18,7 +18,7 @@ Each skill must work on its own (for example when uploaded to Claude.ai as a zip
 | Source (edit this) | Copied to |
 |---|---|
 | `shared/ndi/<file>` (`questions-*.md` (14 files), `index-method.md`, `evidence-rules.md`, `terms-ar.md`) | `references/<file>` in all three `ndi` skills |
-| `shared/pdpl/<file>` (`pdpl-basics.md`, `pending-draft-2026.md`) | `references/<file>` in all three `pdpl` skills |
+| `shared/pdpl/<file>` (`pdpl-basics.md`, `pending-draft-2026.md`, `activity-card.md`) | `references/<file>` in all three `pdpl` skills |
 | `LICENSE` (repository root) | both plugin folders |
 | `NOTICE` (repository root) | both plugin folders and all six skill folders |
 

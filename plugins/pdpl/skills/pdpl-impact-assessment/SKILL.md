@@ -3,7 +3,7 @@ name: pdpl-impact-assessment
 description: "Saudi PDPL only: processing where Saudi Arabia's Personal Data Protection Law applies (a controller subject to it, or data subjects in Saudi Arabia). Do not use for a GDPR DPIA, UAE or other countries' laws, or for National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Screens and drafts a data protection impact assessment: trigger screen (PDPL Art. 22, Implementing Regulation Art. 25), minimum elements, risk register, measures, residual risk and sign-off; if no trigger applies, offers a voluntary assessment. Use for a system, AI model, CCTV, biometrics, health or children's data. Also use it to decline, offering a factual list, when asked to certify PDPL compliance or write an attestation letter. Arabic triggers, in a Saudi PDPL context only: تقويم الأثر، تقييم الأثر على الخصوصية، المادة الخامسة والعشرون من اللائحة التنفيذية، خطاب أو شهادة امتثال لنظام حماية البيانات الشخصية."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.3"
+  version: "0.2.0"
   sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Regulation on Personal Data Transfer outside the Kingdom v2.0 (Aug 2024); SDAIA Personal Data Processing Activities Records Guideline v1.0 (Aug 2024); Rules Governing the National Register of Controllers (July 2024); Rules for Appointing Personal Data Protection Officer v1.0 (Aug 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"
@@ -38,6 +38,8 @@ Helps a controller decide whether an impact assessment of personal data processi
 
 Ask in one or two short batches; proceed with what is known and list the rest. Never ask for real personal data.
 
+In the first batch, also ask whether the user has a processing activity card or a record of processing entry for this activity (for example from pdpl-records-of-processing). If they paste one, read `references/activity-card.md`: take items 1–8 from it as far as it answers them, do not ask those questions again, ask only for what is missing (always item 9), and flag every contradiction between the card and what the user now says.
+
 1. Controller name; public entity or not (LAW.1(17)); DPO appointed or not.
 2. What the processing, product or service is, and whether it is offered to the public.
 3. Purpose(s) and the legal basis relied on, with evidence.
@@ -50,7 +52,7 @@ Ask in one or two short batches; proceed with what is known and list the rest. N
 
 ## Method
 
-1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md`.
+1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md`. If a card or record entry was pasted, map it to T1–T7 and E1–E5 as `references/activity-card.md` shows, and list any differences from it before you screen.
 2. **Screen.** Read `references/dpia-triggers.md`. Check triggers T1–T7 (IR.25(1)(a)–(d)) against the facts. Record each as Yes / No / Unknown with the reason.
    - At least one Yes: the assessment is **required**; name the trigger(s) and article(s).
    - All No: say the IR.25(1) triggers are **not met on the facts given**, list the facts relied on, and say a **voluntary** assessment is still allowed and can be useful; mention LAW.22's general duty for products or services offered to the public. Offer to continue as a voluntary assessment. Check `references/pending-draft-2026.md`: if draft Art. 25 would make it mandatory (large-scale, children's data, emerging technologies), add the "Pending draft (not in force)" note.
@@ -62,6 +64,7 @@ Ask in one or two short batches; proceed with what is known and list the rest. N
 7. **Related assessments.** Read `references/related-assessments.md`. If legitimate interest is relied on (private controller), include or require the IR.16(3) assessment. If there is a transfer or disclosure outside the Kingdom relying on TFR.4, or of sensitive data continuously or widely, require a TFR.7 assessment; list LAW.29 conditions as unverified unless evidenced.
 8. **Close.** Add distribution to processors (IR.25(3)), review triggers, sign-off table, open points.
 9. **Pending draft.** Add notes only where a draft point changes the answer.
+10. **Card.** If a card was pasted and facts have changed, or if the user asks, end with an updated processing activity card (`references/activity-card.md`).
 
 ## Output template
 
@@ -92,8 +95,12 @@ Result: <Required (T..) / Not required on the facts given — voluntary assessme
 ## 10. Distribution (IR.25(3)) and review
 ## 11. Sign-off
 ## Open points and missing facts
+## Differences from the activity card
+<only if a card or record entry was pasted: field, card says, user now says, effect; ask which is right>
 ## Pending draft (not in force)
 <only if relevant; source: law-firm summary of 8 October 2026 (secondary source)>
+## Updated processing activity card
+<only if facts changed or the user asks; changed fields marked "(changed)">
 
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
 ```
@@ -120,6 +127,7 @@ Take every Arabic heading, label and verdict word from the "Fixed Arabic lines" 
 - Never accept legitimate interest for a public entity (IR.16(1)) or for sensitive data (IR.16(1)(c)).
 - Never accept residual risk on the user's behalf, and never state that processing is approved or lawful.
 - Do not ask for real personal data.
+- Never choose silently between a pasted card or record entry and what the user now says: list each difference and ask which is right.
 
 ## References
 
@@ -130,5 +138,6 @@ Take every Arabic heading, label and verdict word from the "Fixed Arabic lines" 
 - `references/related-assessments.md` — legitimate interest assessment (IR.16(3)) and transfer risk assessment (TFR.7).
 - `references/consent-and-marketing.md` — consent conditions, explicit consent, withdrawal, legal guardians, marketing and direct marketing (LAW.5–LAW.7, LAW.26, IR.11–IR.13, IR.29).
 - `references/pending-draft-2026.md` — 2026 draft amendments (not in force), by skill, plus a general list.
+- `references/activity-card.md` — the processing activity card shared by the three pdpl skills: fields, where each comes from, how to reuse a pasted card and flag contradictions, Arabic labels.
 
 Licence: CC BY 4.0, © 2026 Goava (goava.sa). SDAIA material and the laws are excluded (see the NOTICE file in this skill's folder). Independent of SDAIA and NDMO; not affiliated with or endorsed by them.

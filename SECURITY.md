@@ -26,4 +26,4 @@ Please do not open a public issue for a security problem. Include the file, the 
 
 ## Supported versions
 
-Only the latest release is supported. The current release is 0.1.3.
+Only the latest release is supported. The current release is 0.2.0.
