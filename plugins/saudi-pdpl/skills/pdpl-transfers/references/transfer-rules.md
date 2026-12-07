@@ -1,8 +1,8 @@
 # Transfers and disclosures outside the Kingdom: the binding texts
 
-Sources (binding): Personal Data Protection Law, Art. 1(8)–(9) (EN p. 2, AR p. 2), Art. 2 (EN p. 3, AR p. 3), Art. 8 (EN p. 5, AR p. 5), Art. 13(4) (EN p. 6, AR p. 7), Arts. 15–16 (EN pp. 7–8, AR pp. 7–8), Art. 19 (EN p. 9, AR p. 9), Art. 29 (EN p. 11, AR p. 11), Art. 31(5) (EN p. 12, AR p. 13); Implementing Regulation of the PDPL (PDF of July 2025), Art. 17 (EN pp. 11–12, AR p. 10), Art. 20 (EN pp. 13–14, AR p. 12), Art. 33(5)(g) (EN p. 24, AR p. 19); Regulation on Personal Data Transfer outside the Kingdom (TFR), version 2.0, August 2024, Arts. 1–8 (EN pp. 3–10, AR pp. 3–8).
-Named only, not summarised (SDAIA documents outside the texts used here): Standard Contractual Clauses for Personal Data Transfer (T-SCC), version 1.0, September 2024; Guide to Preparing Binding Common Rules for Personal Data Transfer (T-BCR), PDF of September 2024; Risk Assessment Guideline for Transferring Personal Data Outside the Kingdom (G-RTA), February 2025.
-Paraphrased by Goava from the English and Arabic texts; not SDAIA's text. Where the two language versions differ, both readings are given.
+Sources (binding): Personal Data Protection Law, Art. 1(8)–(9) (EN p. 2, AR p. 2), Art. 2 (EN p. 3, AR p. 3), Art. 8 (EN p. 5, AR p. 5), Art. 13(4) (EN p. 6, AR p. 7), Arts. 15–16 (EN pp. 7–8, AR pp. 7–8), Art. 19 (EN p. 9, AR p. 9), Art. 29 (EN p. 11, AR p. 11), Art. 31(5) (EN p. 12, AR p. 13), Art. 33(2) (EN p. 13, AR p. 13); Implementing Regulation of the PDPL (PDF of July 2025), Art. 17 (EN pp. 11–12, AR p. 10), Art. 20 (EN pp. 13–14, AR p. 12), Art. 33(5)(g) (EN p. 24, AR p. 19); Regulation on Personal Data Transfer outside the Kingdom (TFR), version 2.0, August 2024, Arts. 1–8 (EN pp. 3–10, AR pp. 3–8).
+Named only, not summarised (SDAIA documents outside the texts used here): Standard Contractual Clauses for Personal Data Transfer (T-SCC), version 1.0, September 2024; Guide to Preparing Binding Common Rules for Personal Data Transfer (T-BCR), PDF of September 2024; Risk Assessment Guideline for Transferring Personal Data Outside the Kingdom (G-RTA), February 2025; Rules Governing the Licensing to Issue Accreditation Certificates to Controllers and Processors (R-LIC), version 1.0, February 2026.
+Paraphrased by Goava from the English and Arabic texts; not SDAIA's text. Where the two language versions differ, see "English and Arabic" in `pdpl-basics.md`: both readings are given, the work proceeds on the more cautious one, and the point goes to the reviewer.
 
 ## Kinds of text in this file
 
@@ -18,7 +18,9 @@ Every point below is marked with what kind of text it rests on:
 - [Binding] Disclosure: «الإفصاح» is enabling any person, other than the controller or the processor, to obtain, use or view personal data by any means and for any purpose (LAW.1(8)).
 - [Binding] LAW.29(1) covers both: transferring personal data outside the Kingdom, or disclosing it to a party outside the Kingdom («جهة خارج المملكة»).
 - [Binding] The Law applies to processing in the Kingdom and to processing from outside the Kingdom of data about individuals residing in the Kingdom (LAW.2(1)).
-- [Texts silent] The texts used here do not define "party outside the Kingdom", and do not say whether remote access or support from abroad, hosting or backups abroad, or a processor abroad acting on the controller's behalf is a transfer, a disclosure or neither. [Goava method] Treat each of these as a possible transfer or disclosure, assess it in full, and put the characterisation to the reviewer as a question.
+- [Binding] A processor is excluded from the definition of disclosure: disclosure means enabling a person other than the controller or the processor to obtain, use or view the data (LAW.1(8)). Sending data to a processor abroad is therefore not a disclosure by definition.
+- [Binding] Moving personal data from one place to another for processing is a transfer (LAW.1(9)). Data hosted, stored or backed up abroad, or sent to a processor abroad, falls within that definition on its face. Assess it as a transfer; put any doubt the user raises to the reviewer.
+- [Texts silent] The texts used here do not define "party outside the Kingdom", and do not say whether remote access to, or viewing of, data held in the Kingdom from abroad, with no copy held abroad, is a transfer, a disclosure (where the person is not the processor) or neither. [Goava method] Assess it in full as a possible transfer or disclosure and put the characterisation to the reviewer.
 - [Binding] TFR.3(4) applies the standards for evaluating protection to cities, special economic zones and global trade centres as to countries and international organisations. [Texts silent] It does not say where such zones are located; ask the reviewer if a recipient is in one.
 
 ## 2. Purpose (LAW.29(1), TFR.2)
@@ -35,7 +37,7 @@ Every point below is marked with what kind of text it rests on:
 | P6 | Conducting scientific research and studies | LAW.29(1)(d), TFR.2(3) |
 
 - [Binding] "Operational processes" are defined as procedures essential to the controller's activities, such as human resources, billing, accounting and other workflow procedures (TFR.1(3)).
-- [Binding, versions differ] The English TFR.2 introduces the list with "including"; the Arabic says «على النحو الآتي» ("as follows"). [Texts silent] Whether a purpose outside P4–P6 can fall under LAW.29(1)(d) is therefore unclear. [Goava method] If the purpose claimed is not P1–P6, mark it "Not evidenced" and ask the reviewer.
+- [Binding, versions differ] The English TFR.2 introduces the list with "including"; the Arabic says «على النحو الآتي» ("as follows"). [Texts silent] Whether a purpose outside P4–P6 can fall under LAW.29(1)(d) is therefore unclear. [Goava method] Work on the narrower reading: if the purpose claimed is not P1–P6, mark it "Not evidenced" and ask the reviewer.
 
 ## 3. The three conditions (LAW.29(2))
 
@@ -49,12 +51,12 @@ Every point below is marked with what kind of text it rests on:
 
 - [Binding] SDAIA publishes on its official website a list of countries and international organisations that provide an adequate level of protection, and reviews it every four years or as needed, against criteria (a)–(f) of TFR.3(1). SDAIA may amend the list (TFR.3(2)) and may suspend transfers or disclosures to any listed country or organisation (TFR.3(3)).
 - [Goava method] This skill has no verified copy of that list. For K2, ask the user to check SDAIA's current list on its official website and record the date they checked and what it showed. Never state or imply that a country or organisation is adequate, and never infer adequacy from another country's decisions.
-- [Binding] K1 has no exemption in the texts used here: TFR.4(2) exempts only from K2 and K3 (LAW.29(2)(b)–(c)), and LAW.29(4) limits the exemptions to those two conditions.
+- [Binding] K1 cannot be exempted under TFR.4: TFR.4(2) and LAW.29(4) cover only K2 and K3 (LAW.29(2)(b)–(c)). Like K2 and K3, K1 does not apply in a case of extreme necessity (LAW.29(3), section 4).
 
 ## 4. Extreme necessity (LAW.29(3))
 
 - [Binding] The three conditions in LAW.29(2) do not apply in cases of extreme necessity to preserve the data subject's life or vital interests, or (English) to prevent, examine or treat disease; the Arabic reads «الوقاية من عدوى مرضية أو فحصها أو معالجتها» (an infectious disease).
-- [Goava method] If the user relies on this, mark it "Unknown" unless the facts show the necessity, and put the English/Arabic difference to the reviewer where disease is the ground.
+- [Goava method] If the user relies on this, mark it "Unknown" unless the facts show the necessity. Where disease is the ground, work on the narrower Arabic reading (infectious disease) and put the difference to the reviewer.
 
 ## 5. Exemptions with appropriate safeguards (TFR.4)
 
@@ -62,7 +64,7 @@ Every point below is marked with what kind of text it rests on:
 - [Binding] The safeguards are: standard contractual clauses («البنود التعاقدية القياسية»), binding common rules («القواعد المشتركة الملزمة») and a certificate of accreditation («شهادة الاعتماد») (TFR.4(1)).
   - Standard contractual clauses are mandatory provisions in a standard form issued by SDAIA (TFR.1(4)). [SDAIA document, named only] T-SCC.
   - Binding common rules are rules prepared by the controller that apply to every controller and processor in a group of multinational entities (TFR.1(5)). [SDAIA document, named only] T-BCR.
-  - The certificate is issued by a body licensed by SDAIA (TFR.4(2)(b)–(e)).
+  - The certificate is issued by a body licensed by SDAIA (TFR.4(2)(b)–(e)); SDAIA may license bodies that issue accreditation certificates to controllers and processors, and sets the rules for issuing them (LAW.33(2), EN p. 13, AR p. 13). [SDAIA document, named only] Rules Governing the Licensing to Issue Accreditation Certificates (R-LIC), version 1.0, February 2026: the reviewer can check there whether a claimed certificate comes from a licensed body.
 - [Binding] The controller is exempt from K2 and K3, or either of them, but the transfer remains subject to appropriate safeguards, in these cases (TFR.4(2)):
 
 | Code | Case | Safeguard the text names | Sensitive data | Source |
@@ -71,13 +73,14 @@ Every point below is marked with what kind of text it rests on:
 | E2 | Non-recurring or for a limited period, for a limited number of data subjects | Standard contractual clauses, or a recipient holding a certificate of accreditation from a body licensed by SDAIA | Data must not be sensitive (see note) | TFR.4(2)(b) |
 | E3 | Necessary for central operations, and the controller is part of a group of multinational entities | The controller and its affiliates comply with binding common rules or standard contractual clauses, or the recipient holds a certificate of accreditation | Not mentioned | TFR.4(2)(c) |
 | E4 | To provide a service or benefit directly to the data subject, without going against their expectations or interests | The recipient holds a certificate of accreditation | Data must not be sensitive | TFR.4(2)(d) |
-| E5 | Necessary for scientific research and studies; limited to the minimum data needed | Standard contractual clauses, or a recipient holding a certificate of accreditation | Data must not be sensitive (see note) | TFR.4(2)(e) |
+| E5 | Necessary for scientific research and studies; limited to the minimum data needed | Standard contractual clauses, or a recipient holding a certificate of accreditation | Data must not be sensitive, under either route | TFR.4(2)(e) |
 
-- [Binding, wording unclear] In E2 and E5 the English attaches "the data is not sensitive" to the certificate route; the Arabic places «وألا تكون تلك البيانات بيانات حساسة» after both routes. [Goava method] Where sensitive data would go under E2 or E5 by standard contractual clauses, mark the exemption "Unknown" and ask the reviewer; do not treat it as available.
+- [Binding, versions differ] E2: the English sentence order attaches "the data is not sensitive" to the certificate route ("Alternatively, if … approval certificate … and the data is not sensitive"); the Arabic places «وألا تكون تلك البيانات بيانات حساسة» after both routes. [Goava method] Work on the more cautious reading: for sensitive data under E2 by standard contractual clauses, mark the exemption "Not evidenced" and put the difference to the reviewer.
+- [Binding] E5: both versions exclude sensitive data under either route ("provided that the data must not be sensitive"; «وألا تكون تلك البيانات بيانات حساسة»). Sensitive data under E5 is "Not evidenced".
 - [Texts silent] TFR.4(2) does not say, case by case, whether the exemption covers K2, K3 or both, apart from E5, which keeps the minimum-data limit. Ask the reviewer which condition the user is relying on being exempted from.
 - [Binding] The safeguards must ensure the controller complies with the Law and Regulations and must protect data subjects' rights, including the right to complain to SDAIA and to claim compensation for damage (TFR.4(3)). SDAIA may review and amend the safeguards for each case every two years or as needed (TFR.4(4)).
 - [Binding] An exemption does not apply if the controller fails to implement the safeguards, or if SDAIA finds them inadequate in a case; the controller must then stop the transfer or disclosure and notify the parties that received the data (TFR.6). The Arabic LAW.29(4) also speaks of the controls for revoking an exemption («والعدول عنه»).
-- [Goava method] This skill never drafts, completes or reviews standard contractual clauses or binding common rules, and never says that a recipient's certificate is valid. It records which safeguard is claimed and what evidence the user has.
+- [Goava method] This skill may check whether an agreement the user describes or pastes is stated to contain the points the binding text requires (for example TFR.4(3) complaint and compensation, IR.17(1)(e) and (g)), and list what is missing. It never drafts, completes or approves standard contractual clauses, binding common rules or agreement provisions, never judges whether they are legally adequate, and never says that a recipient's certificate is valid.
 
 ## 6. Onward transfers (TFR.5) and processors abroad (LAW.8, IR.17)
 

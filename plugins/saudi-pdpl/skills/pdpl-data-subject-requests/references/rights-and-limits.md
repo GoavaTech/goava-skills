@@ -1,7 +1,7 @@
 # Data subject rights and their limits: the binding texts
 
 Sources (binding): Personal Data Protection Law, Art. 4 (EN p. 4, AR p. 4), Art. 5(2) (EN p. 4, AR p. 4), Art. 9 (EN p. 5, AR p. 5), Art. 16 (EN p. 8, AR p. 8), Arts. 17–18 (EN p. 8, AR pp. 8–9), Art. 21 (EN p. 9, AR p. 9), Art. 30(4)(d) (EN p. 11, AR p. 12), Art. 34 (EN p. 13, AR p. 14); Implementing Regulation of the PDPL (PDF of July 2025), Art. 3 (EN p. 3, AR p. 3), Art. 4 (EN p. 4, AR p. 3), Arts. 5–6 (EN p. 5, AR p. 5), Art. 7 (EN p. 6, AR p. 5), Art. 8 (EN p. 6, AR p. 6), Art. 10 (EN p. 7, AR p. 7), Arts. 12–13 (EN p. 8, AR p. 8), Art. 22 (EN p. 15, AR p. 13), Art. 28(3) (EN p. 20, AR p. 17), Art. 29(3) (EN p. 21, AR p. 18), Art. 32(3) (EN p. 22, AR p. 19), Art. 37(1) (EN p. 25, AR p. 21).
-Paraphrased by Goava from the English and Arabic texts; not SDAIA's text. Where the two language versions differ, both readings are given.
+Paraphrased by Goava from the English and Arabic texts; not SDAIA's text. Where the two language versions differ, see "English and Arabic" in `pdpl-basics.md`: both readings are given, the work proceeds on the more cautious one, and the point goes to the reviewer. The sources used here do not say which version prevails.
 
 ## Kinds of text in this file
 
@@ -15,15 +15,15 @@ No SDAIA guideline on data subject requests is among the sources used here.
 
 | Code | Right | Arabic term (official text) | Binding source | Limits that apply |
 |---|---|---|---|---|
-| R1 | To be informed: the legal basis and purpose of collection (the Arabic says the right "includes" these) | الحق في العلم | LAW.4(1), IR.4 | IR.4(2), IR.4(4) |
+| R1 | To be informed: the legal basis and purpose of collection (the Arabic says the right "includes" these) | الحق في العلم | LAW.4(1), IR.4 | None stated for a request. IR.4(2) and IR.4(4) are exceptions to the notice at collection; whether they limit a request is for the reviewer |
 | R2 | Access to personal data held by the controller | الحق في الوصول | LAW.4(2), IR.5 | LAW.9, LAW.16, IR.5 |
-| R3 | To obtain a copy in a readable and clear format | الحق في طلب الحصول على البيانات الشخصية | LAW.4(3), IR.6 | IR.6(1), IR.6(3) |
-| R4 | To request correction, completion or update | الحق في طلب تصحيح البيانات الشخصية | LAW.4(4), LAW.17, IR.7, IR.22 | IR.7(1) |
-| R5 | To request destruction of data no longer needed | الحق في طلب إتلاف البيانات الشخصية | LAW.4(5), IR.8 | LAW.18, IR.8(3) |
+| R3 | To obtain a copy in a readable and clear format | الحق في طلب الحصول على البيانات الشخصية | LAW.4(3), IR.6 | IR.6(1), IR.6(3); LAW.9 and LAW.16 possibly (see section 4) |
+| R4 | To request correction, completion or update | الحق في طلب تصحيح البيانات الشخصية | LAW.4(4), LAW.17, IR.7, IR.22 | None stated as a ground to refuse correction; supporting documents may be asked for (IR.7(2)) |
+| R5 | To request destruction of data no longer needed (LAW.4(5)); destruction on request (IR.8(1)(a)): see section 6 | الحق في طلب إتلاف البيانات الشخصية | LAW.4(5), IR.8 | LAW.18, IR.8(3) |
 | R6 | To withdraw consent at any time | العدول عن الموافقة | LAW.5(2), IR.12 | IR.12(3), IR.12(5) |
 | R7 | To stop receiving advertising, awareness or direct marketing material | إيقاف تلقي المواد الدعائية أو التوعوية · التسويق المباشر | IR.28(3)(b)–(d), IR.29(1)(b), IR.29(3) | — |
 
-- [Binding, versions differ] LAW.4(5): the English says data "no longer needed by Data Subject"; the Arabic says data «مما انتهت الحاجة إليه منها» (no longer needed), without saying by whom. Put this to the reviewer when it matters.
+- [Binding, versions differ] LAW.4(5): the English says data "no longer needed by Data Subject"; the Arabic says data «مما انتهت الحاجة إليه منها» (no longer needed), without saying by whom. See section 6 for how this sits with IR.8(1)(a).
 - [Texts silent] The texts used here list no general right to object to processing and no right to data portability as such, beyond R3 and IR.6. If a request uses those words, map it to R1–R7 where it fits and say that the texts used here do not provide the rest.
 - [Binding] A legal guardian exercises the rights of a data subject who lacks full or partial legal capacity, acting in their best interests (IR.3(3), IR.13(1)(a)). IR.13(2) requires verifying guardianship when obtaining the guardian's consent. [Texts silent] The texts used here do not say how to verify a guardian or another representative who makes a request, or whether an agent with a power of attorney may make one.
 
@@ -39,11 +39,13 @@ No SDAIA guideline on data subject requests is among the sources used here.
 ## 3. Refusing or not acting on a request (IR.3(2))
 
 - [Binding, versions differ] The English IR.3(2) says the controller may refuse a request that is "repetitive, manifestly unfounded, or requires disproportionate efforts". The Arabic says «في حال كان الطلب متكررًا بشكل غير مبرر أو يتطلب تنفيذه جهداً غير عادي» — a request that is unjustifiably repetitive or needs extraordinary effort; it has no separate "manifestly unfounded" ground. In either version the decision must state its reasons and the data subject must be told («على أن يكون ذلك مسبباً ويُشعَر صاحب البيانات الشخصية به»).
-- [Goava method] Treat "manifestly unfounded" as uncertain: never rely on it alone, and put the English/Arabic difference to the reviewer.
+- [Goava method] Work on the more cautious reading, the Arabic one, which gives fewer grounds: do not rely on "manifestly unfounded" as a ground, give both readings, and put the difference to the reviewer. The sources used here do not say which version prevails.
 - [Texts silent] The texts used here do not define "repetitive", "unjustifiably", "manifestly unfounded" or "disproportionate" or "extraordinary" effort.
 - [Goava method] "Multiple requests" can justify an extension (IR.3(1)(a)); "repetitive" can justify refusal (IR.3(2)). Do not treat one as the other.
 
 ## 4. Limits on access and copies (R2, R3)
+
+- [Texts silent] LAW.9 names the access right in LAW.4(2). IR.6, on copies (LAW.4(3)), does not refer to LAW.9 or LAW.16. Applying the LAW.9 and LAW.16 limits to a copy is a reading for the reviewer to confirm; IR.6(1) and IR.6(3) apply to copies in any case.
 
 - [Binding] The controller may set time frames for exercising access, as the Regulations specify (LAW.9(1)). [Texts silent] The texts used here do not specify those time frames.
 - [Binding] The controller may limit access (LAW.9(1)):
@@ -63,6 +65,10 @@ No SDAIA guideline on data subject requests is among the sources used here.
 ## 6. Destruction (R5)
 
 - [Binding] The controller must destroy personal data on the data subject's request, when it is no longer necessary for its purpose, when consent is withdrawn and was the sole legal basis, or when it learns the processing is unlawful (IR.8(1)).
+- [Binding, texts worded differently] LAW.4(5) gives a right to request destruction of data that is no longer needed (English: "by Data Subject"; Arabic: without saying by whom). IR.8(1)(a) lists the data subject's request as a case for destruction on its own, with no "no longer needed" qualifier, subject to LAW.18 (IR.8(3)). How they sit together, as far as the texts go:
+  - Data no longer needed for its purpose: both texts point the same way. Destroy, subject to LAW.18.
+  - Data the controller says it still needs for its purpose (for example a live contract): the texts used here do not say whether IR.8(1)(a) requires destruction or LAW.4(5) limits the right. [Goava method] Do not refuse on "still needed" alone and do not destroy on the request alone. Record the purpose the controller relies on, mark the point for the qualified reviewer, who must decide within the deadline, and say so in the draft response.
+  - Data a retention ground covers (LAW.18(2)): keep it, whatever the request says.
 - [Binding] When destroying, it must take suitable steps to notify the other parties and individuals to whom it disclosed the data and ask them to destroy it, and destroy all copies in its systems, including backups, taking account of the relevant legal requirements (IR.8(2)).
 - [Binding] This is subject to LAW.18 and to legal requirements set by the relevant authorities (IR.8(3)). LAW.18(2) requires retention where a legal basis requires it for a set period, or where the data is closely related to a case before a judicial authority. LAW.18(1) allows retention after the purpose ends if everything identifying the data subject is removed.
 - [Goava method] If retention applies, the response says which data is kept, on which ground (without disclosing anything LAW.16 protects), and until when if known.

@@ -163,7 +163,7 @@ Check with `gemini skills list`. Install verified with Gemini CLI 0.72.0, before
 
 ## What version 0.4.0 contains
 
-Six skills in two plugins, their reference files, 54 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon in the `saudi-pdpl` plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source (the repository root for `LICENSE` and `NOTICE`, `shared/pdpl/` for the PDPL references) and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
+Six skills in two plugins, their reference files, 56 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon in the `saudi-pdpl` plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source (the repository root for `LICENSE` and `NOTICE`, `shared/pdpl/` for the PDPL references) and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
 
 ## Sources and versions
 
