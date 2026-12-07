@@ -11,6 +11,9 @@ All notable changes are recorded here. Versions follow [Semantic Versioning](htt
 - `shared/ndi/` is removed: the NDI reference files exist once, in `plugins/saudi-ndi/skills/saudi-ndi/references/`, and are edited there. `scripts/maintain.py` copies `LICENSE`, `NOTICE` and `shared/pdpl/` as before (seven `NOTICE` files instead of nine).
 - Plugin README titles now use the plugin names `saudi-ndi` and `saudi-pdpl`.
 
+### Fixed
+- Gap mode: a document the user says was approved before the current year is now raised as a point to confirm (a current-year version or re-approval may be needed), as check mode already did. The evaluation run on the merged skill showed the gap assessment no longer said so.
+
 ### Removed
 - `README.ar.md`. The README is kept in English only; the skills still answer in Arabic or English.
 
