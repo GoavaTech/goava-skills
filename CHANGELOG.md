@@ -27,6 +27,9 @@ All notable changes are recorded here. Versions follow [Semantic Versioning](htt
 - After the evaluation run of the merged skill (see `evals/results.md`): answers in data subject requests and transfers mode named Goava when they passed on a point the references marked "[Goava method]". The references now mark such points "[Skill method]", their provenance lines no longer name Goava, and `SKILL.md` says to call these points "suggested method, not a requirement of the Law or SDAIA" in the output. Only labels changed; the legal content and the Arabic templates are unchanged.
 - Data subject requests mode always states the extension rule in full (the grounds as the texts word them, at most 30 more days, notice with reasons before the first period ends), even when the extension is no longer available, and counts "today" from the date the user gives.
 
+### Removed
+- The icon of the `saudi-pdpl` plugin, for the same reason as the `saudi-ndi` icon in 0.3.1: the automated review of Anthropic's plugin directory refuses a plugin with an image it cannot check. Neither plugin now contains an image.
+
 ## [0.3.1] — 2026-12-07
 
 ### Removed
