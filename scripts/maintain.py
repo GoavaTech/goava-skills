@@ -24,22 +24,22 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-NDI_SKILLS = ["ndi-evidence-check", "ndi-evidence-plan", "ndi-gap-assessment"]
+NDI_SKILLS = ["saudi-ndi"]
 PDPL_SKILLS = ["pdpl-records-of-processing", "pdpl-impact-assessment", "pdpl-breach-triage"]
 
 # Source -> destinations. Sources are the only files to edit by hand.
 #
 #   LICENSE (root)            -> each plugin folder
 #   NOTICE (root)             -> each plugin folder and each skill folder
-#   shared/ndi/<file>         -> plugins/saudi-ndi/skills/<each ndi skill>/references/<file>
 #   shared/pdpl/<file>        -> plugins/saudi-pdpl/skills/<each pdpl skill>/references/<file>
 #
-# Every file placed in shared/ndi/ or shared/pdpl/ is copied to all three
-# skills of that plugin.
+# Every file placed in shared/pdpl/ is copied to all three skills of the
+# saudi-pdpl plugin. The saudi-ndi plugin has one skill, also named saudi-ndi,
+# so its reference files live only in that skill and are edited there.
 
-# (plugin folder and name, shared/ subfolder, skills)
+# (plugin folder and name, shared/ subfolder or None, skills)
 PLUGINS = (
-    ("saudi-ndi", "ndi", NDI_SKILLS),
+    ("saudi-ndi", None, NDI_SKILLS),
     ("saudi-pdpl", "pdpl", PDPL_SKILLS),
 )
 
@@ -56,6 +56,8 @@ def mapping():
          + [d + "/NOTICE" for p, _, skills in PLUGINS for d in skill_dirs(p, skills)]),
     ]
     for plugin, shared, skills in PLUGINS:
+        if shared is None:
+            continue
         src_dir = os.path.join(ROOT, "shared", shared)
         for name in sorted(os.listdir(src_dir)):
             src = "shared/%s/%s" % (shared, name)
@@ -111,6 +113,9 @@ def cmd_check():
 
 MAX_TEXT_BYTES = 256 * 1024
 MAX_FILES_PER_PLUGIN = 512
+# Anthropic's plugin directory accepts more text than this per plugin only
+# from Verified organisations.
+MAX_PLUGIN_TEXT_BYTES = 500 * 1024
 MAX_DESCRIPTION_BYTES = 1024
 ALLOWED_IN_PLUGINS = re.compile(r"(\.md|\.json|\.png|/LICENSE|/NOTICE)$")
 # The plugin directory's validator refuses a plugin whose text files name an
@@ -217,6 +222,7 @@ def cmd_lint():
     # Plugins: Markdown, JSON and images only; size and count limits.
     for plugin, _, _ in PLUGINS:
         count = 0
+        text_bytes = 0
         for dirpath, dirnames, filenames in os.walk(os.path.join(ROOT, "plugins", plugin)):
             for n in filenames:
                 count += 1
@@ -226,6 +232,7 @@ def cmd_lint():
                     errors.append("not Markdown, JSON or an image: " + rel)
                 if n.endswith(".png"):
                     continue
+                text_bytes += os.path.getsize(p)
                 if os.path.getsize(p) >= MAX_TEXT_BYTES:
                     errors.append("text file of 256 KiB or more: %s (%d bytes)" % (rel, os.path.getsize(p)))
                 if n != "plugin.json":
@@ -235,6 +242,8 @@ def cmd_lint():
                                 errors.append("names an image file: %s:%d" % (rel, i))
         if count > MAX_FILES_PER_PLUGIN:
             errors.append("plugins/%s: %d files (limit %d)" % (plugin, count, MAX_FILES_PER_PLUGIN))
+        if text_bytes >= MAX_PLUGIN_TEXT_BYTES:
+            errors.append("plugins/%s: %d bytes of text (limit %d)" % (plugin, text_bytes, MAX_PLUGIN_TEXT_BYTES))
 
     if errors:
         print("lint: %d problem(s):" % len(errors))

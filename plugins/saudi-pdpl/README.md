@@ -1,4 +1,4 @@
-# pdpl
+# saudi-pdpl
 
 Three Agent Skills for the Saudi Personal Data Protection Law (PDPL) and its Implementing Regulation. Each one drafts a working document from a short interview and cites the article behind every requirement.
 

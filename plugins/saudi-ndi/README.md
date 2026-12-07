@@ -1,12 +1,14 @@
-# ndi
+# saudi-ndi
 
-Three skills for SDAIA's National Data Index (NDI, «المؤشر الوطني للبيانات», «نضيء»), version 2.0 (November 2026):
+One skill, `saudi-ndi`, for SDAIA's National Data Index (NDI, «المؤشر الوطني للبيانات», «نضيء»), version 2.0 (November 2026). It works in three modes and picks the mode from your request, asking one question if the request is unclear:
 
-- **`ndi-evidence-check`** reviews a draft evidence document against the acceptance criteria for its maturity question and level and against the submission rules, and lists what to fix before upload.
-- **`ndi-evidence-plan`** lists the evidence for each question and target level and what each item must show, with related specifications, file names, owners, approvers and a deadline plan.
-- **`ndi-gap-assessment`** interviews you about the maturity questions, checks what exists against each level's acceptance evidence, estimates each question's level, and produces a gap register by NDMO priority and a roadmap. It gives counts per domain, never a score, percentage or band.
+- **Check** reviews a draft evidence document against the acceptance criteria for its maturity question and level and against the submission rules, and lists what to fix before upload.
+- **Plan** lists the evidence for each question and target level and what each item must show, with related specifications, file names, owners, approvers and a deadline plan.
+- **Gap assessment** interviews you about the maturity questions, checks what exists against each level's acceptance evidence, estimates each question's level, and produces a gap register by NDMO priority and a roadmap. It gives counts per domain, never a score, percentage or band.
 
-The reference files carry, for all 42 questions and 252 levels, what each level means, every acceptance evidence item and what its acceptance criteria require, with English and Arabic page numbers, so you do not need to attach the NDI document. They closely paraphrase SDAIA's English edition, with SDAIA's own words in quotation marks, and were verified against the English and Arabic editions on 6 December 2026. SDAIA's document remains the authority, and that material is not covered by Goava's licence ([NOTICE](NOTICE)). If SDAIA issues a newer edition, attach it and the skills follow it.
+Until 0.3.0 these were three separate skills (`ndi-evidence-check`, `ndi-evidence-plan`, `ndi-gap-assessment`); see [Upgrading to 0.3.0](https://github.com/GoavaTech/ndi-pdpl-skills/blob/main/README.md#upgrading-to-030-ndi-skills-merged).
+
+The reference files carry, for all 42 questions and 252 levels, what each level means, every acceptance evidence item and what its acceptance criteria require, with English and Arabic page numbers, so you do not need to attach the NDI document. They closely paraphrase SDAIA's English edition, with SDAIA's own words in quotation marks, and were verified against the English and Arabic editions on 6 December 2026. SDAIA's document remains the authority, and that material is not covered by Goava's licence ([NOTICE](NOTICE)). If SDAIA issues a newer edition, attach it and the skill follows it.
 
 Install in Claude Code:
 

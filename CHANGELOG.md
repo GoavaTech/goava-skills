@@ -2,6 +2,15 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] — (in progress)
+
+### Changed
+- The three NDI skills `ndi-evidence-check`, `ndi-evidence-plan` and `ndi-gap-assessment` are merged into one skill, `saudi-ndi` (in the `saudi-ndi` plugin), with three modes: check an evidence document, plan the evidence for target levels, and run an internal gap assessment. `SKILL.md` holds the rules the three shared and how to choose the mode; each mode's inputs, method, output template and rules are in `references/mode-check.md`, `references/mode-plan.md` and `references/mode-gap.md`, moved from the old `SKILL.md` files. Where the old skills stated a shared rule in different words, the strictest wording is kept.
+- Why: each of the three skills carried its own copy of the 14 question files and the other NDI references, so the plugin held about 1 MB of text, above the 500 KiB that Anthropic's plugin directory accepts from organisations that are not Verified. The merged skill holds one copy and still works when installed alone. The `saudi-ndi` plugin now holds 393,854 bytes of text, and `lint` fails if a plugin reaches 500 KiB.
+- If you installed the `saudi-ndi` plugin, run `/plugin marketplace update ndi-pdpl-skills`, then, from a terminal, `claude plugin update saudi-ndi@ndi-pdpl-skills`, and restart Claude Code. If you uploaded or copied a single NDI skill (zip, `npx skills`, `gh skill`, Codex or Gemini), remove the old NDI skill folders and install the `saudi-ndi` skill in their place. The skill zip is now `saudi-ndi-<version>.zip`; the plugin zip stays `saudi-ndi-plugin-<version>.zip`.
+- `shared/ndi/` is removed: the NDI reference files exist once, in `plugins/saudi-ndi/skills/saudi-ndi/references/`, and are edited there. `scripts/maintain.py` copies `LICENSE`, `NOTICE` and `shared/pdpl/` as before (seven `NOTICE` files instead of nine).
+- Plugin README titles now use the plugin names `saudi-ndi` and `saudi-pdpl`.
+
 ## [0.2.2] — 2026-12-07
 
 Changes for listing in Anthropic's plugin directory.
