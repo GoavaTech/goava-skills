@@ -2,6 +2,11 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.1] — 2026-12-07
+
+### Removed
+- The icon of the `saudi-ndi` plugin. The automated review of Anthropic's plugin directory refused version 0.3.0 with "Images or fonts that can't be checked", and the icon was the plugin's only image. The skills are unchanged.
+
 ## [0.3.0] — 2026-12-07
 
 ### Changed

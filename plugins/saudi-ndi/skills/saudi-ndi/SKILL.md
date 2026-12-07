@@ -3,7 +3,7 @@ name: saudi-ndi
 description: "For SDAIA's National Data Index (NDI v2.0, «المؤشر الوطني للبيانات», «نضيء», «قياس النضج»); carries the acceptance criteria of all 42 maturity questions. Three modes: (1) check draft evidence documents against their question and level (e.g. DG.MQ.1 Level 2) and the submission rules (approval, file names such as DG_C_1_1, 5 MB) and list fixes before upload («الأدلة الداعمة»); (2) plan the evidence for target levels: items, specifications, file names, owners, approvers, deadlines («خطة الأدلة الداعمة», «المستوى المستهدف»); (3) internal readiness and gap assessment over questions or domains, with a gap register and roadmap («تقييم ذاتي», «تحليل الفجوات»). Use also when asked for an NDI score or maturity percentage («درجتنا في المؤشر», «نسبة النضج»): do the work, decline the score. Never gives or predicts an NDI score, level, percentage or acceptance decision."
 license: CC-BY-4.0
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
   sources: "SDAIA National Data Index v2.0 (Nov 2026, English and Arabic editions); NDMO Data Management and Personal Data Protection Standards v1.5 (Jan 2021); SDAIA NDI platform user guide v1.0 (Feb 2024)"
   last_verified: "2026-12-06"
   maintainer: "Goava"
