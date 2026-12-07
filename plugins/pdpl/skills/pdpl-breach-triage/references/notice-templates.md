@@ -96,7 +96,7 @@ Keep for every incident, including ones judged not notifiable (IR.24(3), G-BRE p
 | SDAIA notice sent: date, time, reference | |
 | Decision on data subject notice, reasoning | |
 | Data subject notice sent: date, means, number | |
-| Other notifications (e.g. National Cybersecurity Authority), IR.24(4) | |
+| Other notifications, IR.24(4): for each regulator, the body, basis, deadline as worded, date and time sent, reference, follow-up reports due (see `sector-reporting.md`) | |
 | Containment and corrective measures (G-BRE Stage Two) | |
 | Late information sent under IR.24(2), with reasons | |
 | Lessons learned and follow-up actions, owners, dates | |

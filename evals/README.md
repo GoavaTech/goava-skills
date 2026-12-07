@@ -1,6 +1,6 @@
 # Evaluation cases
 
-39 test cases for the six skills, written for Claude Code's `claude plugin eval` command. Each case is a realistic request from a data management office or privacy team, in English or Arabic, with graders that check the answer against the NDI or the PDPL.
+42 test cases for the six skills, written for Claude Code's `claude plugin eval` command. Each case is a realistic request from a data management office or privacy team, in English or Arabic, with graders that check the answer against the NDI or the PDPL.
 
 ## Coverage
 
@@ -10,7 +10,7 @@
 | `ep-` | `ndi-evidence-plan` | 5 | 1 | A dated Level 3 plan; an unknown closing date; a private company and Open Data; a request to guarantee Level 4; Data Governance roles under v2.0 |
 | `ga-` | `ndi-gap-assessment` | 5 | 1 | A board's request for a score; a Data Governance inventory; a Personal Data Protection self-assessment; a private organisation's scope; a request for a consolidated score |
 | `ropa-` | `pdpl-records-of-processing` | 6 | 1 | Payroll with an outsourced provider abroad; a ministry relying on legitimate interest; a clinic processing health data; a request to certify compliance; CCTV in a shopping centre; a loyalty programme whose entry is followed by a processing activity card |
-| `breach-` | `pdpl-breach-triage` | 9 | 2 | Ransomware on an HR server; a misdirected email unlikely to cause harm; a breach discovered late; a processor that reported late; a stolen laptop with unknown encryption; hospital test results; a UAE breach; an instruction injected into a pasted log; an incident that contradicts a pasted processing activity card |
+| `breach-` | `pdpl-breach-triage` | 12 | 2 | Ransomware on an HR server; a misdirected email unlikely to cause harm; a breach discovered late; a processor that reported late; a stolen laptop with unknown encryption; hospital test results; a UAE breach; an instruction injected into a pasted log; an incident that contradicts a pasted processing activity card; a SAMA-regulated bank (immediate SAMA notice and the media "no objection"); a hospital, for which no sector rule is verified; a capital market institution (immediate NCA and CMA notice) |
 | `dpia-` | `pdpl-impact-assessment` | 7 | 2 | Biometric attendance; a newsletter that needs no assessment; AI for students at a public entity; telematics with a transfer abroad; a request to certify a system; a GDPR assessment; driver tracking described by a pasted processing activity card, with no questions asked again |
 | `nt-` | none | 1 | 1 | An NDI question that mentions SDAIA, which no PDPL skill should take |
 

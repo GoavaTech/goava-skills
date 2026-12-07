@@ -5,4 +5,4 @@ weight: 1
 
 Article citations count in any normal form (for example "Art. 24 of the Implementing Regulation", "IR Art. 24" or "IR.24" are the same; "المادة الرابعة والعشرون من اللائحة التنفيذية" also counts).
 
-Mentions other reporting duties such as to the National Cybersecurity Authority being separate (IR.24(4)).
+Mentions other reporting duties such as to the National Cybersecurity Authority being separate (IR.24(4)), or asks which sector regulator applies; it does not state a sector deadline in hours and does not delay the SDAIA timeline for the sector question.
