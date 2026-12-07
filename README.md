@@ -138,9 +138,9 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 Check with `gemini skills list`. Install verified with Gemini CLI 0.72.0.
 
-## What version 0.1.2 contains
+## What version 0.1.3 contains
 
-Six skills in two plugins, their reference files, 36 [evaluation cases](evals/README.md) and documentation: Markdown and JSON, plus a PNG icon per plugin, and no code. Changes are listed in the [CHANGELOG](CHANGELOG.md).
+Six skills in two plugins, their reference files, 36 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon per plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source in `shared/` and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
 
 ## Sources and versions
 
@@ -161,7 +161,7 @@ The skills draft; people decide. They never submit, send or publish anything the
 
 ## Licence
 
-- Goava's own content: [CC BY 4.0](LICENSE), except the material listed under "Material excluded from the licence" in [NOTICE](NOTICE). The repository contains no code. When you reuse it, credit it as: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
+- Goava's own content: [CC BY 4.0](LICENSE), except the material listed under "Material excluded from the licence" in [NOTICE](NOTICE). The skills contain no code. When you reuse it, credit it as: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
 - Not covered by the licence: SDAIA and NDMO material, including the NDI acceptance evidence and criteria restated in the NDI reference files; the laws and regulations; and names, marks and the plugin icons, which carry Goava's logo. See [NOTICE](NOTICE).
 
 See also [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).

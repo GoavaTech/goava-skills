@@ -140,9 +140,9 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 وتحقق بالأمر `gemini skills list`. وقد جرى التحقق من التثبيت باستخدام Gemini CLI بالإصدار 0.72.0.
 
-## محتوى الإصدار 0.1.2
+## محتوى الإصدار 0.1.3
 
-ست مهارات في إضافتين، مع ملفاتها المرجعية و36 [حالة تقييم](evals/README.md) والوثائق. كلها ملفات Markdown وJSON، إضافة إلى أيقونة PNG لكل إضافة، ولا تتضمن أي شيفرة برمجية. والتغييرات مبيّنة في [CHANGELOG](CHANGELOG.md).
+ست مهارات في إضافتين، مع ملفاتها المرجعية و36 [حالة تقييم](evals/README.md) والوثائق. والإضافتان ملفات Markdown وJSON، إضافة إلى أيقونة PNG لكل إضافة، ولا تتضمنان أي شيفرة برمجية. وخارج الإضافتين يضم المستودع برنامجاً نصياً واحداً للصيانة (`scripts/maintain.py`) يُبقي نسخ الملفات المكررة مطابقة لمصدرها الوحيد في `shared/` ويتحقق من بنية المستودع ([CONTRIBUTING](CONTRIBUTING.md)). والتغييرات مبيّنة في [CHANGELOG](CHANGELOG.md).
 
 ## المصادر والإصدارات
 
@@ -163,7 +163,7 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 ## الترخيص
 
-- محتوى غوافا: [CC BY 4.0](LICENSE)، عدا المواد المستثناة من الترخيص المبيّنة في [NOTICE](NOTICE). ولا يتضمن المستودع أي شيفرة برمجية. وعند إعادة الاستخدام انسب العمل بهذه الصيغة: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (واحذف عبارة "Changes were made." إن لم تُجرِ أي تغيير.)
+- محتوى غوافا: [CC BY 4.0](LICENSE)، عدا المواد المستثناة من الترخيص المبيّنة في [NOTICE](NOTICE). ولا تتضمن المهارات أي شيفرة برمجية. وعند إعادة الاستخدام انسب العمل بهذه الصيغة: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (واحذف عبارة "Changes were made." إن لم تُجرِ أي تغيير.)
 - لا يشمل الترخيص: مواد سدايا ومكتب إدارة البيانات الوطنية، ومنها أدلة القبول ومعايير القبول الواردة في ملفات المؤشر المرجعية؛ ونصوص الأنظمة واللوائح؛ والأسماء والعلامات وأيقونات الإضافات التي تحمل شعار غوافا. انظر [NOTICE](NOTICE).
 
 انظر أيضاً [CONTRIBUTING.md](CONTRIBUTING.md) و[SECURITY.md](SECURITY.md) و[CHANGELOG.md](CHANGELOG.md).

@@ -7,22 +7,30 @@ Thank you for helping. Corrections from practitioners are the most valuable cont
 1. **Open an issue first** for anything larger than a typo, and say which source (document, version, page or article) supports the change.
 2. **Stay close to the source.** The NDI reference files (`questions-*.md`) restate each level's meaning, acceptance evidence and acceptance criteria: keep them faithful to SDAIA's text, put SDAIA's exact words in double quotation marks, give the page, and note any anomaly in the source rather than correcting it silently. Elsewhere, from SDAIA's documents copy only identifiers, counts, level names, page numbers, single terms and short quotations with their source. Laws and regulations: cite the article and paraphrase; keep quotations short. SDAIA's material stays SDAIA's (see [NOTICE](NOTICE)).
 3. **Cite everything.** Every requirement in a reference file carries its question ID, specification ID or article, and the page.
-4. **Markdown only.** No scripts, hooks, servers or instructions to fetch URLs (see [SECURITY.md](SECURITY.md)).
+4. **Markdown only in the plugins.** Nothing under `plugins/` may contain scripts, hooks, servers or instructions to fetch URLs (see [SECURITY.md](SECURITY.md)). The one maintenance script, `scripts/maintain.py`, stays outside the plugins.
 5. **Language.** British English; formal Modern Standard Arabic. Arabic NDI terms come only from SDAIA's Arabic edition, never from your own translation.
 6. **No promotion.** No product claims, prices, customer or partner names.
 
 ## Keeping copies in step
 
-Each skill must work on its own (for example when uploaded to Claude.ai as a zip), so some reference files are copied into several skills. When you change one, change every copy:
+Each skill must work on its own (for example when uploaded to Claude.ai as a zip), so some files are copied into several skills. Each copied file has one source. **Edit the source, never a copy**, then run the sync:
 
-| File | Copies in |
+| Source (edit this) | Copied to |
 |---|---|
-| `references/questions-*.md` (14 files), `index-method.md`, `evidence-rules.md`, `terms-ar.md` | all three `ndi` skills |
-| `references/pdpl-basics.md`, `references/pending-draft-2026.md` | all three `pdpl` skills |
-| `LICENSE` | the repository root and both plugin folders |
-| `NOTICE` | the repository root, both plugin folders and all six skill folders |
+| `shared/ndi/<file>` (`questions-*.md` (14 files), `index-method.md`, `evidence-rules.md`, `terms-ar.md`) | `references/<file>` in all three `ndi` skills |
+| `shared/pdpl/<file>` (`pdpl-basics.md`, `pending-draft-2026.md`) | `references/<file>` in all three `pdpl` skills |
+| `LICENSE` (repository root) | both plugin folders |
+| `NOTICE` (repository root) | both plugin folders and all six skill folders |
 
-To check that the copies match, compare checksums, for example `md5sum plugins/ndi/skills/*/references/questions-dg.md`: every copy must print the same value. For `NOTICE`, run `md5sum NOTICE plugins/*/NOTICE plugins/*/skills/*/NOTICE`: all nine copies must print the same value.
+```
+python3 scripts/maintain.py sync    # copy every source to its destinations
+python3 scripts/maintain.py check   # list any copy that differs or is missing
+python3 scripts/maintain.py list    # show the full mapping
+```
+
+The mapping is written out at the top of `scripts/maintain.py`. A new file placed in `shared/ndi/` or `shared/pdpl/` is copied to all three skills of that plugin; mention it in the skills' reference lists. The script needs only Python 3 and its standard library.
+
+On every pull request and push to `main`, GitHub Actions (`.github/workflows/check.yml`) runs `check` and `lint`. `lint` checks that each `SKILL.md` has front matter whose `name` equals its folder and whose `description` is at most 1,024 bytes; that the manifests parse and every version (manifests and `SKILL.md` metadata) is the same; that `plugins/` holds only Markdown, JSON and images, no text file of 256 KiB or more and at most 512 files per plugin; and that the repository has no symbolic links. Run both before you open a pull request.
 
 ## Versions
 
@@ -41,4 +49,4 @@ Use a patch version (0.1.x) for corrections and packaging, a minor version for n
 
 ## Licence of contributions
 
-By contributing you agree that your contribution is licensed under CC BY 4.0, as described in [LICENSE](LICENSE) and [NOTICE](NOTICE). Code contributions are not accepted (see [SECURITY.md](SECURITY.md)).
+By contributing you agree that your contribution is licensed under CC BY 4.0, as described in [LICENSE](LICENSE) and [NOTICE](NOTICE). Code contributions are not accepted (see [SECURITY.md](SECURITY.md)), apart from fixes to `scripts/maintain.py` and the check workflow.
