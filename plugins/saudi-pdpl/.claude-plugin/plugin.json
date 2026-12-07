@@ -1,7 +1,7 @@
 {
   "name": "saudi-pdpl",
   "displayName": "Saudi PDPL records, breaches and DPIAs",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Agent Skills for the Saudi Personal Data Protection Law (PDPL): records of processing, breach triage with the 72-hour clock, and data protection impact assessments. Drafts for review by a qualified person; not legal advice; independent of SDAIA.",
   "author": {
     "name": "Goava",
