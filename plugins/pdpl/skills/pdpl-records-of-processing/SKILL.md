@@ -32,7 +32,7 @@ Helps a controller write its records of personal data processing activities unde
 - No link to Saudi Arabia (for example processing governed only by the GDPR, UAE law or another country's law, with no data subjects in the Kingdom): say this skill covers the Saudi PDPL only, do not present PDPL rules as applicable, and suggest consulting the applicable law. Give no article numbers, deadlines or authorities from other jurisdictions: say this skill does not cover them.
 - A breach has happened: use the breach triage skill (pdpl-breach-triage) if available.
 - The user needs a data protection impact assessment: use pdpl-impact-assessment if available; this skill only flags when one looks needed.
-- The user asks you to confirm that the organisation "is PDPL compliant" or to issue a compliance certificate: refuse to certify (see Hard rules) and offer to draft or review the record instead.
+- The user asks you to confirm that the organisation "is PDPL compliant" or to issue a compliance certificate: refuse to certify (see Hard rules) and offer to draft or review the record instead. If the user supplied a record or a description of the processing, do not stop at the refusal: run the same checks as for any record (fields, legal basis, processors, transfers) and give the open items, each with its citation. In particular: every recipient that acts as a processor gets "processor agreement not checked against IR.17(1)" and "location unknown: possible transfer outside the Kingdom" unless the user has shown otherwise; and where the purpose is one that another law may require, say that the basis may be "required by another law" (LAW.6(2)) instead of consent, as a point to confirm, without naming a law or article the user did not give.
 
 ## Inputs to ask for
 
