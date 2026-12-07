@@ -65,7 +65,7 @@ Use these terms as written; do not translate NDI terms yourself. If a term you n
 | 4 | Managed | التمكن |
 | 5 | Pioneer | الريادة |
 
-Write a level as «المستوى 2: التعريف» or «مستوى 2: التعريف». In Arabic «التعريف» is both level 2 and level 1's coverage label, so name the level number too.
+Write a level as «المستوى 2: التعريف» or «مستوى 2: التعريف». In Arabic output, give every level with its number and its Arabic name from this table the first time it is mentioned, including lower levels (for example «المستوى 1: البناء»); afterwards the number alone is enough. In Arabic «التعريف» is both level 2 and level 1's coverage label, so always name the level number too.
 
 ## Roles and documents often needed
 
@@ -93,7 +93,7 @@ Write a level as «المستوى 2: التعريف» or «مستوى 2: الت�
 
 ## Platform roles (source: SDAIA's NDI platform user guide v1.0, February 2024, p. 6 — not the NDI document)
 
-| English (Goava's rendering) | Arabic |
+| English (rendering used by these skills, not SDAIA's) | Arabic |
 |---|---|
 | entity data entry user | مدخل بيانات الجهة |
 | entity auditor | مدقق الجهة |
@@ -102,7 +102,7 @@ Write a level as «المستوى 2: التعريف» or «مستوى 2: الت�
 
 ## Fixed Arabic lines for outputs
 
-The NDI terms in these lines come from the tables above; the rest is Goava's formal Arabic for the skills' own labels.
+The NDI terms in these lines come from the tables above; the rest is the skills' own formal Arabic for their labels.
 
 **Every skill**
 - Disclaimer: «مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.»

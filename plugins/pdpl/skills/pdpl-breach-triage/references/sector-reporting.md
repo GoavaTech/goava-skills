@@ -74,7 +74,9 @@ Paraphrased by Goava; not the regulators' text. Quotations are short and in the 
 
 ## Media and public statements
 
-Where the SAMA or CMA rule applies, flag before any public or media statement that SAMA's "no objection" or coordination with the CMA is needed first. Do not say that this delays or replaces notifying data subjects under LAW.20(2) and IR.24(5), and do not decide how the two interact: flag the point for the qualified reviewer.
+Where the SAMA or CMA rule applies, flag that SAMA's "no objection" or coordination with the CMA is needed before any press, media or public statement. The rule is flagged for those statements only.
+
+Plan the notice to data subjects on its own PDPL timing (without undue delay, LAW.20(2), IR.24(5)); never schedule it after, or make it conditional on, a sector media rule or a regulator's clearance. Do not put the data-subject notice after the media step in any suggested order of actions, and do not say it waits for the regulator. If it is unclear whether a particular notice to data subjects (for example a broad public channel) counts as a media interaction, state it as an open question for the qualified reviewer, for example: "Does notice through <channel> count as a media interaction under <rule>?"; do not resolve it by sequencing.
 
 ## Open points
 

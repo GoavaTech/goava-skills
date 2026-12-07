@@ -3,7 +3,7 @@
 Sources: NDMO, *Data Management and Personal Data Protection Standards*, version 1.5, January 2021 (priorities, section 8 and the specification rows); SDAIA, *National Data Index*, version 2.0, November 2026, English edition, Appendix I ("Related Specification" column, which cites the same 191 IDs as v1.1). Counts computed by Goava from the specification rows. Paraphrased by Goava; not SDAIA's text. Short labels for each specification are in the `questions-<domain>.md` tables.
 
 - P1: foundations, first; P2: improvements, second; P3: advanced maturity, third; "NCA": the priority is set by the National Cybersecurity Authority (DC.2.1 only).
-- "Gov only" marks the 21 specifications that bind government entities only (all Open Data and Freedom of Information specifications, DSI.6.1 and DVR.2.4). Goava's classification, based on the standards' wording.
+- "Gov only" marks the 21 specifications that bind government entities only (all Open Data and Freedom of Information specifications, DSI.6.1 and DVR.2.4). This classification is the skills' own reading of the standards' wording, not NDMO's; say so in outputs, without naming its author.
 - DSI.7.3 is P2 in the English edition; the Arabic edition's row says P1, but its own summary table only adds up with P2.
 
 ## Counts by domain

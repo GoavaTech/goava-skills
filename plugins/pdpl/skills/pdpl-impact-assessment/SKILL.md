@@ -29,7 +29,7 @@ Helps a controller decide whether an impact assessment of personal data processi
 
 ## When not to use
 
-- No link to Saudi Arabia (for example processing governed only by the GDPR, UAE law or another country's law, with no data subjects in the Kingdom): say this skill covers the Saudi PDPL only, do not present PDPL rules as applicable, and suggest consulting the applicable law.
+- No link to Saudi Arabia (for example processing governed only by the GDPR, UAE law or another country's law, with no data subjects in the Kingdom): say this skill covers the Saudi PDPL only, do not present PDPL rules as applicable, and suggest consulting the applicable law. Give no article numbers, deadlines or authorities from other jurisdictions: say this skill does not cover them.
 - A breach has happened: use pdpl-breach-triage if available.
 - The user only needs a record of processing entry: use pdpl-records-of-processing if available.
 - The user asks you to confirm the organisation or a system "is PDPL compliant", or to write a compliance or attestation letter: refuse (see Hard rules) and offer only a factual list of what was assessed and what remains open, or a trigger screen.
@@ -61,7 +61,7 @@ In the first batch, also ask whether the user has a processing activity card or 
 4. **Describe.** Read `references/dpia-template.md`. Fill E1–E5 (IR.25(2)(a)–(e)) from the user's answers; mark unknowns.
 5. **Risk register.** Read `references/risk-method.md`. Identify risks to data subjects (not to the organisation), score likelihood × impact, and label the method "suggested method, not prescribed by the Law or SDAIA" (E6, IR.25(2)(f)).
 6. **Measures and residual risk.** Propose measures with owners and dates (E7, IR.25(2)(g)); re-score; assess suitability (E8, IR.25(2)(h)). If High or Very high residual risk remains, state that IR.25(4) requires addressing the causes and reassessing; do not accept the risk.
-7. **Related assessments.** Read `references/related-assessments.md`. If legitimate interest is relied on (private controller), include or require the IR.16(3) assessment. If there is a transfer or disclosure outside the Kingdom relying on TFR.4, or of sensitive data continuously or widely, require a TFR.7 assessment; list LAW.29 conditions as unverified unless evidenced.
+7. **Related assessments.** Read `references/related-assessments.md`. If legitimate interest is relied on (private controller), include or require the IR.16(3) assessment. If there is a transfer or disclosure outside the Kingdom relying on TFR.4, or of sensitive data continuously or widely, require a TFR.7 assessment; when any transfer or disclosure outside the Kingdom is in scope, list each LAW.29 and TFR condition from `references/related-assessments.md` and mark it unverified unless evidenced.
 8. **Close.** Add distribution to processors (IR.25(3)), review triggers, sign-off table, open points.
 9. **Pending draft.** Add notes only where a draft point changes the answer.
 10. **Card.** If a card was pasted and facts have changed, or if the user asks, end with an updated processing activity card (`references/activity-card.md`).
@@ -134,7 +134,7 @@ Take every Arabic heading, label and verdict word from the "Fixed Arabic lines" 
 - `references/pdpl-basics.md` — instruments, versions, defined terms with official Arabic, penalties, fixed Arabic lines.
 - `references/dpia-triggers.md` — LAW.22 and IR.25(1) triggers, English/Arabic wording differences, screening outcomes.
 - `references/dpia-template.md` — IR.25(2) minimum elements with Arabic headings, IR.25(3)–(4), template and sign-off.
-- `references/risk-method.md` — suggested likelihood × impact method (written by Goava), risk prompts, residual risk.
+- `references/risk-method.md` — suggested likelihood × impact method (not the Law's or SDAIA's), risk prompts, residual risk.
 - `references/related-assessments.md` — legitimate interest assessment (IR.16(3)) and transfer risk assessment (TFR.7).
 - `references/consent-and-marketing.md` — consent conditions, explicit consent, withdrawal, legal guardians, marketing and direct marketing (LAW.5–LAW.7, LAW.26, IR.11–IR.13, IR.29).
 - `references/pending-draft-2026.md` — 2026 draft amendments (not in force), by skill, plus a general list.

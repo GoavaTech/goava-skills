@@ -45,7 +45,9 @@ Other rules (guide pp. 4–5, 8):
 | Compliance evidence, several files for one specification | as above, plus a sequence number | `DG_C_1_4_1` strategy approval decision; `DG_C_1_4_2` stakeholder engagement plan status report (both DG.1.4) |
 | Maturity evidence (no specification) | domain code, `M`, then a number, then the evidence name | `DG_M_1` current data-related practices; `DG_M_2` implementation status report |
 
-Working conventions used by these skills (Goava's suggestion, not SDAIA's rule; say so when you use them):
+Which pattern applies: in the `questions-*.md` files, an evidence item tagged with a specification (for example `[DC.2.1]`) is compliance evidence and takes the `C` pattern for that specification; an item with no specification tag is maturity evidence and takes the `M` pattern. Say which you applied and why.
+
+Working conventions used by these skills (suggested conventions, not SDAIA's rules). When you use one, call it "a suggested convention, not SDAIA's rule"; do not say who suggested it:
 - Put the code first, then a space, then a short evidence name in the user's language, e.g. `DG_C_1_1 Data Management Strategy.pdf`. The guide does not say which separator to use between the code and the name.
 - For maturity evidence the guide does not say how the number is assigned. Number maturity evidence in order within each domain and keep a register mapping each `M` number to its question and level, e.g. `DG_M_1` → DG.MQ.1 L1.
 - Avoid characters other than letters, digits, spaces, `_` and `-` in file names. This is a precaution, not a published rule.

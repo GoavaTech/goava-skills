@@ -15,6 +15,13 @@ All notable changes are recorded here. Versions follow [Semantic Versioning](htt
 - Plugin README (`pdpl`) and both repository READMEs describe the card and the sector reporting duties; the sources tables list the sector instruments.
 - `pdpl-breach-triage`: the scope line now says the skill lists other regulators' reporting deadlines from the verified reference, and does not draft their reports or classify severity under their frameworks. The evaluation case `breach-01-ransomware-hr` accepts a sector question asked alongside the SDAIA timeline.
 
+### Fixed
+- `pdpl-breach-triage`: the notice to data subjects is planned on its own PDPL timing (LAW.20(2), IR.24(5)) and is never scheduled after, or made conditional on, a SAMA or CMA media rule; the media rule is flagged for press, media and public statements only, and any doubt is put to the reviewer as an open question. The deadline calculation is shown step by step, and a long period before discovery prompts advice to explain it and review why detection took that long.
+- NDI skills: suggested file-naming and register conventions, and the government-only classification, are presented as suggestions, not SDAIA's or NDMO's rules, without naming their author. Arabic outputs give each level's number and official Arabic name on first mention. The naming rule now says which evidence takes the `C` pattern (tagged with a specification) and which the `M` pattern.
+- `pdpl-impact-assessment`: when a transfer outside the Kingdom is in scope, the assessment lists the LAW.29 and TFR conditions (now in `related-assessments.md`) and marks each unverified unless evidenced.
+- PDPL skills: for processing outside Saudi law, the skills give no article numbers, deadlines or authorities from other jurisdictions.
+- Evaluation case `ec-04-file-rules`: grader 03 accepts either naming pattern for the classification policy, which the reference lists without a specification, if the answer explains its choice.
+
 ## [0.1.3] — 2026-12-07
 
 ### Changed
