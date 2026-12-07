@@ -3,7 +3,7 @@ name: ndi-evidence-check
 description: "Reviews one draft evidence document, or a few, for SDAIA's National Data Index (NDI v2.0, «المؤشر الوطني للبيانات», «نضيء», «قياس النضج») against the acceptance evidence and criteria of its maturity question and level (for example DG.MQ.1 Level 2), which the skill carries for all 42 questions, and against the submission rules (approval under the authority matrix, current-year version, file naming such as DG_C_1_1 or DG_M_1, allowed formats, 5 MB limit). Lists what is missing before upload. Use when someone shares a strategy, policy, plan, report, register or appointment decision and asks whether it is good enough as NDI evidence («الأدلة الداعمة», «دليل داعم»), including when they also ask what score, level or percentage it will get («درجتنا في المؤشر», «نسبة النضج»): review it and decline the score. Gives an internal review per evidence item only, never an official NDI score, level or acceptance decision."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
   sources: "SDAIA National Data Index v2.0 (Nov 2026, English and Arabic editions); NDMO Data Management and Personal Data Protection Standards v1.5 (Jan 2021); SDAIA NDI platform user guide v1.0 (Feb 2024)"
   last_verified: "2026-12-06"
   maintainer: "Goava"

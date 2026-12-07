@@ -3,7 +3,7 @@ name: ndi-gap-assessment
 description: "Runs an internal self-assessment interview over the maturity questions of SDAIA's National Data Index (NDI v2.0, «المؤشر الوطني للبيانات», «نضيء», «قياس النضج») for one or more of its 14 data management domains, checks what exists against each level's acceptance evidence (carried in the skill), estimates each question's level, lists NDMO specification gaps by priority (P1, P2, P3), and outputs a gap register and a phased roadmap. Use for a readiness check, baseline, gap analysis or roadmap across questions or domains («تقييم ذاتي», «تحليل الفجوات», «الجاهزية للمؤشر الوطني للبيانات»), or when asked for an official NDI score or maturity percentage («درجتنا في المؤشر», «نسبة النضج») without a document: decline the score and offer the assessment. Not for reviewing a single evidence document. Results are internal estimates per question, never an NDI score, percentage, band or ranking."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
   sources: "SDAIA National Data Index v2.0 (Nov 2026, English and Arabic editions); NDMO Data Management and Personal Data Protection Standards v1.5 (Jan 2021); SDAIA NDI platform user guide v1.0 (Feb 2024)"
   last_verified: "2026-12-06"
   maintainer: "Goava"
