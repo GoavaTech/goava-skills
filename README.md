@@ -11,7 +11,7 @@ The skills cite the source of every requirement they apply: the NDI question, le
 
 > **Important.** This project is independent. It is not affiliated with, endorsed by or approved by SDAIA, NDMO or any government entity. Everything the skills produce is a draft for review by a qualified person: it is not legal advice and not SDAIA's position, and NDI outputs are internal estimates, never NDI scores or results. See [DISCLAIMER.md](DISCLAIMER.md).
 
-[العربية](README.ar.md) · [Install](#install) · [Sources](#sources-and-versions) · [Evaluation cases](evals/README.md)
+[Install](#install) · [Sources](#sources-and-versions) · [Evaluation cases](evals/README.md)
 
 ## The six skills
 

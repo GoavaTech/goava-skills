@@ -2,6 +2,11 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Removed
+- `README.ar.md`. The README is kept in English only; the skills still answer in Arabic or English.
+
 ## [0.2.2] — 2026-12-07
 
 Changes for listing in Anthropic's plugin directory.
