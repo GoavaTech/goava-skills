@@ -21,7 +21,7 @@ The skills cite the source of every requirement they apply: the NDI question, le
 | `ndi` | [`ndi-evidence-plan`](plugins/ndi/skills/ndi-evidence-plan/SKILL.md) | For each question and target level: the cumulative evidence list and what each item must show, related specifications, file names, owners, approvers and a deadline plan worked back from the filling window's close. |
 | `ndi` | [`ndi-gap-assessment`](plugins/ndi/skills/ndi-gap-assessment/SKILL.md) | Interviews you domain by domain, checks what exists against each level's acceptance evidence, estimates the level of each question, lists specification gaps by priority, and outputs a gap register and roadmap. Results are internal estimates per question with counts only: no score, percentage or band. |
 | `pdpl` | [`pdpl-records-of-processing`](plugins/pdpl/skills/pdpl-records-of-processing/SKILL.md) | Interviews you about a processing activity and produces record-of-processing (RoPA) entries with the fields the Implementing Regulation requires, each followed by a processing activity card that the other two PDPL skills can reuse. |
-| `pdpl` | [`pdpl-breach-triage`](plugins/pdpl/skills/pdpl-breach-triage/SKILL.md) | Triages a personal data breach: harm test, the 72-hour clock, draft notices to SDAIA and to data subjects, and an incident record. Reuses a pasted processing activity card and flags any contradiction with it. |
+| `pdpl` | [`pdpl-breach-triage`](plugins/pdpl/skills/pdpl-breach-triage/SKILL.md) | Triages a personal data breach: harm test, the 72-hour clock, draft notices to SDAIA and to data subjects, and an incident record. Lists the verified reporting duties to sector regulators (SAMA, CMA, NCA, CST) next to SDAIA's. Reuses a pasted processing activity card and flags any contradiction with it. |
 | `pdpl` | [`pdpl-impact-assessment`](plugins/pdpl/skills/pdpl-impact-assessment/SKILL.md) | Screens whether an impact assessment (DPIA) is required, then drafts one with the required minimum elements and a risk register. Reuses a pasted processing activity card and flags any contradiction with it. |
 
 ## Example prompts
@@ -140,7 +140,7 @@ Check with `gemini skills list`. Install verified with Gemini CLI 0.72.0.
 
 ## What version 0.2.0 contains
 
-Six skills in two plugins, their reference files, 39 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon per plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source in `shared/` and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
+Six skills in two plugins, their reference files, 42 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon per plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source in `shared/` and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
 
 ## Sources and versions
 
@@ -151,6 +151,7 @@ Six skills in two plugins, their reference files, 39 [evaluation cases](evals/RE
 | NDI | SDAIA, NDI platform user guide (evidence naming, formats, size) | 1.0, February 2024 |
 | PDPL | Personal Data Protection Law (Royal Decree M/19 of 9/2/1443H, amended by Royal Decree M/148 of 5/9/1444H) | consolidated text |
 | PDPL | Implementing Regulation (PDF of July 2025); Regulation on Personal Data Transfer outside the Kingdom (2.0, August 2024); Rules Governing the National Register of Controllers (July 2024); SDAIA guidelines | as listed in each skill |
+| PDPL (breach triage: sector reporting) | SAMA Cyber Security Framework 3.3.15 (1.0, May 2017) and IT Governance Framework 3.3.8 (November 2021); CMA Cybersecurity Guidelines for Capital Market Institutions 4.3.7; NCA ECC-2:2024 and Cybersecurity Violations schedule (October 2026); CST RT13 and RT08 (second versions, October 2023); Telecommunications and IT Act, Art. 23(3) | verified 7 December 2026 |
 | PDPL | Draft amendments to the Implementing Regulation (public consultation 6 October to 5 November 2026), from a published law-firm summary | **not in force**; flagged only |
 
 The NDI content was verified on 6 December 2026 against the English and Arabic editions of NDI v2.0, and the PDPL content on 4 December 2026. Each skill states its verification date and warns the user when the conversation is more than six months later. The NDI reference files restate SDAIA's level descriptions, acceptance evidence and acceptance criteria in close paraphrase, with SDAIA's own words in quotation marks; SDAIA's document remains the authority, and if SDAIA issues a newer edition you can attach it and the skills follow it. That material is SDAIA's and is not covered by Goava's licence: see [NOTICE](NOTICE).
