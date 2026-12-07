@@ -133,7 +133,7 @@ codex plugin add saudi-ndi@ndi-pdpl-skills
 codex plugin add saudi-pdpl@ndi-pdpl-skills
 ```
 
-أو انسخ مجلدات المهارات من `plugins/*/skills/` إلى `~/.agents/skills/`. وأشر إلى المهارة بكتابة `$`، أو اعرض المهارات بالأمر `/skills`. وقد جرى التحقق من التثبيت باستخدام Codex CLI بالإصدار 0.174.0.
+أو انسخ مجلدات المهارات من `plugins/*/skills/` إلى `~/.agents/skills/`. وأشر إلى المهارة بكتابة `$`، أو اعرض المهارات بالأمر `/skills`. وقد جرى التحقق من التثبيت باستخدام Codex CLI بالإصدار 0.174.0، قبل تغيير اسمي الإضافتين في الإصدار 0.2.2.
 
 ### تطبيق Gemini: المهارات
 
@@ -152,7 +152,7 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/saudi-pdpl/skills
 ```
 
-وتحقق بالأمر `gemini skills list`. وقد جرى التحقق من التثبيت باستخدام Gemini CLI بالإصدار 0.72.0.
+وتحقق بالأمر `gemini skills list`. وقد جرى التحقق من التثبيت باستخدام Gemini CLI بالإصدار 0.72.0، قبل تغيير اسمي مجلدي الإضافتين في الإصدار 0.2.2.
 
 ## محتوى الإصدار 0.2.2
 
