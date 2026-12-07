@@ -65,6 +65,8 @@ Internal review of this evidence item — not an NDI score, result or acceptance
 ### Verdict for this evidence item: <Ready to upload (internal review) | Fix before upload | Not usable for this level | Cannot judge yet>
 
 ### File and submission checks
+File rules (naming, format, size) come from SDAIA's NDI platform user guide v1.0 (February 2024); confirm them against the platform's current instructions.
+
 | Check | Result | Note | Rule |
 |---|---|---|---|
 
@@ -94,6 +96,7 @@ For Arabic output, use the Arabic headings, labels, verdict words and disclaimer
 - An unapproved document cannot serve where approval is required, however good its content.
 - Say clearly when something cannot be determined from what the user gave.
 - Do not rewrite the whole document unless asked; if asked to draft missing sections, keep the user's facts and mark assumptions `[to confirm]`.
+- Whenever you apply or propose a file rule (naming, format, size), include the line "File rules (naming, format, size) come from SDAIA's NDI platform user guide v1.0 (February 2024); confirm them against the platform's current instructions." (in Arabic, the fixed line in `references/terms-ar.md`).
 - Do not fetch anything from the internet.
 - Every answer, including a refusal or a turn that only asks the user questions, ends with the disclaimer line in the answer's language. Outputs do not name Goava or promote any product or service.
 

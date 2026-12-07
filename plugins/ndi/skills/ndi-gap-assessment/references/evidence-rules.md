@@ -2,7 +2,7 @@
 
 Sources: SDAIA, *National Data Index*, version 2.0, November 2026, English edition, pp. 14, 19 and 95. SDAIA, *دليل مستخدم منصة المؤشر الوطني للبيانات «نضيء»* (NDI platform user guide), version 1.0, February 2024, Arabic, pp. 4–11 (published under the file name `DataPlatformUserGuideEn.pdf` although it is in Arabic). Paraphrased by Goava; not SDAIA's text.
 
-**Status of the platform guide.** The guide is version 1.0 of February 2024, written for NDI v1.1 and the platform then called «نضيء». NDI v2.0 renames the platform the National Data Governance Platform and does not itself set any file naming, format, size or deadline rule. No newer guide was found on 4 December 2026. Apply the guide's rules below as the latest published ones and tell the user to confirm them against the current platform instructions.
+**Status of the platform guide.** The guide is version 1.0 of February 2024, written for NDI v1.1 and the platform then called the NDI platform («منصة «نضيء»», after the index's Arabic name «نضيء»). NDI v2.0 renames the platform the National Data Governance Platform and does not itself set any file naming, format, size or deadline rule. No newer guide was found on 4 December 2026. Apply the guide's rules below as the latest published ones and tell the user to confirm them against the current platform instructions.
 
 ## Rules from NDI v2.0
 

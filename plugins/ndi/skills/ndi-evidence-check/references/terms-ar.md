@@ -8,7 +8,8 @@ Where a term is in this file, use its Arabic as written and never substitute you
 
 | English | Arabic |
 |---|---|
-| National Data Index (NDI) | المؤشر الوطني للبيانات «نضيء» |
+| National Data Index (NDI) | المؤشر الوطني للبيانات «نضيء» («نضيء» is the index's Arabic name; the English edition just says NDI) |
+| National Data Governance Platform (v2.0; v1.1 called it the NDI platform, «منصة «نضيء»») | منصة حوكمة البيانات الوطنية |
 | Saudi Data and AI Authority (SDAIA) | الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) |
 | National Data Management Office (NDMO) | مكتب إدارة البيانات الوطنية |
 | National Data Governance Platform | منصة حوكمة البيانات الوطنية |
@@ -111,6 +112,8 @@ The NDI terms in these lines come from the tables above; the rest is the skills'
 - Declining a score: «لا يصدر الدرجة أو المستوى أو حالة الامتثال إلا تقييم سدايا، القائم على تدقيق الأدلة الداعمة والزيارات الميدانية لفرق التدقيق المتخصصة.»
 
 **ndi-evidence-check**
+- Source of file rules: «تستند قواعد الملفات (التسمية والصيغة والحجم) إلى دليل مستخدم منصة المؤشر الوطني للبيانات، الإصدار 1.0 (فبراير 2024)، ويلزم التحقق منها وفق التعليمات الحالية للمنصة.»
+
 | English | Arabic |
 |---|---|
 | NDI evidence check | مراجعة دليل داعم للمؤشر الوطني للبيانات |

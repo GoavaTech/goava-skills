@@ -15,7 +15,7 @@ Sources: SDAIA, *National Data Index*, version 2.0, November 2026, English editi
 | Compliance Status Report («تقرير حالة الامتثال») | Whether the entity implements the regulatory requirements issued by SDAIA, specification by specification | Generated from the answers and evidence submitted in the maturity form (p. 17) | **Unsettled.** The revision table (p. 3) says the report is integrated "into the Maturity component"; pp. 8 and 13–14 list it in addition to the two components. Do not say compliance is outside the score, and do not say how it counts |
 
 - The maturity domains each have a weighting factor, but the weights are **not published** (p. 13).
-- The assessment runs on SDAIA's National Data Governance Platform («منصة حوكمة البيانات الوطنية»), pp. 8, 13. Older guidance calls it the NDI platform or «نضيء».
+- The assessment runs on SDAIA's National Data Governance Platform («منصة حوكمة البيانات الوطنية»), pp. 8, 13. NDI v1.1 and older guidance called it the NDI platform («منصة «نضيء»»), after the index's Arabic name «نضيء».
 - Neither the measurement cycle nor its dates are given in the document.
 
 ## Maturity levels and score bands

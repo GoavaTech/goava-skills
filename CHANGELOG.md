@@ -18,6 +18,9 @@ Changes following an independent review of the six skills.
 - PDPL skills: the unused note on article titles is replaced by the Arabic citation form; the records skill flags registration for public entities and controllers whose main activity is processing (NRC.2); the English and Arabic data-subject notices now match, with the apology marked optional in both.
 - `ndi-evidence-plan`: working days are Sunday to Thursday, less official holidays.
 - Arabic wording: «تحليل الفجوات وفق المؤشر الوطني للبيانات»، «أعاده المدقق للتصحيح»، «أوجه الاختلاف عن بطاقة نشاط المعالجة».
+- `ndi-evidence-check`: whenever it applies or proposes a file rule (naming, format, size), the answer says the rule comes from SDAIA's 2024 platform user guide and should be confirmed against the platform's current instructions (fixed line in English and Arabic).
+- `ndi-gap-assessment`: an unapproved or draft document whose criteria require approval is recorded as Partial, never Seen or Stated; where the criteria do not mention approval, the approval expected by the platform guide (G6) is listed as a point to confirm.
+- «نضيء» is used consistently as the index's Arabic name; the platform's former name («منصة «نضيء»») was taken from it, and v2.0 calls it «منصة حوكمة البيانات الوطنية».
 - Evaluation cases `ec-01-unapproved-draft-strategy` and `ec-04-file-rules`: grader 04 now expects the date to be raised as a point to confirm, in line with the skill.
 
 ## [0.2.0] — 2026-12-07
