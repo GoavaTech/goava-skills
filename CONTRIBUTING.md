@@ -17,9 +17,9 @@ Each skill must work on its own (for example when uploaded to Claude.ai as a zip
 
 | Source (edit this) | Copied to |
 |---|---|
-| `shared/pdpl/<file>` (`pdpl-basics.md`, `pending-draft-2026.md`, `activity-card.md`) | `references/<file>` in all three `saudi-pdpl` skills |
+| `shared/pdpl/<file>` (`pdpl-basics.md`, `pending-draft-2026.md`, `activity-card.md`) | `references/<file>` in all five `saudi-pdpl` skills |
 | `LICENSE` (repository root) | both plugin folders |
-| `NOTICE` (repository root) | both plugin folders and all four skill folders |
+| `NOTICE` (repository root) | both plugin folders and all six skill folders |
 
 ```
 python3 scripts/maintain.py sync    # copy every source to its destinations
@@ -27,7 +27,7 @@ python3 scripts/maintain.py check   # list any copy that differs or is missing
 python3 scripts/maintain.py list    # show the full mapping
 ```
 
-The mapping is written out at the top of `scripts/maintain.py`. A new file placed in `shared/pdpl/` is copied to all three skills of the `saudi-pdpl` plugin; mention it in the skills' reference lists. The `saudi-ndi` plugin has one skill, also named `saudi-ndi`, so its reference files (the 14 `questions-*.md` files, `index-method.md`, `evidence-rules.md`, `terms-ar.md` and the mode files) have no copies: edit them in `plugins/saudi-ndi/skills/saudi-ndi/references/`. The script needs only Python 3 and its standard library.
+The mapping is written out at the top of `scripts/maintain.py`. A new file placed in `shared/pdpl/` is copied to all five skills of the `saudi-pdpl` plugin; mention it in the skills' reference lists. The `saudi-ndi` plugin has one skill, also named `saudi-ndi`, so its reference files (the 14 `questions-*.md` files, `index-method.md`, `evidence-rules.md`, `terms-ar.md` and the mode files) have no copies: edit them in `plugins/saudi-ndi/skills/saudi-ndi/references/`. The script needs only Python 3 and its standard library.
 
 On every pull request and push to `main`, GitHub Actions (`.github/workflows/check.yml`) runs `check` and `lint`. `lint` checks that each `SKILL.md` has front matter whose `name` equals its folder and whose `description` is at most 1,024 bytes; that the manifests parse and every version (manifests and `SKILL.md` metadata) is the same; that each plugin's name equals its folder and its marketplace entry, and its icon exists; that no text file in a plugin names an image file (the plugin directory refuses such a plugin; only `plugin.json` points to the icon); that `plugins/` holds only Markdown, JSON and images, no text file of 256 KiB or more, at most 512 files and less than 500 KiB (512,000 bytes) of text per plugin (Anthropic's plugin directory accepts more only from Verified organisations); and that the repository has no symbolic links. Run both before you open a pull request.
 

@@ -3,13 +3,14 @@
 Sources: the fields and citations of `ropa-fields.md` (records of processing skill), `dpia-template.md` and `dpia-triggers.md` (impact assessment skill) and `notice-templates.md` (breach triage skill). The card adds no requirement of its own.
 Written by Goava; not SDAIA's text. The card is a working summary, not a form prescribed by the Law or SDAIA, and it does not replace the record of processing (IR.33).
 
-This file is identical in the three pdpl skills.
+This file is identical in the five pdpl skills.
 
 ## Purpose
 
-One short description of one processing activity, through its data life cycle (collection, use, storage, disclosure, transfer, destruction), that the three skills share:
+One short description of one processing activity, through its data life cycle (collection, use, storage, disclosure, transfer, destruction), that the pdpl skills share:
 - `pdpl-records-of-processing` writes the card after each record entry.
 - `pdpl-impact-assessment` and `pdpl-breach-triage` take a pasted card (or a pasted record entry) instead of asking the same questions again.
+- `pdpl-transfers` takes C1, C5, C6 and C10–C12 from a pasted card, and `pdpl-data-subject-requests` takes C1, C5, C6, C9–C11 and C13; the citations they use are in their own references. Neither is in the table below.
 
 So the record, the impact assessment and the breach scope describe the activity in the same way, and any difference shows up as a flagged contradiction.
 

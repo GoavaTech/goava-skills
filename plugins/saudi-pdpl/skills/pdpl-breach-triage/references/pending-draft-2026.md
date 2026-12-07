@@ -3,7 +3,7 @@
 Source: Bird & Bird, "Saudi Arabia: SDAIA returns with a revised draft of changes to the Data Protection Regulations", published 8 October 2026. This is a law-firm summary, a secondary source; this file has not been verified against the consultation draft SDAIA published.
 Paraphrased by Goava; not SDAIA's text.
 
-This file is identical in the three pdpl skills.
+This file is identical in the five pdpl skills.
 
 ## Status
 

@@ -1,16 +1,18 @@
 # saudi-pdpl
 
-Three Agent Skills for the Saudi Personal Data Protection Law (PDPL) and its Implementing Regulation. Each one drafts a working document from a short interview and cites the article behind every requirement.
+Five Agent Skills for the Saudi Personal Data Protection Law (PDPL) and its Implementing Regulation. Each one drafts a working document from a short interview and cites the article behind every requirement.
 
 | Skill | What it does |
 |---|---|
 | `pdpl-records-of-processing` | Interviews you one processing activity at a time and drafts record-of-processing entries with the fields required by IR Art. 33 and Law Art. 31, guidance fields from SDAIA's guideline, legal basis checks, sensitive data, processors, transfers outside the Kingdom, and a gaps list. |
 | `pdpl-breach-triage` | Establishes the facts and the time of awareness, applies the harm test, works out the 72-hour deadline for notifying SDAIA, lists the verified reporting duties to sector regulators (SAMA, CMA, NCA, CST) in order of deadline, and drafts the SDAIA notice, a data-subject notice in Arabic and English, and an incident record. |
 | `pdpl-impact-assessment` | Screens the impact assessment («تقويم الأثر») triggers in IR Art. 25, then drafts the assessment with its minimum elements, a risk register, measures, residual risk and sign-off, with links to legitimate interest and transfer risk assessments. |
+| `pdpl-transfers` | Assesses one transfer or disclosure of personal data to a party outside the Kingdom against Law Art. 29 and the Transfer Regulation: purpose, the three conditions, SDAIA's list (which you check), exemptions with appropriate safeguards, onward transfers and the transfer risk assessment. A worksheet marks each condition evidenced, not evidenced or unknown, with gaps and questions for a qualified reviewer. It never says a transfer is lawful or a country adequate, and never drafts contractual clauses or binding common rules. |
+| `pdpl-data-subject-requests` | Handles a data subject's request to exercise their rights: identifies the right, works out the deadline under IR Art. 3 with the dates shown, checks limits and refusal grounds as the texts word them (including where the English and Arabic differ), and drafts a request log entry, a decision worksheet, internal actions and a response in Arabic and English. It asks for no more personal data than needed and sends nothing. |
 
-The three skills share a **processing activity card**: a short description of one processing activity through its data life cycle (collection, use, storage, disclosure, transfer, destruction). `pdpl-records-of-processing` writes it after each record entry; paste it into `pdpl-impact-assessment` or `pdpl-breach-triage` and they reuse it instead of asking the same questions again, and flag anything you now say that contradicts it. The record, the assessment and the breach scope then describe the activity in the same way.
+The skills share a **processing activity card**: a short description of one processing activity through its data life cycle (collection, use, storage, disclosure, transfer, destruction). `pdpl-records-of-processing` writes it after each record entry; paste it into any of the other four skills and they reuse it instead of asking the same questions again, and flag anything you now say that contradicts it. The record, the assessment and the breach scope then describe the activity in the same way.
 
-The skills apply the texts in force on 4 December 2026, the date they were last verified; the sector reporting rules in `pdpl-breach-triage` were verified on 7 December 2026. Sector first notices are worded "immediately" and are listed as such, never converted into hours. Where the draft amendments to the Implementing Regulation consulted on in October–November 2026 would change an answer, they add a separate note marked "Pending draft (not in force)".
+The skills apply the texts in force on 4 December 2026, the date they were last verified (7 December 2026 for `pdpl-transfers` and `pdpl-data-subject-requests`); the sector reporting rules in `pdpl-breach-triage` were verified on 7 December 2026. Sector first notices are worded "immediately" and are listed as such, never converted into hours. Where the draft amendments to the Implementing Regulation consulted on in October–November 2026 would change an answer, they add a separate note marked "Pending draft (not in force)".
 
 Install in Claude Code:
 
@@ -27,6 +29,8 @@ Up to 0.2.1 this plugin was called `pdpl`. If you installed it under that name, 
 - «اكتشفنا صباح اليوم أن ملف إكسل يحتوي على أسماء وأرقام هويات 3,000 عميل أُرسل بالخطأ إلى جهة خارجية. ما الخطوات والمدد؟ وجهّز مسودة الإشعار لسدايا.»
 - "We are launching CCTV with facial recognition at our branches. Do we need an impact assessment under the PDPL? If so, draft it with a risk register."
 - "A laptop with an encrypted disk was stolen last night. Do we have to notify SDAIA within 72 hours?"
+- "Our HR system will move to a cloud provider's data centre in Germany, with support staff in India. What do we need to check under the PDPL before we go live?"
+- «تلقينا عبر البريد الإلكتروني يوم 3 نوفمبر طلباً من عميل يريد نسخة من جميع بياناته الشخصية لدينا. ما المدة المتاحة للرد؟ وجهّز مسودة الرد.»
 
 ## What the plugin runs and what it does with your data
 

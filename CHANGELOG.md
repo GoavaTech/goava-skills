@@ -2,6 +2,18 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] — (in progress)
+
+### Added
+- `pdpl-transfers` (in the `saudi-pdpl` plugin): assesses one transfer or disclosure of personal data to a party outside the Kingdom against Law Art. 29 and the Transfer Regulation (purpose, the three conditions, SDAIA's list, exemptions with appropriate safeguards, onward transfers, the transfer risk assessment) and produces a worksheet that marks each condition evidenced, not evidenced or unknown, with gaps and questions for a qualified reviewer. It never says that a transfer is lawful or a country adequate, and never drafts contractual clauses or binding common rules. Each point in its reference is marked as binding text, an SDAIA document named only, Goava's method, or a point the texts do not settle; where the English and Arabic texts differ, both are given.
+- `pdpl-data-subject-requests` (in the `saudi-pdpl` plugin): handles a data subject's request to exercise their rights. It identifies the right, works out the deadline under Implementing Regulation Art. 3 with the dates shown (and says that the texts do not define "days" or when the count starts), checks limits and refusal grounds as the texts word them, and drafts a request log entry, a decision worksheet, internal actions and a response in Arabic and English. It asks for no more personal data than needed and sends nothing.
+- 12 evaluation cases (`tfr-` and `dsr-`), including one should-not-apply case for each new skill.
+
+### Changed
+- `scripts/maintain.py` copies `NOTICE` and the `shared/pdpl/` files to the two new skills. `pdpl-basics.md` gains three fixed Arabic lines used by both new skills; `activity-card.md` says which card fields the new skills take. `pending-draft-2026.md` is unchanged apart from the number of skills it is copied to.
+- `pdpl-records-of-processing`, `pdpl-impact-assessment` and `pdpl-breach-triage` point to the new skills where a transfer or a data subject request is the real question. A breach of data held abroad stays with breach triage.
+- The `saudi-pdpl` plugin's display name, description and keywords, and the marketplace descriptions, name the new skills.
+
 ## [0.3.1] — 2026-12-07
 
 ### Removed
