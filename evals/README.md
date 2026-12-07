@@ -18,6 +18,8 @@ Three cases check that a skill does not apply where it should not: a UAE breach 
 
 ## Layout
 
+`evals/ndi/` holds the cases for the `saudi-ndi` plugin and `evals/pdpl/` those for the `saudi-pdpl` plugin.
+
 ```
 evals/
   ndi/<case>/prompt.md              # the request, with any input document inline
@@ -38,8 +40,8 @@ evals/
 
 ```
 mkdir -p ~/eval-work
-cp -r plugins/ndi ~/eval-work/ && cp -r evals/ndi ~/eval-work/ndi/evals
-claude plugin eval ~/eval-work/ndi --no-publish --runs 1 -j 3 --judge-model sonnet --threshold 0 --max-cost-usd 10
+cp -r plugins/saudi-ndi ~/eval-work/ && cp -r evals/ndi ~/eval-work/saudi-ndi/evals
+claude plugin eval ~/eval-work/saudi-ndi --no-publish --runs 1 -j 3 --judge-model sonnet --threshold 0 --max-cost-usd 10
 ```
 
 - `--no-publish` keeps the HTML report on your machine; without it the report is published to claude.ai.

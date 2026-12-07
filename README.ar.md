@@ -19,22 +19,22 @@
 
 | الإضافة | المهارة | ماذا تفعل |
 |---|---|---|
-| `ndi` | [`ndi-evidence-check`](plugins/ndi/skills/ndi-evidence-check/SKILL.md) | تراجع مسودة دليل داعم مقابل معايير القبول لسؤال النضج ومستواه، ومقابل قواعد الرفع (الاعتماد وفق مصفوفة الصلاحيات المعتمدة، وحداثة الإصدار، والتسمية، والصيغ، والحجم). وتحدد ما ينقص، ويقتصر حكمها على ذلك الدليل وحده. |
-| `ndi` | [`ndi-evidence-plan`](plugins/ndi/skills/ndi-evidence-plan/SKILL.md) | تعدّ لكل سؤال ومستوى مستهدف قائمة الأدلة الداعمة التراكمية وما يجب أن يتضمنه كل دليل، والمواصفات ذات العلاقة، وأسماء الملفات، والمسؤولين، وجهات الاعتماد، وجدولاً زمنياً يُحسب رجوعاً من موعد إغلاق فترة التعبئة. |
-| `ndi` | [`ndi-gap-assessment`](plugins/ndi/skills/ndi-gap-assessment/SKILL.md) | تجري مقابلة معك مجالاً بعد مجال، وتطابق ما لدى الجهة مع أدلة القبول لكل مستوى، وتقدّر مستوى كل سؤال، وتحدد فجوات المواصفات بحسب الأولوية، وتُخرج سجلاً للفجوات وخارطة طريق. والنتائج تقديرات داخلية لكل سؤال مع أعداد فقط: لا درجة ولا نسبة مئوية ولا نطاق. |
-| `pdpl` | [`pdpl-records-of-processing`](plugins/pdpl/skills/pdpl-records-of-processing/SKILL.md) | تجري مقابلة حول نشاط المعالجة وتُعدّ قيود سجل أنشطة معالجة البيانات الشخصية بالحقول التي تتطلبها اللائحة التنفيذية، وتُتبع كل قيد ببطاقة نشاط المعالجة التي يمكن للمهارتين الأخريين إعادة استخدامها. |
-| `pdpl` | [`pdpl-breach-triage`](plugins/pdpl/skills/pdpl-breach-triage/SKILL.md) | تُجري التقييم الأولي لحادثة تسرب البيانات الشخصية: اختبار الضرر، ومهلة الاثنتين والسبعين ساعة، ومسودتا الإشعار إلى سدايا وإلى أصحاب البيانات، وسجل الحادثة. وتُدرج مهل الإبلاغ إلى الجهات الرقابية القطاعية التي جرى التحقق منها إلى جانب مهلة الإشعار إلى سدايا. وتستفيد من بطاقة نشاط المعالجة إذا قُدّمت إليها، وتنبّه إلى أي تعارض معها. |
-| `pdpl` | [`pdpl-impact-assessment`](plugins/pdpl/skills/pdpl-impact-assessment/SKILL.md) | تتحقق من وجوب إجراء تقويم الأثر، ثم تُعدّ مسودته بالعناصر الدنيا المطلوبة مع سجل للمخاطر. وتستفيد من بطاقة نشاط المعالجة إذا قُدّمت إليها، وتنبّه إلى أي تعارض معها. |
+| `saudi-ndi` | [`ndi-evidence-check`](plugins/saudi-ndi/skills/ndi-evidence-check/SKILL.md) | تراجع مسودة دليل داعم مقابل معايير القبول لسؤال النضج ومستواه، ومقابل قواعد الرفع (الاعتماد وفق مصفوفة الصلاحيات المعتمدة، وحداثة الإصدار، والتسمية، والصيغ، والحجم). وتحدد ما ينقص، ويقتصر حكمها على ذلك الدليل وحده. |
+| `saudi-ndi` | [`ndi-evidence-plan`](plugins/saudi-ndi/skills/ndi-evidence-plan/SKILL.md) | تعدّ لكل سؤال ومستوى مستهدف قائمة الأدلة الداعمة التراكمية وما يجب أن يتضمنه كل دليل، والمواصفات ذات العلاقة، وأسماء الملفات، والمسؤولين، وجهات الاعتماد، وجدولاً زمنياً يُحسب رجوعاً من موعد إغلاق فترة التعبئة. |
+| `saudi-ndi` | [`ndi-gap-assessment`](plugins/saudi-ndi/skills/ndi-gap-assessment/SKILL.md) | تجري مقابلة معك مجالاً بعد مجال، وتطابق ما لدى الجهة مع أدلة القبول لكل مستوى، وتقدّر مستوى كل سؤال، وتحدد فجوات المواصفات بحسب الأولوية، وتُخرج سجلاً للفجوات وخارطة طريق. والنتائج تقديرات داخلية لكل سؤال مع أعداد فقط: لا درجة ولا نسبة مئوية ولا نطاق. |
+| `saudi-pdpl` | [`pdpl-records-of-processing`](plugins/saudi-pdpl/skills/pdpl-records-of-processing/SKILL.md) | تجري مقابلة حول نشاط المعالجة وتُعدّ قيود سجل أنشطة معالجة البيانات الشخصية بالحقول التي تتطلبها اللائحة التنفيذية، وتُتبع كل قيد ببطاقة نشاط المعالجة التي يمكن للمهارتين الأخريين إعادة استخدامها. |
+| `saudi-pdpl` | [`pdpl-breach-triage`](plugins/saudi-pdpl/skills/pdpl-breach-triage/SKILL.md) | تُجري التقييم الأولي لحادثة تسرب البيانات الشخصية: اختبار الضرر، ومهلة الاثنتين والسبعين ساعة، ومسودتا الإشعار إلى سدايا وإلى أصحاب البيانات، وسجل الحادثة. وتُدرج مهل الإبلاغ إلى الجهات الرقابية القطاعية التي جرى التحقق منها إلى جانب مهلة الإشعار إلى سدايا. وتستفيد من بطاقة نشاط المعالجة إذا قُدّمت إليها، وتنبّه إلى أي تعارض معها. |
+| `saudi-pdpl` | [`pdpl-impact-assessment`](plugins/saudi-pdpl/skills/pdpl-impact-assessment/SKILL.md) | تتحقق من وجوب إجراء تقويم الأثر، ثم تُعدّ مسودته بالعناصر الدنيا المطلوبة مع سجل للمخاطر. وتستفيد من بطاقة نشاط المعالجة إذا قُدّمت إليها، وتنبّه إلى أي تعارض معها. |
 
 ## أمثلة على الطلبات
 
-**المؤشر الوطني للبيانات (`ndi`)**
+**المؤشر الوطني للبيانات (`saudi-ndi`)**
 - «أرفقتُ مسودة سياسة إدارة البيانات. هل هي جاهزة للرفع كدليل للسؤال DG.MQ.2 المستوى الثاني؟ وما الذي ينقصها؟»
 - «راجع قرار تشكيل مكتب إدارة البيانات المرفق كدليل للسؤال DG.MQ.3 المستوى الأول، وما الذي ينقصه قبل الرفع؟»
 - «أعدّ خطة الأدلة الداعمة لمجال جودة البيانات (من DQ.MQ.1 إلى DQ.MQ.4) للوصول إلى المستوى الثالث. تُغلق فترة التعبئة في 15 مارس 2027. حدد المسؤولين وأسماء الملفات والمواعيد.»
 - «نريد تقييماً ذاتياً لمجالَي حوكمة البيانات وحماية البيانات الشخصية مع سجل للفجوات وخارطة طريق لاثني عشر شهراً.» (يبدأ هذا الطلب مقابلة: تسأل المهارة عن كل سؤال قبل أن تقدّر أي شيء.)
 
-**نظام حماية البيانات الشخصية (`pdpl`)**
+**نظام حماية البيانات الشخصية (`saudi-pdpl`)**
 - «ساعدني في إعداد قيد سجل المعالجة لنشاط الرواتب، علماً بأننا نستعين بمزوّد خدمة رواتب في البحرين.»
 - «اكتشفنا صباح اليوم أن ملف إكسل يحتوي على أسماء وأرقام هويات 3,000 عميل أُرسل بالخطأ إلى جهة خارجية. ما الخطوات والمدد؟ وجهّز مسودة الإشعار لسدايا.»
 - «سنطلق كاميرات مراقبة بخاصية التعرف على الوجه في فروعنا. هل يلزمنا تقويم الأثر بموجب نظام حماية البيانات الشخصية؟ وإن لزم فأعدّه مع سجل المخاطر.»
@@ -48,17 +48,31 @@
 
 ```
 /plugin marketplace add GoavaTech/ndi-pdpl-skills
-/plugin install ndi@ndi-pdpl-skills
-/plugin install pdpl@ndi-pdpl-skills
+/plugin install saudi-ndi@ndi-pdpl-skills
+/plugin install saudi-pdpl@ndi-pdpl-skills
 ```
 
-ومن سطر الأوامر: `claude plugin marketplace add GoavaTech/ndi-pdpl-skills`، ثم `claude plugin install ndi@ndi-pdpl-skills` و`claude plugin install pdpl@ndi-pdpl-skills`.
+ومن سطر الأوامر: `claude plugin marketplace add GoavaTech/ndi-pdpl-skills`، ثم `claude plugin install saudi-ndi@ndi-pdpl-skills` و`claude plugin install saudi-pdpl@ndi-pdpl-skills`.
+
+#### الترقية من الإصدار 0.2.1 أو ما قبله
+
+كانت الإضافتان تحملان الاسمين `ndi` و`pdpl` حتى الإصدار 0.2.1. فإن كنت قد ثبّتّهما بهذين الاسمين، فأزِل تثبيتهما، ثم حدّث السوق، ثم ثبّت الإضافتين باسميهما الجديدين:
+
+```
+/plugin uninstall ndi@ndi-pdpl-skills
+/plugin uninstall pdpl@ndi-pdpl-skills
+/plugin marketplace update ndi-pdpl-skills
+/plugin install saudi-ndi@ndi-pdpl-skills
+/plugin install saudi-pdpl@ndi-pdpl-skills
+```
+
+ومن سطر الأوامر، استخدم الأوامر نفسها مع `claude plugin` بدلاً من `/plugin`.
 
 ### تنزيل مهارة
 
-ابتداءً من الإصدار 0.1.1، تتضمن مرفقات كل [إصدار](https://github.com/GoavaTech/ndi-pdpl-skills/releases/latest) ملف zip لكل مهارة، يحمل اسم المهارة ورقم الإصدار، مثل `ndi-evidence-check-<version>.zip`. ويحتوي كل ملف على مجلد مهارة واحدة وبداخله `SKILL.md` ومجلد `references/` ونسخة من `NOTICE`. ويحتوي الملفان `ndi-plugin-<version>.zip` و`pdpl-plugin-<version>.zip` على مجلد الإضافة كاملاً بمهاراته الثلاث.
+ابتداءً من الإصدار 0.1.1، تتضمن مرفقات كل [إصدار](https://github.com/GoavaTech/ndi-pdpl-skills/releases/latest) ملف zip لكل مهارة، يحمل اسم المهارة ورقم الإصدار، مثل `ndi-evidence-check-<version>.zip`. ويحتوي كل ملف على مجلد مهارة واحدة وبداخله `SKILL.md` ومجلد `references/` ونسخة من `NOTICE`. ويحتوي الملفان `saudi-ndi-plugin-<version>.zip` و`saudi-pdpl-plugin-<version>.zip` على مجلد الإضافة كاملاً بمهاراته الثلاث.
 
-ولإعداد ملف المهارة بنفسك، اضغط مجلد مهارة واحدة في ملف zip، مثل `plugins/ndi/skills/ndi-evidence-check`، بحيث يحتوي الملف المضغوط على المجلد `ndi-evidence-check` وبداخله `SKILL.md`.
+ولإعداد ملف المهارة بنفسك، اضغط مجلد مهارة واحدة في ملف zip، مثل `plugins/saudi-ndi/skills/ndi-evidence-check`، بحيث يحتوي الملف المضغوط على المجلد `ndi-evidence-check` وبداخله `SKILL.md`.
 
 ### Claude.ai وتطبيق Claude لسطح المكتب (رفع مهارة)
 
@@ -115,8 +129,8 @@ gh skill install GoavaTech/ndi-pdpl-skills --all
 
 ```
 codex plugin marketplace add GoavaTech/ndi-pdpl-skills
-codex plugin add ndi@ndi-pdpl-skills
-codex plugin add pdpl@ndi-pdpl-skills
+codex plugin add saudi-ndi@ndi-pdpl-skills
+codex plugin add saudi-pdpl@ndi-pdpl-skills
 ```
 
 أو انسخ مجلدات المهارات من `plugins/*/skills/` إلى `~/.agents/skills/`. وأشر إلى المهارة بكتابة `$`، أو اعرض المهارات بالأمر `/skills`. وقد جرى التحقق من التثبيت باستخدام Codex CLI بالإصدار 0.174.0.
@@ -134,13 +148,13 @@ codex plugin add pdpl@ndi-pdpl-skills
 يقرأ [Gemini CLI](https://geminicli.com/docs/cli/skills/) صيغة Agent Skills، وقد صار مخصصاً لتراخيص Gemini Code Assist Standard وEnterprise.
 
 ```
-gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/ndi/skills
-gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/pdpl/skills
+gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/saudi-ndi/skills
+gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path plugins/saudi-pdpl/skills
 ```
 
 وتحقق بالأمر `gemini skills list`. وقد جرى التحقق من التثبيت باستخدام Gemini CLI بالإصدار 0.72.0.
 
-## محتوى الإصدار 0.2.1
+## محتوى الإصدار 0.2.2
 
 ست مهارات في إضافتين، مع ملفاتها المرجعية و42 [حالة تقييم](evals/README.md) والوثائق. والإضافتان ملفات Markdown وJSON، إضافة إلى أيقونة PNG لكل إضافة، ولا تتضمنان أي شيفرة برمجية. وخارج الإضافتين يضم المستودع برنامجاً نصياً واحداً للصيانة (`scripts/maintain.py`) يُبقي نسخ الملفات المكررة مطابقة لمصدرها الوحيد في `shared/` ويتحقق من بنية المستودع ([CONTRIBUTING](CONTRIBUTING.md)). والتغييرات مبيّنة في [CHANGELOG](CHANGELOG.md).
 

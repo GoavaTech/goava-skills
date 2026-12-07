@@ -31,11 +31,17 @@ PDPL_SKILLS = ["pdpl-records-of-processing", "pdpl-impact-assessment", "pdpl-bre
 #
 #   LICENSE (root)            -> each plugin folder
 #   NOTICE (root)             -> each plugin folder and each skill folder
-#   shared/ndi/<file>         -> plugins/ndi/skills/<each ndi skill>/references/<file>
-#   shared/pdpl/<file>        -> plugins/pdpl/skills/<each pdpl skill>/references/<file>
+#   shared/ndi/<file>         -> plugins/saudi-ndi/skills/<each ndi skill>/references/<file>
+#   shared/pdpl/<file>        -> plugins/saudi-pdpl/skills/<each pdpl skill>/references/<file>
 #
 # Every file placed in shared/ndi/ or shared/pdpl/ is copied to all three
 # skills of that plugin.
+
+# (plugin folder and name, shared/ subfolder, skills)
+PLUGINS = (
+    ("saudi-ndi", "ndi", NDI_SKILLS),
+    ("saudi-pdpl", "pdpl", PDPL_SKILLS),
+)
 
 
 def skill_dirs(plugin, skills):
@@ -45,15 +51,14 @@ def skill_dirs(plugin, skills):
 def mapping():
     """Return a list of (source, [destinations]) pairs, relative to ROOT."""
     pairs = [
-        ("LICENSE", ["plugins/ndi/LICENSE", "plugins/pdpl/LICENSE"]),
-        ("NOTICE", ["plugins/ndi/NOTICE", "plugins/pdpl/NOTICE"]
-         + [d + "/NOTICE" for d in skill_dirs("ndi", NDI_SKILLS)]
-         + [d + "/NOTICE" for d in skill_dirs("pdpl", PDPL_SKILLS)]),
+        ("LICENSE", ["plugins/%s/LICENSE" % p for p, _, _ in PLUGINS]),
+        ("NOTICE", ["plugins/%s/NOTICE" % p for p, _, _ in PLUGINS]
+         + [d + "/NOTICE" for p, _, skills in PLUGINS for d in skill_dirs(p, skills)]),
     ]
-    for plugin, skills in (("ndi", NDI_SKILLS), ("pdpl", PDPL_SKILLS)):
-        src_dir = os.path.join(ROOT, "shared", plugin)
+    for plugin, shared, skills in PLUGINS:
+        src_dir = os.path.join(ROOT, "shared", shared)
         for name in sorted(os.listdir(src_dir)):
-            src = "shared/%s/%s" % (plugin, name)
+            src = "shared/%s/%s" % (shared, name)
             pairs.append((src, [d + "/references/" + name for d in skill_dirs(plugin, skills)]))
     return pairs
 
@@ -108,6 +113,9 @@ MAX_TEXT_BYTES = 256 * 1024
 MAX_FILES_PER_PLUGIN = 512
 MAX_DESCRIPTION_BYTES = 1024
 ALLOWED_IN_PLUGINS = re.compile(r"(\.md|\.json|\.png|/LICENSE|/NOTICE)$")
+# The plugin directory's validator refuses a plugin whose text files name an
+# image; only plugin.json may point to the icon.
+IMAGE_NAME = re.compile(r"\.(png|jpe?g|gif|svg|webp|ico)\b", re.I)
 
 
 def front_matter(path):
@@ -147,18 +155,28 @@ def cmd_lint():
         versions["marketplace.json metadata.version"] = mk["metadata"]["version"]
         for p in mk["plugins"]:
             versions["marketplace.json plugins[%s].version" % p["name"]] = p["version"]
+        listed = sorted((p["name"], p["source"]) for p in mk["plugins"])
+        expected = sorted((p, "./plugins/" + p) for p, _, _ in PLUGINS)
+        if listed != expected:
+            errors.append("marketplace.json plugins: expected %s, found %s" % (expected, listed))
     except (OSError, ValueError, KeyError) as e:
         errors.append("marketplace.json: %s" % e)
-    for plugin in ("ndi", "pdpl"):
+    for plugin, _, _ in PLUGINS:
         path = "plugins/%s/.claude-plugin/plugin.json" % plugin
         try:
             with open(os.path.join(ROOT, path), encoding="utf-8") as f:
-                versions[path] = json.load(f)["version"]
+                pj = json.load(f)
+            versions[path] = pj["version"]
+            if pj["name"] != plugin:
+                errors.append("%s: name %r does not equal the folder name %r" % (path, pj["name"], plugin))
+            icon = pj.get("icon")
+            if icon and not os.path.isfile(os.path.join(ROOT, "plugins", plugin, icon)):
+                errors.append("%s: icon %r not found" % (path, icon))
         except (OSError, ValueError, KeyError) as e:
             errors.append("%s: %s" % (path, e))
 
     # Skills: front matter, name, description, version.
-    for plugin, skills in (("ndi", NDI_SKILLS), ("pdpl", PDPL_SKILLS)):
+    for plugin, _, skills in PLUGINS:
         found = sorted(os.listdir(os.path.join(ROOT, "plugins", plugin, "skills")))
         if found != sorted(skills):
             errors.append("plugins/%s/skills: expected %s, found %s" % (plugin, sorted(skills), found))
@@ -197,7 +215,7 @@ def cmd_lint():
             errors.append("    %-70s %s" % (k, v))
 
     # Plugins: Markdown, JSON and images only; size and count limits.
-    for plugin in ("ndi", "pdpl"):
+    for plugin, _, _ in PLUGINS:
         count = 0
         for dirpath, dirnames, filenames in os.walk(os.path.join(ROOT, "plugins", plugin)):
             for n in filenames:
@@ -206,8 +224,15 @@ def cmd_lint():
                 rel = os.path.relpath(p, ROOT)
                 if not ALLOWED_IN_PLUGINS.search(rel):
                     errors.append("not Markdown, JSON or an image: " + rel)
-                if not n.endswith(".png") and os.path.getsize(p) >= MAX_TEXT_BYTES:
+                if n.endswith(".png"):
+                    continue
+                if os.path.getsize(p) >= MAX_TEXT_BYTES:
                     errors.append("text file of 256 KiB or more: %s (%d bytes)" % (rel, os.path.getsize(p)))
+                if n != "plugin.json":
+                    with open(p, encoding="utf-8") as f:
+                        for i, line in enumerate(f, 1):
+                            if IMAGE_NAME.search(line):
+                                errors.append("names an image file: %s:%d" % (rel, i))
         if count > MAX_FILES_PER_PLUGIN:
             errors.append("plugins/%s: %d files (limit %d)" % (plugin, count, MAX_FILES_PER_PLUGIN))
 
