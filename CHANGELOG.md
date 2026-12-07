@@ -2,7 +2,7 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [0.2.0] — 2026-12-07 (in progress)
+## [0.2.0] — 2026-12-07
 
 ### Added
 - PDPL skills: a shared processing activity card (`references/activity-card.md`, identical in the three `pdpl` skills, source `shared/pdpl/activity-card.md`). It describes one processing activity through its data life cycle (collection, use, storage, disclosure, transfer, destruction) with the identifying facts the three skills already ask for, and maps each field to the citations already used in the records, impact assessment and breach references; it adds no requirement. Field labels in English and Arabic.
