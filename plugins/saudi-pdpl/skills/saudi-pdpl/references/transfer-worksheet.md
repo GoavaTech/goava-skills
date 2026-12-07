@@ -1,9 +1,9 @@
 # Transfer assessment worksheet
 
 Sources: the codes and citations of `transfer-rules.md` (LAW.29, TFR.1–TFR.7, LAW.8, LAW.15, IR.17, IR.33(5)(g)). The worksheet adds no requirement of its own.
-Written by Goava; not SDAIA's text. The worksheet and its status marks are Goava's method, not a form prescribed by the Law or SDAIA, and they are not SDAIA's risk assessment template.
+Written for this skill; not SDAIA's text. The worksheet and its status marks are this skill's method, not a form prescribed by the Law or SDAIA, and they are not SDAIA's risk assessment template.
 
-## Status marks [Goava method]
+## Status marks [Skill method]
 
 | Mark | Meaning |
 |---|---|

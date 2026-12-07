@@ -1,7 +1,7 @@
 # Processors
 
 Sources: Personal Data Protection Law, Art. 8 (EN p. 5, AR p. 5); Implementing Regulation of the PDPL (PDF of July 2025), Art. 17 (EN p. 11, AR p. 10).
-Paraphrased by Goava; not SDAIA's text. For processors and sub-processors outside the Kingdom, and everything on transfers, see `transfer-rules.md`.
+Paraphrased for this skill; not SDAIA's text. For processors and sub-processors outside the Kingdom, and everything on transfers, see `transfer-rules.md`.
 
 ## Processors (LAW.8, IR.17)
 

@@ -1,7 +1,7 @@
 # Legal bases for processing
 
 Sources: Personal Data Protection Law, Arts. 5, 6, 7, 10, 26 (EN pp. 4–6 and 10, AR pp. 4–6 and 11); Implementing Regulation of the PDPL (PDF of July 2025), Arts. 1(5)–(6), 1(9), 11–16, 18, 21, 29 (EN pp. 2, 7–14, 21; AR pp. 2, 7–12, 18).
-Paraphrased by Goava; not SDAIA's text.
+Paraphrased for this skill; not SDAIA's text.
 
 ## The bases the Law allows
 

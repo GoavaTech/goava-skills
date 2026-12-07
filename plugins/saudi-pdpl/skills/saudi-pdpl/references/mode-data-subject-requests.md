@@ -28,11 +28,11 @@ Ask in one short batch; proceed with what is known and mark the rest "Unknown". 
 
 ## Method
 
-1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md`, `references/rights-and-limits.md` and `references/deadlines-and-records.md`. Every point you state must come from those files, marked there as binding text, Goava method or texts silent.
+1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md`, `references/rights-and-limits.md` and `references/deadlines-and-records.md`. Every point you state must come from those files, marked there as binding text, skill method or texts silent.
 2. **Requester and capacity.** Data subject or legal guardian (IR.3(3), IR.13). For anyone else, say the texts used here do not say who else may make a request and put it to the reviewer.
 3. **Right(s).** Map the request to R1–R7. If it uses words such as "object" or "portability", map what fits and say the texts used here do not provide the rest.
 4. **Identity.** If not verified, the next step is a request for verification (template D), asking only for the minimum (IR.3(1)(c)). Say the texts used here do not set the method.
-5. **Deadline.** Show the arithmetic in `deadlines-and-records.md` section 3: received + 30 days; the extension only with advance notice and reasons, + 30 more at most. Flag that "days" and the start of the count are not defined. Flag faster duties (stop marketing immediately; stop processing on withdrawal without undue delay). If the date of receipt is missing, ask for it and do not calculate.
+5. **Deadline.** Show the arithmetic in `deadlines-and-records.md` section 3: received + 30 days; the extension only with advance notice and reasons, + 30 more at most. State the extension rule in full every time, even when it is no longer available: the grounds as the texts word them (the effort required or multiple requests), at most 30 more days, and notice with reasons before the first period ends. Count "today" from the date the user gives; if none is given, use the current date and say so. Flag that "days" and the start of the count are not defined. Flag faster duties (stop marketing immediately; stop processing on withdrawal without undue delay). If the date of receipt is missing, ask for it and do not calculate.
 6. **Extension.** If used, name the ground as the texts word it (in English and Arabic) and draft template E for sending before the first 30 days end.
 7. **Limits and refusal.** Check the limits for the right (sections 3–7 of `rights-and-limits.md`). Prefer partial responses over refusal. A refusal needs a ground the texts give, stated with reasons, and review by a qualified person. For IR.3(2), give both language versions and work on the Arabic (narrower) one: do not rely on "manifestly unfounded". For destruction of data the controller says it still needs, apply section 6: neither refuse nor destroy on that point alone; it goes to the reviewer.
 8. **Fees.** Say the texts used here do not provide for a fee; never suggest one.
@@ -91,7 +91,7 @@ For Arabic output, use the Arabic labels in `references/response-templates.md` a
 ## References
 
 - `references/pdpl-basics.md` — instruments, versions, defined terms with official Arabic, fixed Arabic lines.
-- `references/rights-and-limits.md` — the rights (R1–R7), how every request is handled, refusal and limitation grounds, correction, destruction, withdrawal, complaints; each point marked binding, Goava method or texts silent.
+- `references/rights-and-limits.md` — the rights (R1–R7), how every request is handled, refusal and limitation grounds, correction, destruction, withdrawal, complaints; each point marked binding, skill method or texts silent.
 - `references/deadlines-and-records.md` — the time limit and extension, what the texts do not say about counting, the arithmetic, the request log entry and the decision worksheet.
 - `references/response-templates.md` — draft responses in English and Arabic (acceptance, partial, refusal, verification or information, extension notice) and Arabic labels.
 - `references/pending-draft-2026.md` — 2026 draft amendments (not in force).

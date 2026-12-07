@@ -1,7 +1,7 @@
 # Pending draft amendments to the Implementing Regulation (2026)
 
 Source: Bird & Bird, "Saudi Arabia: SDAIA returns with a revised draft of changes to the Data Protection Regulations", published 8 October 2026. This is a law-firm summary, a secondary source; this file has not been verified against the consultation draft SDAIA published.
-Paraphrased by Goava; not SDAIA's text.
+Paraphrased for this skill; not SDAIA's text.
 
 ## Status
 

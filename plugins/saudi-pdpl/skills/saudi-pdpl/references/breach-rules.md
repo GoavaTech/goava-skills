@@ -1,7 +1,7 @@
 # Breach notification rules
 
 Sources: Personal Data Protection Law, Art. 8 (EN p. 5, AR p. 5) and Art. 20 (EN p. 9, AR p. 9); Implementing Regulation of the PDPL (PDF of July 2025), Art. 1(3) (EN p. 2, AR p. 2), Art. 17 (EN pp. 11–12, AR p. 10), Art. 23 (EN p. 16, AR p. 13), Art. 24 (EN pp. 16–17, AR p. 14), Art. 32(3)(d) (EN p. 23, AR p. 19); Rules Governing the National Register of Controllers, Art. 2 (EN p. 3, AR p. 3) and Art. 12(1) (EN p. 7, AR p. 7); SDAIA Personal Data Breach Incidents Procedural Guide (G-BRE), Issue 1.0, October 2024, Stage One (pp. 5–6), Stage Two (pp. 6–7), Stage Three (p. 7).
-Paraphrased by Goava; not SDAIA's text.
+Paraphrased for this skill; not SDAIA's text.
 
 ## What counts as a breach (IR.1(3))
 

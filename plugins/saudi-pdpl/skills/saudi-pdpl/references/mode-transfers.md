@@ -26,7 +26,7 @@ Ask in one or two short batches; proceed with what is known and mark the rest "U
 
 ## Method
 
-1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md` and `references/transfer-rules.md`. Every point you state must come from `transfer-rules.md` or `pdpl-basics.md` (for example the definitions of sensitive and credit data), marked as binding text, SDAIA document (named only), Goava method or texts silent.
+1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md` and `references/transfer-rules.md`. Every point you state must come from `transfer-rules.md` or `pdpl-basics.md` (for example the definitions of sensitive and credit data), marked as binding text, SDAIA document (named only), skill method or texts silent.
 2. **One flow at a time.** Split the user's description into flows (one recipient, one country, one purpose) and agree the order.
 3. **Transfer or disclosure at all?** Apply section 1 of `transfer-rules.md`: data sent to, hosted or backed up abroad is within the definition of transfer (LAW.1(9)); a processor is not a disclosure recipient (LAW.1(8)). Where the characterisation is genuinely open (remote access or viewing from abroad with no copy held there, a zone), assess the flow anyway and put the question to the reviewer.
 4. **Purpose.** Match the purpose to P1–P6 (section 2). A purpose outside the list is "Not evidenced"; note the English/Arabic difference in TFR.2.
@@ -56,7 +56,7 @@ Use the worksheet template in `references/transfer-worksheet.md`. It ends with t
 ## References
 
 - `references/pdpl-basics.md` — instruments, versions, defined terms with official Arabic, fixed Arabic lines.
-- `references/transfer-rules.md` — the binding texts on transfers and disclosures outside the Kingdom (LAW.29, TFR.1–TFR.7, LAW.8, LAW.15–LAW.16, IR.17, IR.20, IR.33(5)(g)), each point marked binding, SDAIA document, Goava method or texts silent.
+- `references/transfer-rules.md` — the binding texts on transfers and disclosures outside the Kingdom (LAW.29, TFR.1–TFR.7, LAW.8, LAW.15–LAW.16, IR.17, IR.20, IR.33(5)(g)), each point marked binding, SDAIA document, skill method or texts silent.
 - `references/transfer-worksheet.md` — the worksheet template, status marks, Arabic labels and fixed lines.
 - `references/pending-draft-2026.md` — 2026 draft amendments (not in force).
 - `references/activity-card.md` — the processing activity card shared by the modes: fields, how to reuse a pasted card and flag contradictions, Arabic labels.

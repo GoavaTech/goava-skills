@@ -1,7 +1,7 @@
 # When an impact assessment is required
 
 Sources: Personal Data Protection Law, Art. 22 (EN p. 9, AR p. 10) and Art. 1(11) (EN p. 2, AR p. 2); Implementing Regulation of the PDPL (PDF of July 2025), Art. 25(1) (EN pp. 17–18, AR p. 15), Art. 16(3) (EN pp. 9–10, AR p. 9), Art. 32(3)(b) (EN p. 23, AR p. 19); Regulation on Personal Data Transfer outside the Kingdom v2.0 (August 2024), Art. 7 (EN pp. 8–10, AR p. 7); Rules Governing the National Register of Controllers, Art. 12(2) (EN p. 7, AR p. 7); Rules for Appointing Personal Data Protection Officer, version 1.0, August 2024, Art. 5 (begins EN p. 6, AR p. 6); SDAIA Personal Data Processing Activities Records Guideline (G-ROPA) v1.0, August 2024, pp. 10–11.
-Paraphrased by Goava; not SDAIA's text.
+Paraphrased for this skill; not SDAIA's text.
 
 ## The duty
 

@@ -1,7 +1,7 @@
 # Record of processing: required and guidance fields
 
 Sources: Personal Data Protection Law, Art. 31 (EN p. 12, AR p. 13) and Art. 18 (EN p. 8, AR p. 9); Implementing Regulation of the PDPL (PDF of July 2025), Art. 33 (EN p. 24, AR p. 19), Art. 32(1) (EN p. 22, AR p. 19), Art. 21(d) (EN p. 14, AR p. 12); SDAIA Personal Data Processing Activities Records Guideline (G-ROPA), version 1.0, August 2024, sections "First" to "Fourth" (pp. 6–11).
-Paraphrased by Goava; not SDAIA's text.
+Paraphrased for this skill; not SDAIA's text.
 
 ## Rules on the record itself (law)
 

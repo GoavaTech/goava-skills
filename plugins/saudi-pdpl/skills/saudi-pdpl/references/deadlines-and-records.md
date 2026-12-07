@@ -1,7 +1,7 @@
 # Deadlines, the request log and the decision worksheet
 
 Sources (binding): Personal Data Protection Law, Art. 21 (EN p. 9, AR p. 9); Implementing Regulation of the PDPL (PDF of July 2025), Art. 3 (EN p. 3, AR p. 3), Art. 4(3) (EN p. 4, AR p. 3), Art. 7 (EN p. 6, AR p. 5), Art. 12(3) (EN p. 8, AR p. 8), Art. 22(2) (EN p. 15, AR p. 13), Art. 28(3)(c) (EN p. 20, AR p. 17), Art. 29(3) (EN p. 21, AR p. 18), Art. 37(1) (EN p. 25, AR p. 21).
-Paraphrased by Goava; not SDAIA's text. The log, the worksheet and the way the dates are counted are Goava's method, not forms or rules prescribed by the Law or SDAIA.
+Paraphrased for this skill; not SDAIA's text. The log, the worksheet and the way the dates are counted are this skill's method, not forms or rules prescribed by the Law or SDAIA.
 
 ## 1. The time limit (IR.3(1)(a))
 
@@ -9,7 +9,7 @@ Paraphrased by Goava; not SDAIA's text. The log, the worksheet and the way the d
 - [Binding] It may extend by no more than an additional 30 days, if it notifies the data subject **in advance** of the extension and the reasons, where:
   - English: implementation requires disproportionate effort, or the controller receives multiple requests from the data subject;
   - Arabic: implementation requires additional effort that is unexpected or unusual («جهداً إضافياً غير متوقع أو غير معتاد»), or the controller receives multiple requests from the data subject.
-  - [Goava method] Work on the narrower Arabic wording of the effort ground, give both readings and put the difference to the reviewer (see "English and Arabic" in `pdpl-basics.md`).
+  - [Skill method] Work on the narrower Arabic wording of the effort ground, give both readings and put the difference to the reviewer (see "English and Arabic" in `pdpl-basics.md`).
 - [Binding] Some actions have their own timing, inside the 30 days: stop advertising or awareness material immediately on request (IR.28(3)(c)); stop processing without undue delay on withdrawal of consent (IR.12(3)) and stop direct marketing without undue delay (IR.29(3)); notify recipients of a correction without delay (IR.7(3), IR.22(2)(b)).
 - [Binding, a different clock] Where data was collected from a third party, the IR.4(1) information goes to the data subject within 30 days, without undue delay (IR.4(3)). That is a duty at collection, not a response to a request.
 
@@ -24,7 +24,7 @@ Paraphrased by Goava; not SDAIA's text. The log, the worksheet and the way the d
 | Whether a request received on a weekend or holiday counts from that day | Do not move the start to the next working day: the period still runs from the day after the day received |
 | What happens if the controller does not respond in time | The texts used here do not say; the data subject may complain to SDAIA (LAW.34, IR.37(1)). See the pending draft below |
 
-## 3. The arithmetic to show [Goava method]
+## 3. The arithmetic to show [Skill method]
 
 Always show the dates, so the reviewer can check them:
 

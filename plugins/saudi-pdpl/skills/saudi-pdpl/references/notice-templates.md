@@ -1,7 +1,7 @@
 # Notice and incident record templates
 
 Sources: Implementing Regulation of the PDPL (PDF of July 2025), Art. 24(1)–(5) (EN pp. 16–17, AR p. 14); SDAIA Personal Data Breach Incidents Procedural Guide (G-BRE), Issue 1.0, October 2024, pp. 5–7.
-Paraphrased by Goava; not SDAIA's text. The templates' wording is Goava's draft; the required contents come from IR.24. SDAIA's notification service has its own form; map these contents to it.
+Paraphrased for this skill; not SDAIA's text. The templates' wording is this skill's draft; the required contents come from IR.24. SDAIA's notification service has its own form; map these contents to it.
 
 ## A. Notice to SDAIA (IR.24(1)(a)–(e))
 

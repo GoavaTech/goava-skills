@@ -1,7 +1,7 @@
 # Applying the harm test
 
 Sources: Implementing Regulation of the PDPL (PDF of July 2025), Art. 24(1) and (5) (EN pp. 16–17, AR p. 14); Personal Data Protection Law, Art. 1(11) and Art. 20 (EN pp. 2 and 9, AR pp. 2 and 9); SDAIA Personal Data Breach Incidents Procedural Guide (G-BRE), Issue 1.0, October 2024, Stage Two (p. 6).
-Paraphrased by Goava; not SDAIA's text. The screening questions and the decision table below are a suggested method written by Goava, not prescribed by the Law or SDAIA. In outputs call it a "suggested method" without naming Goava.
+Paraphrased for this skill; not SDAIA's text. The screening questions and the decision table below are a suggested method written for this skill, not prescribed by the Law or SDAIA. In outputs call it a "suggested method".
 
 ## The two tests in current law
 

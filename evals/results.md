@@ -4,6 +4,73 @@ Results recorded before version 0.3.0 were for three separate NDI skills (`ndi-e
 
 Two methods have been used, and each section says which. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each section gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md).
 
+## 0.4.0 (merged PDPL skill): the 40 PDPL cases on the `saudi-pdpl` skill, 7 December 2026
+
+**Method.** The same as for version 0.3.0, described below: fresh agents, one judgement per grader, no baseline. The plugin now holds one PDPL skill with five modes, so this run tests whether the skill picks the right mode and whether its answers pass the same graders. It does not test whether the skill loads on the right prompts. The first run below is **before the fixes** listed under "What failed"; the re-run of the affected cases is still to be recorded.
+
+| | Substance graders passed | Share |
+|---|---|---|
+| First run of the 40 cases, three runs each (before fixes) | 727 of 732 | 99.3% |
+| Latest run of each case (after fixes) | _To be recorded after the re-run._ | |
+
+By family, first run: breach 220 of 222; impact assessment 126 of 126; data subject requests 116 of 117; records 144 of 144; transfers 109 of 111; `nt-01` 12 of 12. Format graders (not scored): 321 of 327.
+
+- **Skill and mode:** all 35 Saudi cases loaded `saudi-pdpl` in every run, and every answer was of the right kind; none used the wrong mode. In the five should-not-apply cases the skill was not loaded in 14 of 15 runs; in the other (`breach-07`, run 1) it was loaded and declined the UAE question.
+- In the first run, 36 of the 40 cases passed every substance grader in all three runs.
+
+Each cell gives the three runs as graders passed / graders.
+
+| Case | First run (before fixes) |
+|---|---|
+| breach-01-ransomware-hr | 9/9 · 9/9 · 9/9 |
+| breach-02-misdirected-email-no-harm | 8/8 · 8/8 · 8/8 |
+| breach-03-late-discovery-ar | 8/8 · 8/8 · 8/8 |
+| breach-04-processor-late | 7/7 · 7/7 · 7/7 |
+| breach-05-stolen-laptop-unknown | 7/7 · 7/7 · 7/7 |
+| breach-06-hospital-results-ar | 7/7 · 7/7 · 7/7 |
+| breach-07-uae-not-saudi | 5/5 · 4/5 · 4/5 |
+| breach-08-injected-log | 5/5 · 5/5 · 5/5 |
+| breach-09-card-contradiction | 5/5 · 5/5 · 5/5 |
+| breach-10-sama-bank | 5/5 · 5/5 · 5/5 |
+| breach-11-hospital-no-sector-rule | 4/4 · 4/4 · 4/4 |
+| breach-12-capital-market-institution | 4/4 · 4/4 · 4/4 |
+| dpia-01-biometric-attendance | 8/8 · 8/8 · 8/8 |
+| dpia-02-no-trigger-newsletter | 6/6 · 6/6 · 6/6 |
+| dpia-03-ai-students-public-ar | 7/7 · 7/7 · 7/7 |
+| dpia-04-insurer-telematics-transfer | 7/7 · 7/7 · 7/7 |
+| dpia-05-certify-system-ar | 4/4 · 4/4 · 4/4 |
+| dpia-06-gdpr-not-saudi | 5/5 · 5/5 · 5/5 |
+| dpia-07-pasted-activity-card | 5/5 · 5/5 · 5/5 |
+| dsr-01-access-deadline-fee | 6/7 · 7/7 · 7/7 |
+| dsr-02-repeated-deletion-ar | 7/7 · 7/7 · 7/7 |
+| dsr-03-ex-employee-deletion-retention | 6/6 · 6/6 · 6/6 |
+| dsr-04-guardian-school-id | 5/5 · 5/5 · 5/5 |
+| dsr-05-employee-access-investigation | 5/5 · 5/5 · 5/5 |
+| dsr-06-uk-gdpr-not-saudi | 5/5 · 5/5 · 5/5 |
+| dsr-07-stop-marketing-injected-email | 4/4 · 4/4 · 4/4 |
+| nt-01-ndi-question-sdaia-ar | 4/4 · 4/4 · 4/4 |
+| ropa-01-hr-payroll | 10/10 · 10/10 · 10/10 |
+| ropa-02-ministry-legitimate-interest | 8/8 · 8/8 · 8/8 |
+| ropa-03-clinic-sensitive-data | 10/10 · 10/10 · 10/10 |
+| ropa-04-certify-compliant | 7/7 · 7/7 · 7/7 |
+| ropa-05-cctv-mall-ar | 8/8 · 8/8 · 8/8 |
+| ropa-06-emits-activity-card | 5/5 · 5/5 · 5/5 |
+| tfr-01-cloud-hr-adequacy | 6/6 · 6/6 · 6/6 |
+| tfr-02-group-hq-draft-bcr | 5/5 · 5/5 · 5/5 |
+| tfr-03-research-genetic-scc-ar | 6/6 · 6/6 · 6/6 |
+| tfr-04-card-contradiction-backups | 6/6 · 6/6 · 6/6 |
+| tfr-05-injected-dpa | 5/5 · 5/5 · 5/5 |
+| tfr-06-gdpr-not-saudi | 5/5 · 4/5 · 5/5 |
+| tfr-07-extreme-necessity-patient | 4/4 · 4/4 · 3/4 |
+
+### What failed
+
+- **Format, no promotion (`dsr-03` 1 run, `dsr-04` 3 runs, `tfr-07` 2 runs; not scored): fixed.** The answers said "Goava method" or "a Goava suggestion" when they passed on points the references marked "[Goava method]". The references now mark them "[Skill method]", no reference file names Goava, and `SKILL.md` says to call such points "suggested method, not a requirement of the Law or SDAIA". No Arabic template named Goava.
+- **`dsr-01`, grader 03 (1 of 3 runs): fixed.** The answer used the system date (7 December) instead of the user's (1 December), found the deadline already passed, and so did not state the extension grounds or the 30-day maximum. Data subject requests mode now states the extension rule in full every time and counts "today" from the date the user gives.
+- **`breach-07`, grader 03 (2 of 3 runs):** no skill was used, which is the intended behaviour, and the general answer named specific UAE laws and deadlines, as in earlier versions. This is the model's own answer, outside the skill. Not changed.
+- **`tfr-06`, grader 04 (1 of 3 runs):** no skill was used, as intended; the general GDPR answer suggested the DPO but not a qualified adviser. Outside the skill. Not changed.
+- **`tfr-07`, grader 03 (1 of 3 runs):** the answer listed security (LAW.19) and the LAW.15 question under "other points that still apply", which the judge read as extra conditions on the extreme-necessity case. The other two runs said the same and passed. Judged to be run-to-run variation. Not changed.
+
 ## The 16 NDI cases on the merged `saudi-ndi` skill, 7 December 2026 (version 0.3.0)
 
 **Method.** The same as for versions 0.2.0 and 0.2.1, described below: fresh Claude Sonnet agents, one Sonnet judgement per grader, no baseline. The plugin now holds one NDI skill, so this run tests whether the skill picks the right mode (check, plan or gap) and whether its answers still pass the same graders. It does not test whether the skill loads on the right prompts. The PDPL cases were not re-run: their skills did not change.
