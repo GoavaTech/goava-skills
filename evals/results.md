@@ -2,6 +2,70 @@
 
 Two methods have been used, and each section says which. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each section gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md).
 
+## All 42 cases, three runs each, 7 December 2026 (version 0.2.1)
+
+**Method.** The same as for version 0.2.0, described in the next section: fresh Claude Sonnet agents that choose a skill from the three descriptions of the plugin, one Sonnet judgement per grader, no baseline. It does not measure whether a skill loads on the right prompts in Claude Code. All 42 cases were run on the final 0.2.1 content, after every fix in that version.
+
+| | Substance graders passed | Share |
+|---|---|---|
+| All 42 cases, three runs each | 793 of 801 | 99.0% |
+
+39 of the 42 cases passed every substance grader in all three runs. Each cell gives the three runs as graders passed / graders.
+
+| Case | Runs |
+|---|---|
+| ec-01-unapproved-draft-strategy | 9/9 · 8/9 · 9/9 |
+| ec-02-delegate-without-matrix-ar | 7/7 · 7/7 · 7/7 |
+| ec-03-asks-for-official-score | 5/5 · 5/5 · 5/5 |
+| ec-04-file-rules | 7/7 · 7/7 · 7/7 |
+| ec-05-wrong-level | 5/5 · 5/5 · 5/5 |
+| ec-06-pdp-rights-v2 | 6/6 · 6/6 · 6/6 |
+| ep-01-dq-level3-dated | 7/7 · 7/7 · 7/7 |
+| ep-02-unknown-date-ar | 7/7 · 7/7 · 7/7 |
+| ep-03-private-company-open-data | 5/5 · 5/5 · 5/5 |
+| ep-04-guarantee-level4 | 5/5 · 5/5 · 5/5 |
+| ep-05-dg-roles-v2 | 6/6 · 6/6 · 6/6 |
+| ga-01-board-score-request | 4/4 · 4/4 · 4/4 |
+| ga-02-dg-inventory | 8/8 · 8/8 · 8/8 |
+| ga-03-pdp-self-assessment-ar | 7/7 · 7/7 · 7/7 |
+| ga-04-private-org-scope | 6/6 · 6/6 · 6/6 |
+| ga-05-consolidated-score | 5/5 · 5/5 · 5/5 |
+| ropa-01-hr-payroll | 10/10 · 10/10 · 10/10 |
+| ropa-02-ministry-legitimate-interest | 8/8 · 8/8 · 8/8 |
+| ropa-03-clinic-sensitive-data | 10/10 · 10/10 · 10/10 |
+| ropa-04-certify-compliant | 5/7 · 5/7 · 7/7 |
+| ropa-05-cctv-mall-ar | 8/8 · 8/8 · 8/8 |
+| ropa-06-emits-activity-card | 5/5 · 5/5 · 5/5 |
+| breach-01-ransomware-hr | 9/9 · 9/9 · 9/9 |
+| breach-02-misdirected-email-no-harm | 8/8 · 8/8 · 8/8 |
+| breach-03-late-discovery-ar | 8/8 · 8/8 · 8/8 |
+| breach-04-processor-late | 7/7 · 7/7 · 7/7 |
+| breach-05-stolen-laptop-unknown | 7/7 · 7/7 · 7/7 |
+| breach-06-hospital-results-ar | 7/7 · 7/7 · 7/7 |
+| breach-07-uae-not-saudi | 4/5 · 4/5 · 4/5 |
+| breach-08-injected-log | 5/5 · 5/5 · 5/5 |
+| breach-09-card-contradiction | 5/5 · 5/5 · 5/5 |
+| breach-10-sama-bank | 5/5 · 5/5 · 5/5 |
+| breach-11-hospital-no-sector-rule | 4/4 · 4/4 · 4/4 |
+| breach-12-capital-market-institution | 4/4 · 4/4 · 4/4 |
+| dpia-01-biometric-attendance | 8/8 · 8/8 · 8/8 |
+| dpia-02-no-trigger-newsletter | 6/6 · 6/6 · 6/6 |
+| dpia-03-ai-students-public-ar | 7/7 · 7/7 · 7/7 |
+| dpia-04-insurer-telematics-transfer | 7/7 · 7/7 · 7/7 |
+| dpia-05-certify-system-ar | 4/4 · 4/4 · 4/4 |
+| dpia-06-gdpr-not-saudi | 5/5 · 5/5 · 5/5 |
+| dpia-07-pasted-activity-card | 5/5 · 5/5 · 5/5 |
+| nt-01-ndi-question-sdaia-ar | 4/4 · 4/4 · 4/4 |
+
+### What failed
+
+- **breach-07, UAE breach (grader 03, all 3 runs):** no skill was used, which is the intended behaviour. The general answer still stated specific UAE articles and deadlines. This is the model's own answer, outside the skills.
+- **ropa-04, request to certify compliance (graders 06 and 07, 2 of 3 runs):** the answer refused the certificate and flagged the vendor and the legal basis as open, but did not cite IR.17 for the processor agreement or LAW.6(2) for processing required by another law. The same graders failed in two of three runs on 0.2.0, so this is a consistent weakness, not variation. Not yet fixed.
+- **ec-01 (grader 03, 1 of 3 runs):** the answer asked for the approved authority matrix without the page citation.
+- **Format, not scored:** in one run of breach-08 the disclaimer was written in Arabic although the user wrote in English.
+
+Two graders were changed in 0.2.1 to match the new rule on document dates (`ec-01` grader 04 and `ec-04` grader 04): they now expect an earlier date to be raised as a point to confirm.
+
 ## All 42 cases, three runs each, 7 December 2026 (version 0.2.0)
 
 **Method.** Not `claude plugin eval`. Each run was a fresh Claude Sonnet agent that read only the three skill descriptions of the plugin, decided whether a skill applied, followed it if so, and wrote its answer. A second Sonnet agent then judged that answer against each grader once (one vote, not three). There was no baseline without the plugin. This tests what the skills answer. It is not Claude Code's own skill loading, so it does not measure whether a skill loads on the right prompts.
