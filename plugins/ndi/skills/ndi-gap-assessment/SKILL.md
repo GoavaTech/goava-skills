@@ -86,7 +86,7 @@ Based on what you told me on <date>, checked against the acceptance evidence of 
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
 ```
 
-For Arabic output, use the Arabic headings, labels, level names and disclaimer in `references/terms-ar.md`.
+For Arabic output, use the Arabic headings, labels, level names and disclaimer in `references/terms-ar.md`, and give each level its number and official Arabic name on first mention («المستوى 2: التعريف»).
 
 ## Hard rules
 

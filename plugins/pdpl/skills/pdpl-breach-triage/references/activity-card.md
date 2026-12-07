@@ -67,7 +67,7 @@ Fields with "—" are not part of that skill's intake; keep them in the card unc
 
 ## Arabic labels
 
-Terms from the official text (see `pdpl-basics.md`) are used where they exist. Labels marked † are Goava's plain formal Arabic for the card's own labels, not terms from the official text.
+Terms from the official text (see `pdpl-basics.md`) are used where they exist. Labels marked † are the skills' own plain formal Arabic for the card's labels, not terms from the official text.
 
 | English | Arabic |
 |---|---|
