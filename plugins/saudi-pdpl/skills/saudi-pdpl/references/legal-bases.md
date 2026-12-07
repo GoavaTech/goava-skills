@@ -1,6 +1,6 @@
 # Legal bases for processing
 
-Sources: Personal Data Protection Law, Arts. 5, 6, 7, 10, 26 (EN pp. 4–6 and 10, AR pp. 4–6 and 11); Implementing Regulation of the PDPL (PDF of July 2025), Arts. 1(5)–(6), 11–16, 18, 21, 29 (EN pp. 2, 7–14, 21; AR pp. 2, 7–12, 18).
+Sources: Personal Data Protection Law, Arts. 5, 6, 7, 10, 26 (EN pp. 4–6 and 10, AR pp. 4–6 and 11); Implementing Regulation of the PDPL (PDF of July 2025), Arts. 1(5)–(6), 1(9), 11–16, 18, 21, 29 (EN pp. 2, 7–14, 21; AR pp. 2, 7–12, 18).
 Paraphrased by Goava; not SDAIA's text.
 
 ## The bases the Law allows
@@ -46,3 +46,35 @@ Processing needs the data subject's consent (LAW.5(1)) unless one of the cases i
 4. If "another law" is claimed: ask for the law and article. If the user cannot name it, list it as a gap.
 5. If consent: ask how it is recorded and withdrawn (IR.11(1)(d), IR.12).
 6. If legitimate interest (private controller): ask whether the IR.16(3) assessment exists; if not, list it as a gap.
+
+## Consent, explicit consent and marketing in detail
+
+Use this for the legal basis check in records mode and for element E1 (purpose and legal basis, IR.25(2)(a)) in impact assessment mode when the processing relies on consent or involves marketing. For the legitimate interest assessment see `related-assessments.md`.
+
+### Consent «الموافقة»
+
+| Rule | Source |
+|---|---|
+| Without consent, data may not be processed and the purpose may not be changed, except in the cases the Law allows (LAW.6, LAW.10) | LAW.5(1) |
+| Consent can be given in any suitable form (written, verbal, electronic) but must be: freely given and not obtained by misleading means; for purposes that are clear, specific and explained before or when consent is asked; given by a person with full legal capacity; documented so it can be verified later (for example a register of time and means); separate for each purpose | IR.11(1)(a)–(e) |
+| Consent must not be a condition of a service or benefit, unless the service directly relates to the processing consented to | LAW.7, IR.11(1)(a) |
+| In an unequal relationship (for example employer and employee), whether consent is truly free is a point to examine; the texts do not say more | Reasoned reading of IR.11(1)(a) |
+
+### Explicit consent «الموافقة الصريحة»
+
+Required when processing sensitive data, credit data, or making decisions based solely on automated processing (IR.11(2)). Explicit consent means direct, clear consent that cannot be read otherwise and can be proved (IR.1(9)).
+
+### Withdrawal (LAW.5(2), IR.12)
+
+- The data subject may withdraw at any time (LAW.5(2), IR.12(1)).
+- Before asking for consent, set up a withdrawal procedure at least as easy as giving consent (IR.12(2)).
+- On withdrawal, stop processing without undue delay; earlier processing stays lawful (IR.12(3)); tell recipients and ask them to destroy the data (IR.12(4)); processing on another legal basis is not affected (IR.12(5)).
+
+### Legal guardians (IR.13)
+
+For data subjects who fully or partially lack legal capacity (for example minors), the legal guardian exercises the rights and gives consent in the data subject's best interests; verify the guardianship; the consent must not harm the data subject; the data subject can exercise their own rights on reaching capacity (IR.13(1)–(3)).
+
+### Marketing (LAW.26, IR.29)
+
+- Personal data other than sensitive data may be used for marketing only if collected directly from the data subject and with their consent (LAW.26).
+- Direct marketing: obtain consent under IR.11 first; give an easy way to stop receiving material, as simple as giving consent; identify the sender clearly; stop sending without undue delay when consent is withdrawn (IR.29(1)–(3)). Other laws such as the telecommunications law also apply (IR.29(1)).

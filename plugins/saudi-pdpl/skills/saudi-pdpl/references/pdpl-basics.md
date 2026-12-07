@@ -3,8 +3,6 @@
 Sources: Personal Data Protection Law (LAW), Royal Decree M/19 of 9/2/1443H as amended by Royal Decree M/148 of 5/9/1444H, SDAIA English and Arabic PDFs, Art. 1 (EN p. 2, AR p. 2), Art. 2 (EN p. 3, AR p. 3), Arts. 35, 36, 39 (EN pp. 13–15, AR pp. 14–15); Implementing Regulation of the PDPL (IR), in force with the Law from 14 September 2023 (IR Art. 38), SDAIA PDF of July 2025, Art. 1 (EN p. 2, AR p. 2); Regulation on Personal Data Transfer outside the Kingdom (TFR), version 2.0, August 2024; Rules Governing the National Register of Controllers within the Kingdom (NRC), PDF of July 2024, Art. 2 (EN p. 3, AR p. 3).
 Paraphrased by Goava; not SDAIA's text.
 
-This file is identical in the five pdpl skills.
-
 ## Instruments and how they are cited
 
 | ID prefix | Instrument | Binding | Version used |
@@ -34,7 +32,7 @@ SDAIA publishes each instrument in English and Arabic. The sources used here do 
 - Includes data of deceased persons where it would identify them or a family member (LAW.2(1)).
 - Excludes processing by an individual for purely personal or family use, as long as the data is not published or disclosed to others (LAW.2(2), IR.2).
 
-## Terms used in these skills (LAW.1, IR.1)
+## Terms used in this skill (LAW.1, IR.1)
 
 Arabic terms are taken from the Arabic text of the Law and Regulation.
 
@@ -79,7 +77,7 @@ Never estimate a fine for a specific case; that is for the competent committee a
 
 Use these exact Arabic strings for headings, labels and verdict words in Arabic outputs. Do not translate other headings yourself; where no Arabic is given, keep the structure and use plain formal Arabic.
 
-### Every skill
+### Every mode
 
 | English | Arabic |
 |---|---|
@@ -145,7 +143,7 @@ Use these exact Arabic strings for headings, labels and verdict words in Arabic 
 | Distribution and review | التوزيع والمراجعة |
 | Sign-off | الاعتماد |
 
-Element headings E1–E8 are in `dpia-template.md` of the impact assessment skill (taken from the Arabic IR.25(2)).
+Element headings E1–E8 are in `dpia-template.md` (impact assessment mode; taken from the Arabic IR.25(2)).
 
 ### Transfers and data subject requests
 

@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Keep the copied files in step and check the repository's structure.
+"""Keep the copied licence files in step and check the repository's structure.
 
-Each skill must work on its own (for example when one skill folder is zipped
-and uploaded), so some files are copied into several skills. Each copied file
-has one source; edit the source and run `sync`.
+Each plugin holds one skill, and each plugin and skill must work on its own
+(for example when one skill folder is zipped and uploaded), so the root
+LICENSE and NOTICE are copied into them. Each copied file has one source;
+edit the source and run `sync`. Reference files exist once, in their skill's
+`references/` folder, and are edited there.
 
 Usage (from anywhere; paths are relative to the repository root):
 
@@ -24,29 +26,19 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-NDI_SKILLS = ["saudi-ndi"]
-PDPL_SKILLS = [
-    "pdpl-records-of-processing",
-    "pdpl-impact-assessment",
-    "pdpl-breach-triage",
-    "pdpl-transfers",
-    "pdpl-data-subject-requests",
-]
-
 # Source -> destinations. Sources are the only files to edit by hand.
 #
 #   LICENSE (root)            -> each plugin folder
 #   NOTICE (root)             -> each plugin folder and each skill folder
-#   shared/pdpl/<file>        -> plugins/saudi-pdpl/skills/<each pdpl skill>/references/<file>
 #
-# Every file placed in shared/pdpl/ is copied to all three skills of the
-# saudi-pdpl plugin. The saudi-ndi plugin has one skill, also named saudi-ndi,
-# so its reference files live only in that skill and are edited there.
+# Each plugin has one skill with the plugin's name. A new capability is added
+# as a mode or a reference file in that skill, not as a new skill (see the
+# README, "Adding a capability").
 
-# (plugin folder and name, shared/ subfolder or None, skills)
+# (plugin folder and name, skills)
 PLUGINS = (
-    ("saudi-ndi", None, NDI_SKILLS),
-    ("saudi-pdpl", "pdpl", PDPL_SKILLS),
+    ("saudi-ndi", ["saudi-ndi"]),
+    ("saudi-pdpl", ["saudi-pdpl"]),
 )
 
 
@@ -57,17 +49,10 @@ def skill_dirs(plugin, skills):
 def mapping():
     """Return a list of (source, [destinations]) pairs, relative to ROOT."""
     pairs = [
-        ("LICENSE", ["plugins/%s/LICENSE" % p for p, _, _ in PLUGINS]),
-        ("NOTICE", ["plugins/%s/NOTICE" % p for p, _, _ in PLUGINS]
-         + [d + "/NOTICE" for p, _, skills in PLUGINS for d in skill_dirs(p, skills)]),
+        ("LICENSE", ["plugins/%s/LICENSE" % p for p, _ in PLUGINS]),
+        ("NOTICE", ["plugins/%s/NOTICE" % p for p, _ in PLUGINS]
+         + [d + "/NOTICE" for p, skills in PLUGINS for d in skill_dirs(p, skills)]),
     ]
-    for plugin, shared, skills in PLUGINS:
-        if shared is None:
-            continue
-        src_dir = os.path.join(ROOT, "shared", shared)
-        for name in sorted(os.listdir(src_dir)):
-            src = "shared/%s/%s" % (shared, name)
-            pairs.append((src, [d + "/references/" + name for d in skill_dirs(plugin, skills)]))
     return pairs
 
 
@@ -167,12 +152,12 @@ def cmd_lint():
         for p in mk["plugins"]:
             versions["marketplace.json plugins[%s].version" % p["name"]] = p["version"]
         listed = sorted((p["name"], p["source"]) for p in mk["plugins"])
-        expected = sorted((p, "./plugins/" + p) for p, _, _ in PLUGINS)
+        expected = sorted((p, "./plugins/" + p) for p, _ in PLUGINS)
         if listed != expected:
             errors.append("marketplace.json plugins: expected %s, found %s" % (expected, listed))
     except (OSError, ValueError, KeyError) as e:
         errors.append("marketplace.json: %s" % e)
-    for plugin, _, _ in PLUGINS:
+    for plugin, _ in PLUGINS:
         path = "plugins/%s/.claude-plugin/plugin.json" % plugin
         try:
             with open(os.path.join(ROOT, path), encoding="utf-8") as f:
@@ -187,7 +172,7 @@ def cmd_lint():
             errors.append("%s: %s" % (path, e))
 
     # Skills: front matter, name, description, version.
-    for plugin, _, skills in PLUGINS:
+    for plugin, skills in PLUGINS:
         found = sorted(os.listdir(os.path.join(ROOT, "plugins", plugin, "skills")))
         if found != sorted(skills):
             errors.append("plugins/%s/skills: expected %s, found %s" % (plugin, sorted(skills), found))
@@ -226,7 +211,7 @@ def cmd_lint():
             errors.append("    %-70s %s" % (k, v))
 
     # Plugins: Markdown, JSON and images only; size and count limits.
-    for plugin, _, _ in PLUGINS:
+    for plugin, _ in PLUGINS:
         count = 0
         text_bytes = 0
         for dirpath, dirnames, filenames in os.walk(os.path.join(ROOT, "plugins", plugin)):

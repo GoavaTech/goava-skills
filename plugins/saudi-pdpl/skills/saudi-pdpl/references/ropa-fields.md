@@ -50,12 +50,12 @@ G-ROPA (pp. 8–11) lists further fields. The guideline states it is not binding
 | G4 | Responsible business unit | |
 | G5 | Personal dataset names, dataset owner, system or storage location | |
 | G6 | Named recipients, with date, method and purpose of each disclosure | |
-| G7 | Processor(s) and the obligations agreed with them | Check against IR.17 (see `processors-and-transfers.md`) |
+| G7 | Processor(s) and the obligations agreed with them | Check against IR.17 (see `processors.md`) |
 | G8 | Countries of transfer | Part of R8 |
 | G9 | How consent is obtained (if consent is the basis) | IR.11 |
 | G10 | How data subject rights are handled | LAW.4, IR.3 |
 | G11 | Record update: who last updated it and when | Update triggers: new activity, new purpose, changed basis, changed data or data subject categories |
-| G12 | Impact-assessment indicators: sensitive data; linking datasets from different sources; data of people lacking legal capacity; number of data subjects; large-scale processing; frequency; novel technologies; automated decisions; product or service likely to cause serious harm; product or service offered to the public | These mirror IR.25(1) triggers; if any is "yes", recommend the impact assessment skill |
+| G12 | Impact-assessment indicators: sensitive data; linking datasets from different sources; data of people lacking legal capacity; number of data subjects; large-scale processing; frequency; novel technologies; automated decisions; product or service likely to cause serious harm; product or service offered to the public | These mirror IR.25(1) triggers; if any is "yes", recommend an impact assessment (impact assessment mode) |
 | G13 | Breach reporting procedure for this record | |
 | G14 | Impact assessment: reason, mandatory or optional, date, reference, summary of findings | |
 

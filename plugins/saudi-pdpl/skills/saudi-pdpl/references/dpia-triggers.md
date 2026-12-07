@@ -36,7 +36,7 @@ Paraphrased by Goava; not SDAIA's text.
 | Legitimate interest assessment | Before processing on the basis of legitimate interest (not available to public entities, IR.16(1)) | IR.16(3) |
 | Transfer risk assessment | Before a transfer or disclosure outside the Kingdom relying on TFR.4, or of sensitive data continuously or on a wide scale | TFR.7(1) |
 
-See `related-assessments.md`.
+See `related-assessments.md` (legitimate interest) and `transfer-rules.md` section 8 (transfer risk).
 
 ## Who is involved
 

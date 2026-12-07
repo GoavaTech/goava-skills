@@ -4,7 +4,7 @@
 
 - **Markdown only.** Skills, references, evaluation cases and documentation are Markdown, plus JSON manifests for the Claude Code marketplace and plugins.
 - **No executable code in the plugins:** nothing that is installed or uploaded (anything under `plugins/`) contains scripts, hooks, MCP servers, binaries or build steps.
-- **One maintenance script, outside the plugins:** `scripts/maintain.py` (Python standard library only) copies shared files from `shared/` into the skills and checks the repository's structure. GitHub Actions runs it on pull requests and on `main` with read-only permissions and no secrets. It is never installed with a plugin, and no skill runs it.
+- **One maintenance script, outside the plugins:** `scripts/maintain.py` (Python standard library only) copies the root `LICENSE` and `NOTICE` into the plugins and skills and checks the repository's structure. GitHub Actions runs it on pull requests and on `main` with read-only permissions and no secrets. It is never installed with a plugin, and no skill runs it.
 - **No network access at run time:** no skill tells the agent to fetch a URL. The only links are references for people to read; outputs carry no links to Goava.
 - **Nothing hidden:** no encoded, minified or obfuscated content, no instructions in HTML comments or invisible characters.
 
