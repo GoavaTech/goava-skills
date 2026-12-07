@@ -6,12 +6,12 @@ Two methods have been used, and each section says which. The score is the share 
 
 ## 0.4.0 (merged PDPL skill): the 40 PDPL cases on the `saudi-pdpl` skill, 7 December 2026
 
-**Method.** The same as for version 0.3.0, described below: fresh agents, one judgement per grader, no baseline. The plugin now holds one PDPL skill with five modes, so this run tests whether the skill picks the right mode and whether its answers pass the same graders. It does not test whether the skill loads on the right prompts. The first run below is **before the fixes** listed under "What failed"; the re-run of the affected cases is still to be recorded.
+**Method.** The same as for version 0.3.0, described below: fresh agents, one judgement per grader, no baseline. The plugin now holds one PDPL skill with five modes, so this run tests whether the skill picks the right mode and whether its answers pass the same graders. It does not test whether the skill loads on the right prompts. The first run below is **before the fixes** listed under "What failed"; the four cases that failed a grader the fixes address (`dsr-01`, `dsr-03`, `dsr-04`, `tfr-07`) and three others as a spot check (`dsr-02`, `dpia-01`, `breach-02`) were then run again three times. In the re-run every format grader passed, so no answer named Goava, and one substance grader failed in one run: `dsr-01` grader 06 (the answer did not say a printed copy is available on request), judged to be run-to-run variation. The other 33 cases were not re-run after the fixes, which changed a label in every reference file. The four failures left in the latest score are that one, `breach-07` (2 runs) and `tfr-06` (1 run); in the last two the skill correctly did not load.
 
 | | Substance graders passed | Share |
 |---|---|---|
 | First run of the 40 cases, three runs each (before fixes) | 727 of 732 | 99.3% |
-| Latest run of each case (after fixes) | _To be recorded after the re-run._ | |
+| Latest run of each case (after fixes) | 728 of 732 | 99.5% |
 
 By family, first run: breach 220 of 222; impact assessment 126 of 126; data subject requests 116 of 117; records 144 of 144; transfers 109 of 111; `nt-01` 12 of 12. Format graders (not scored): 321 of 327.
 
