@@ -77,7 +77,6 @@ Use these exact Arabic strings for headings, labels and verdict words in Arabic 
 | English | Arabic |
 |---|---|
 | Disclaimer line | > مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما. |
-| Footer line (deliverables and refusals only) | تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills |
 | Pending draft (not in force) | مسودة تعديلات قيد الدراسة (غير نافذة) |
 | Status: Draft | الحالة: مسودة |
 | Draft for qualified review | مسودة تتطلب مراجعة شخص مؤهل |

@@ -106,7 +106,6 @@ The NDI terms in these lines come from the tables above; the rest is Goava's for
 
 **Every skill**
 - Disclaimer: «مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.»
-- Footer: «تتولى غوافا صيانة هذه الأداة — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills»
 - Edition used, when the user mentions a newer edition without attaching it: «تستند هذه الإجابة إلى الإصدار 2.0 من المؤشر الوطني للبيانات (نوفمبر 2026)، وقد لا تعكس إصداراً أحدث. أرفقوا الإصدار الأحدث لتُبنى الإجابة عليه.»
 - Declining a score: «لا يصدر الدرجة أو المستوى أو حالة الامتثال إلا تقييم سدايا، القائم على تدقيق الأدلة الداعمة والزيارات الميدانية لفرق التدقيق المتخصصة.»
 

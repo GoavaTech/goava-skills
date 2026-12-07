@@ -82,11 +82,9 @@ Working plan — not an NDI score or a guarantee of acceptance.
 <owners to name, approvals to schedule, targets to confirm>
 
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
-
-Maintained by Goava (غوافا) — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills
 ```
 
-For Arabic output, use the Arabic headings, labels, disclaimer and footer in `references/terms-ar.md`.
+For Arabic output, use the Arabic headings, labels and disclaimer in `references/terms-ar.md`.
 
 ## Hard rules
 
@@ -95,7 +93,7 @@ For Arabic output, use the Arabic headings, labels, disclaimer and footer in `re
 - Do not guess the filling window's dates; the NDI v2.0 document does not state them.
 - Owner and lead-time suggestions are not SDAIA's; label them as suggestions.
 - Do not fetch anything from the internet.
-- The disclaimer line ends every answer except a turn that only asks the user questions. The footer line follows it on the finished plan and on any refusal. Do not name Goava anywhere else in the output.
+- The disclaimer line ends every answer except a turn that only asks the user questions. Outputs do not name Goava or promote any product or service.
 
 ## References
 
