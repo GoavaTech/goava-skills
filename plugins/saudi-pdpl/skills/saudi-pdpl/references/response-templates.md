@@ -1,7 +1,7 @@
 # Draft responses to data subjects
 
 Sources (binding): Implementing Regulation of the PDPL (PDF of July 2025), Art. 3 (EN p. 3, AR p. 3), Arts. 5–8 (EN pp. 5–6, AR pp. 5–6), Art. 10 (EN p. 7, AR p. 7), Art. 12 (EN p. 8, AR p. 8), Art. 22(2)(c) (EN p. 15, AR p. 13), Art. 37(1) (EN p. 25, AR p. 21); Personal Data Protection Law, Art. 9 (EN p. 5, AR p. 5), Art. 16 (EN p. 8, AR p. 8), Art. 18 (EN p. 8, AR p. 9), Art. 34 (EN p. 13, AR p. 14).
-Written by Goava; not SDAIA's text. The wording of every template, in both languages, is Goava's draft [Goava method]; the texts prescribe no form of response. The bracketed article references show what each part rests on; the controller may remove them before sending. Arabic terms in «» come from the official Arabic text; the rest of the Arabic is Goava's own formal Arabic.
+Written for this skill; not SDAIA's text. The wording of every template, in both languages, is this skill's draft [Skill method]; the texts prescribe no form of response. The bracketed article references show what each part rests on; the controller may remove them before sending. Arabic terms in «» come from the official Arabic text; the rest of the Arabic is this skill's own formal Arabic.
 
 ## Rules for every draft
 

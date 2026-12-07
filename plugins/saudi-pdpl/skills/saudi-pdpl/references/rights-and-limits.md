@@ -1,12 +1,12 @@
 # Data subject rights and their limits: the binding texts
 
 Sources (binding): Personal Data Protection Law, Art. 4 (EN p. 4, AR p. 4), Art. 5(2) (EN p. 4, AR p. 4), Art. 9 (EN p. 5, AR p. 5), Art. 16 (EN p. 8, AR p. 8), Arts. 17–18 (EN p. 8, AR pp. 8–9), Art. 21 (EN p. 9, AR p. 9), Art. 30(4)(d) (EN p. 11, AR p. 12), Art. 34 (EN p. 13, AR p. 14); Implementing Regulation of the PDPL (PDF of July 2025), Art. 3 (EN p. 3, AR p. 3), Art. 4 (EN p. 4, AR p. 3), Arts. 5–6 (EN p. 5, AR p. 5), Art. 7 (EN p. 6, AR p. 5), Art. 8 (EN p. 6, AR p. 6), Art. 10 (EN p. 7, AR p. 7), Arts. 12–13 (EN p. 8, AR p. 8), Art. 22 (EN p. 15, AR p. 13), Art. 28(3) (EN p. 20, AR p. 17), Art. 29(3) (EN p. 21, AR p. 18), Art. 32(3) (EN p. 22, AR p. 19), Art. 37(1) (EN p. 25, AR p. 21).
-Paraphrased by Goava from the English and Arabic texts; not SDAIA's text. Where the two language versions differ, see "English and Arabic" in `pdpl-basics.md`: both readings are given, the work proceeds on the more cautious one, and the point goes to the reviewer. The sources used here do not say which version prevails.
+Paraphrased for this skill from the English and Arabic texts; not SDAIA's text. Where the two language versions differ, see "English and Arabic" in `pdpl-basics.md`: both readings are given, the work proceeds on the more cautious one, and the point goes to the reviewer. The sources used here do not say which version prevails.
 
 ## Kinds of text in this file
 
 - **[Binding]**: the Law or the Implementing Regulation, paraphrased; the article is cited.
-- **[Goava method]**: how this skill organises the work. It is not the Law's or SDAIA's.
+- **[Skill method]**: how this skill organises the work. It is not the Law's or SDAIA's.
 - **[Texts silent]**: the texts used here do not say. The point goes to the qualified reviewer; never fill it from memory or another country's law.
 
 No SDAIA guideline on data subject requests is among the sources used here.
@@ -31,17 +31,17 @@ No SDAIA guideline on data subject requests is among the sources used here.
 
 - [Binding] The controller must respond within the period and by the method set in the Regulations (LAW.21). For the period, see `deadlines-and-records.md`.
 - [Binding] The controller must take technical, administrative and organisational measures for a prompt response (IR.3(1)(b)).
-- [Binding] The controller must verify the requester's identity before executing the request, in line with the relevant legal requirements (IR.3(1)(c)). [Texts silent] The texts used here do not say how, or what evidence is enough. [Goava method] Ask only for what is needed to match the requester to the data already held; never ask for more personal data than that.
+- [Binding] The controller must verify the requester's identity before executing the request, in line with the relevant legal requirements (IR.3(1)(c)). [Texts silent] The texts used here do not say how, or what evidence is enough. [Skill method] Ask only for what is needed to match the requester to the data already held; never ask for more personal data than that.
 - [Binding] The controller must document and keep all requests, including oral ones (IR.3(1)(d)).
 - [Binding] The controller must provide suitable means for requests; the data subject chooses among those the controller offers: email, text messages, the national address, electronic applications, or any other lawful means the controller sets up (IR.10). The response goes by a suitable method (LAW.21). IR.12(1) lets the data subject notify withdrawal of consent by any available means; it refers to "Article (4) of this Regulation" in both languages, which may be meant as IR.10 (put to the reviewer if it matters).
-- [Texts silent] Fees: the texts used here do not provide for the controller to charge a data subject for a request. The only fee they mention is one SDAIA may collect for its own services (LAW.30(4)(d)), and stopping advertising or awareness material must be free of charge (IR.28(3)(d)). [Goava method] Never suggest a fee; if the user wants to charge one, put it to the reviewer.
+- [Texts silent] Fees: the texts used here do not provide for the controller to charge a data subject for a request. The only fee they mention is one SDAIA may collect for its own services (LAW.30(4)(d)), and stopping advertising or awareness material must be free of charge (IR.28(3)(d)). [Skill method] Never suggest a fee; if the user wants to charge one, put it to the reviewer.
 
 ## 3. Refusing or not acting on a request (IR.3(2))
 
 - [Binding, versions differ] The English IR.3(2) says the controller may refuse a request that is "repetitive, manifestly unfounded, or requires disproportionate efforts". The Arabic says «في حال كان الطلب متكررًا بشكل غير مبرر أو يتطلب تنفيذه جهداً غير عادي» — a request that is unjustifiably repetitive or needs extraordinary effort; it has no separate "manifestly unfounded" ground. In either version the decision must state its reasons and the data subject must be told («على أن يكون ذلك مسبباً ويُشعَر صاحب البيانات الشخصية به»).
-- [Goava method] Work on the more cautious reading, the Arabic one, which gives fewer grounds: do not rely on "manifestly unfounded" as a ground, give both readings, and put the difference to the reviewer. The sources used here do not say which version prevails.
+- [Skill method] Work on the more cautious reading, the Arabic one, which gives fewer grounds: do not rely on "manifestly unfounded" as a ground, give both readings, and put the difference to the reviewer. The sources used here do not say which version prevails.
 - [Texts silent] The texts used here do not define "repetitive", "unjustifiably", "manifestly unfounded" or "disproportionate" or "extraordinary" effort.
-- [Goava method] "Multiple requests" can justify an extension (IR.3(1)(a)); "repetitive" can justify refusal (IR.3(2)). Do not treat one as the other.
+- [Skill method] "Multiple requests" can justify an extension (IR.3(1)(a)); "repetitive" can justify refusal (IR.3(2)). Do not treat one as the other.
 
 ## 4. Limits on access and copies (R2, R3)
 
@@ -54,7 +54,7 @@ No SDAIA guideline on data subject requests is among the sources used here.
 - [Binding] The controller must not give access in any of the situations in LAW.16(1)–(6) (LAW.9(2)): a threat to security or the Kingdom's reputation or interests; an effect on the Kingdom's relations with another state; preventing the detection of a crime, or affecting an accused's right to a fair trial or existing criminal proceedings; endangering an individual's safety; violating the privacy of another individual; conflicting with the interests of a person lacking full or partial capacity.
 - [Binding] Access and copies must not adversely affect the rights of others, such as intellectual property or trade secrets (IR.5(1)(a), IR.6(1)), and must not disclose personal data identifying another individual (IR.5(2), IR.6(3)).
 - [Binding] Access may be on request or through a channel that gives direct access without a request (IR.5(1)(b)). A copy is given in a commonly used electronic format; the data subject may ask for a printed copy if feasible (IR.6(2)).
-- [Goava method] A limit usually affects part of the data. Give the rest, and say which part is withheld and on which ground.
+- [Skill method] A limit usually affects part of the data. Give the rest, and say which part is withheld and on which ground.
 
 ## 5. Correction (R4)
 
@@ -67,11 +67,11 @@ No SDAIA guideline on data subject requests is among the sources used here.
 - [Binding] The controller must destroy personal data on the data subject's request, when it is no longer necessary for its purpose, when consent is withdrawn and was the sole legal basis, or when it learns the processing is unlawful (IR.8(1)).
 - [Binding, texts worded differently] LAW.4(5) gives a right to request destruction of data that is no longer needed (English: "by Data Subject"; Arabic: without saying by whom). IR.8(1)(a) lists the data subject's request as a case for destruction on its own, with no "no longer needed" qualifier, subject to LAW.18 (IR.8(3)). How they sit together, as far as the texts go:
   - Data no longer needed for its purpose: both texts point the same way. Destroy, subject to LAW.18.
-  - Data the controller says it still needs for its purpose (for example a live contract): the texts used here do not say whether IR.8(1)(a) requires destruction or LAW.4(5) limits the right. [Goava method] Do not refuse on "still needed" alone and do not destroy on the request alone. Record the purpose the controller relies on, mark the point for the qualified reviewer, who must decide within the deadline, and say so in the draft response.
+  - Data the controller says it still needs for its purpose (for example a live contract): the texts used here do not say whether IR.8(1)(a) requires destruction or LAW.4(5) limits the right. [Skill method] Do not refuse on "still needed" alone and do not destroy on the request alone. Record the purpose the controller relies on, mark the point for the qualified reviewer, who must decide within the deadline, and say so in the draft response.
   - Data a retention ground covers (LAW.18(2)): keep it, whatever the request says.
 - [Binding] When destroying, it must take suitable steps to notify the other parties and individuals to whom it disclosed the data and ask them to destroy it, and destroy all copies in its systems, including backups, taking account of the relevant legal requirements (IR.8(2)).
 - [Binding] This is subject to LAW.18 and to legal requirements set by the relevant authorities (IR.8(3)). LAW.18(2) requires retention where a legal basis requires it for a set period, or where the data is closely related to a case before a judicial authority. LAW.18(1) allows retention after the purpose ends if everything identifying the data subject is removed.
-- [Goava method] If retention applies, the response says which data is kept, on which ground (without disclosing anything LAW.16 protects), and until when if known.
+- [Skill method] If retention applies, the response says which data is kept, on which ground (without disclosing anything LAW.16 protects), and until when if known.
 
 ## 7. Withdrawal of consent and marketing (R6, R7)
 
@@ -81,7 +81,7 @@ No SDAIA guideline on data subject requests is among the sources used here.
 ## 8. The data subject's complaint to SDAIA
 
 - [Binding] A data subject may complain to SDAIA about any matter arising from the Law and Regulations (LAW.34), within 90 days of the incident or of becoming aware of it; SDAIA may accept a later complaint where real reasons prevented filing in time (IR.37(1)).
-- [Texts silent] The texts used here do not require the response to mention the right to complain. [Goava method] The draft responses mention it in partial and refusal responses; the controller may remove it.
+- [Texts silent] The texts used here do not require the response to mention the right to complain. [Skill method] The draft responses mention it in partial and refusal responses; the controller may remove it.
 
 ## 9. The data protection officer
 

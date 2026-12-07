@@ -1,7 +1,7 @@
 # Other regulators' reporting duties (sector rules)
 
 Verified on 7 December 2026 against the official texts listed below (SAMA Rulebook pages, CMA, NCA and CST PDFs, and the MCIT copy of the Telecommunications and Information Technology Act).
-Paraphrased by Goava; not the regulators' text. Quotations are short and in the language of the source.
+Paraphrased for this skill; not the regulators' text. Quotations are short and in the language of the source.
 
 ## How to use this file
 

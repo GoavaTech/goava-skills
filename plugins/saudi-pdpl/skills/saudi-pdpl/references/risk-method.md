@@ -1,9 +1,9 @@
-# Risk register method (Goava's suggestion)
+# Risk register method (suggested method)
 
 Sources: Implementing Regulation of the PDPL (PDF of July 2025), Art. 25(2)(f)–(h) and 25(4) (EN pp. 17–18, AR p. 15).
-Paraphrased by Goava; not SDAIA's text.
+Paraphrased for this skill; not SDAIA's text.
 
-**Label every use of this method as "suggested method, not prescribed by the Law or SDAIA".** (The method is written by Goava; do not name Goava in the output.) IR.25(2)(f) requires the assessment to consider the severity (material and moral) and likelihood of negative effects on data subjects, including psychological, social, physical or financial effects. It does not prescribe a scale or a formula. The scales below are one way to meet that requirement; the user may use their organisation's own risk method instead.
+**Label every use of this method as "suggested method, not prescribed by the Law or SDAIA".** IR.25(2)(f) requires the assessment to consider the severity (material and moral) and likelihood of negative effects on data subjects, including psychological, social, physical or financial effects. It does not prescribe a scale or a formula. The scales below are one way to meet that requirement; the user may use their organisation's own risk method instead.
 
 ## Scales
 

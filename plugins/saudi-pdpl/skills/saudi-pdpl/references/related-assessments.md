@@ -1,7 +1,7 @@
 # Related assessments: legitimate interest and transfer risk
 
 Sources: Implementing Regulation of the PDPL (PDF of July 2025), Art. 16 (EN pp. 9–10, AR p. 9) and Art. 1(6) (EN p. 2, AR p. 2); Personal Data Protection Law, Art. 6(4) (EN p. 4, AR p. 4); Regulation on Personal Data Transfer outside the Kingdom v2.0 (August 2024), Art. 7. The transfer rules themselves, with their sources and pages, are in `transfer-rules.md`.
-Paraphrased by Goava; not SDAIA's text.
+Paraphrased for this skill; not SDAIA's text.
 
 ## Legitimate interest assessment (IR.16(3))
 

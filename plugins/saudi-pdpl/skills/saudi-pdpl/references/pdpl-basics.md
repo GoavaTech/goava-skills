@@ -1,7 +1,7 @@
 # PDPL basics: instruments, who is bound, terms
 
 Sources: Personal Data Protection Law (LAW), Royal Decree M/19 of 9/2/1443H as amended by Royal Decree M/148 of 5/9/1444H, SDAIA English and Arabic PDFs, Art. 1 (EN p. 2, AR p. 2), Art. 2 (EN p. 3, AR p. 3), Arts. 35, 36, 39 (EN pp. 13–15, AR pp. 14–15); Implementing Regulation of the PDPL (IR), in force with the Law from 14 September 2023 (IR Art. 38), SDAIA PDF of July 2025, Art. 1 (EN p. 2, AR p. 2); Regulation on Personal Data Transfer outside the Kingdom (TFR), version 2.0, August 2024; Rules Governing the National Register of Controllers within the Kingdom (NRC), PDF of July 2024, Art. 2 (EN p. 3, AR p. 3).
-Paraphrased by Goava; not SDAIA's text.
+Paraphrased for this skill; not SDAIA's text.
 
 ## Instruments and how they are cited
 
@@ -147,7 +147,7 @@ Element headings E1–E8 are in `dpia-template.md` (impact assessment mode; take
 
 ### Transfers and data subject requests
 
-These lines are Goava's own plain formal Arabic, not text from the official Arabic.
+These lines are this skill's own plain formal Arabic, not text from the official Arabic.
 
 | English | Arabic |
 |---|---|

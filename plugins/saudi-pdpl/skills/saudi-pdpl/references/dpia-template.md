@@ -1,7 +1,7 @@
 # Impact assessment: minimum elements and template
 
 Sources: Implementing Regulation of the PDPL (PDF of July 2025), Art. 25(2)–(4) (EN pp. 17–18, AR p. 15); Personal Data Protection Law, Arts. 5, 6, 10, 11 and 29 (EN pp. 4–6 and 11, AR pp. 4–6 and 11).
-Paraphrased by Goava; not SDAIA's text. The template layout is Goava's; the required elements come from IR.25(2).
+Paraphrased for this skill; not SDAIA's text. The template layout is this skill's; the required elements come from IR.25(2).
 
 ## Minimum elements (IR.25(2))
 

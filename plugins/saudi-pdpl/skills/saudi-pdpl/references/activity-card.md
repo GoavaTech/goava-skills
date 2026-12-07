@@ -1,7 +1,7 @@
 # Processing activity card
 
 Sources: the fields and citations of `ropa-fields.md` (records mode), `dpia-template.md` and `dpia-triggers.md` (impact assessment mode) and `notice-templates.md` (breach mode). The card adds no requirement of its own.
-Written by Goava; not SDAIA's text. The card is a working summary, not a form prescribed by the Law or SDAIA, and it does not replace the record of processing (IR.33).
+Written for this skill; not SDAIA's text. The card is a working summary, not a form prescribed by the Law or SDAIA, and it does not replace the record of processing (IR.33).
 
 ## Purpose
 
