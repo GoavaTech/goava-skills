@@ -4,6 +4,22 @@ Results recorded before version 0.3.0 were for three separate NDI skills (`ndi-e
 
 Two methods have been used, and each section says which. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each section gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md).
 
+## The 16 NDI cases on the merged `saudi-ndi` skill, 7 December 2026 (version 0.3.0, in progress)
+
+**Method.** The same as for versions 0.2.0 and 0.2.1, described below: fresh Claude Sonnet agents, one Sonnet judgement per grader, no baseline. The plugin now holds one NDI skill, so this run tests whether the skill picks the right mode (check, plan or gap) and whether its answers still pass the same graders. It does not test whether the skill loads on the right prompts. The PDPL cases were not re-run: their skills did not change.
+
+| | Substance graders passed | Share |
+|---|---|---|
+| First run of the 16 cases, three runs each | 293 of 297 | 98.7% |
+| Latest run of each case | 296 of 297 | 99.7% |
+
+- **Mode:** all 48 answers were of the right kind; none used the wrong mode.
+- **`ga-04`, grader 03 (3 of 3 runs): fixed.** The gap assessment no longer said that a policy approved last year may need a current-year version. The rule was written only for check mode; the old gap skill had relied on it without stating it. Gap mode now states it. After the fix `ga-04` and `ga-02` were run again three times and passed every grader.
+- **`ec-01`, grader 03 (1 of 3 runs):** the answer mentioned the authority matrix without the page citation, as in one run on 0.2.1. Not changed.
+- In the latest run of each case, 15 of the 16 cases passed every substance grader in all three runs.
+
+Results below this point were recorded when the NDI content was three separate skills.
+
 ## All 42 cases, three runs each, 7 December 2026 (version 0.2.1)
 
 **Method.** The same as for version 0.2.0, described in the next section: fresh Claude Sonnet agents that choose a skill from the three descriptions of the plugin, one Sonnet judgement per grader, no baseline. It does not measure whether a skill loads on the right prompts in Claude Code. All 42 cases were run on the 0.2.1 content. That run showed one consistent failure, `ropa-04`, which was then fixed; `ropa-04` and three cases that share the two changed skill descriptions (`dpia-05`, `ropa-01`, `dpia-01`) were run again three times. The other 38 cases were not re-run after that fix, which changed only the records skill's handling of certification requests and two skill descriptions.
