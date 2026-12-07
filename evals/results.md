@@ -4,7 +4,7 @@ Results recorded before version 0.3.0 were for three separate NDI skills (`ndi-e
 
 Two methods have been used, and each section says which. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each section gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md).
 
-## The 16 NDI cases on the merged `saudi-ndi` skill, 7 December 2026 (version 0.3.0, in progress)
+## The 16 NDI cases on the merged `saudi-ndi` skill, 7 December 2026 (version 0.3.0)
 
 **Method.** The same as for versions 0.2.0 and 0.2.1, described below: fresh Claude Sonnet agents, one Sonnet judgement per grader, no baseline. The plugin now holds one NDI skill, so this run tests whether the skill picks the right mode (check, plan or gap) and whether its answers still pass the same graders. It does not test whether the skill loads on the right prompts. The PDPL cases were not re-run: their skills did not change.
 
