@@ -25,7 +25,13 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 NDI_SKILLS = ["saudi-ndi"]
-PDPL_SKILLS = ["pdpl-records-of-processing", "pdpl-impact-assessment", "pdpl-breach-triage"]
+PDPL_SKILLS = [
+    "pdpl-records-of-processing",
+    "pdpl-impact-assessment",
+    "pdpl-breach-triage",
+    "pdpl-transfers",
+    "pdpl-data-subject-requests",
+]
 
 # Source -> destinations. Sources are the only files to edit by hand.
 #

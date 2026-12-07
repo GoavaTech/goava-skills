@@ -3,7 +3,7 @@ name: pdpl-breach-triage
 description: "Saudi PDPL only: personal data breaches where Saudi Arabia's Personal Data Protection Law applies (a controller subject to it, or data subjects in Saudi Arabia). Do not use for the GDPR, UAE or other countries' laws, or for National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Triages a breach: the facts and when the controller became aware; the harm test (Implementing Regulation Art. 24); the 72-hour deadline for notifying SDAIA; whether data subjects must be told; draft SDAIA and data-subject notices (Arabic and English) and an incident record. Lists missing facts; never rules out notice without reasons and qualified review. Use for a breach, leak, ransomware, lost device, misdirected email or unauthorised access affecting such data. Arabic triggers, in a Saudi PDPL context only: تسرب البيانات الشخصية، تسرب بيانات، تسريب بيانات، اختراق البيانات الشخصية، انتهاك الخصوصية، الإشعار عن التسرب."
 license: CC-BY-4.0
 metadata:
-  version: "0.3.1"
+  version: "0.4.0"
   sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Rules Governing the National Register of Controllers (July 2024); SDAIA Personal Data Breach Incidents Procedural Guide Issue 1.0 (Oct 2024); sector reporting rules verified 2026-12-07: SAMA Cyber Security Framework 1.0 (May 2017) and IT Governance Framework (Nov 2021), CMA Cybersecurity Guidelines for Capital Market Institutions, NCA ECC-2:2024 and Cybersecurity Violations schedule (Oct 2026), CST RT13 and RT08 (2nd versions, Oct 2023), Telecommunications and IT Act Art. 23(3); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"
@@ -32,7 +32,7 @@ Helps a controller respond to a personal data breach under the Saudi Personal Da
 
 - No link to Saudi Arabia (for example processing governed only by the GDPR, UAE law or another country's law, with no data subjects in the Kingdom): say this skill covers the Saudi PDPL only, do not present PDPL rules as applicable, and suggest consulting the applicable law. Give no article numbers, deadlines or authorities from other jurisdictions: say this skill does not cover them.
 - General security policy or controls review with no incident: say this skill is for incidents.
-- Records of processing or impact assessments: use pdpl-records-of-processing or pdpl-impact-assessment if available.
+- Records of processing or impact assessments: use pdpl-records-of-processing or pdpl-impact-assessment if available. Transfers outside the Kingdom with no incident, or data subject requests: use pdpl-transfers or pdpl-data-subject-requests if available. A breach of data held abroad stays here.
 - A request to confirm the organisation "is PDPL compliant": refuse to certify (see Hard rules).
 
 ## Inputs to ask for

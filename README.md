@@ -1,11 +1,11 @@
 # NDI and PDPL skills for Saudi data governance
 
-Four agent skills for data management offices, privacy officers and consultants in Saudi Arabia, in Arabic or English. One, `saudi-ndi`, works with SDAIA's National Data Index in three modes: it checks an evidence document before upload, plans the evidence for a target level and runs a gap assessment. Three work with the Personal Data Protection Law: they draft records of processing, triage a personal data breach and draft an impact assessment.
+Six agent skills for data management offices, privacy officers and consultants in Saudi Arabia, in Arabic or English. One, `saudi-ndi`, works with SDAIA's National Data Index in three modes: it checks an evidence document before upload, plans the evidence for a target level and runs a gap assessment. Five work with the Personal Data Protection Law: they draft records of processing, triage a personal data breach, draft an impact assessment, assess a transfer of personal data outside the Kingdom and handle a data subject's request.
 
 | Rules covered | Version | Verified against the official text |
 |---|---|---|
 | SDAIA, National Data Index (NDI, «المؤشر الوطني للبيانات», «نضيء»), English and Arabic editions, with the NDMO Data Management and Personal Data Protection Standards it cites | NDI 2.0 (November 2026); standards 1.5 (January 2021) | 6 December 2026 |
-| Personal Data Protection Law, its Implementing Regulation and SDAIA's related regulations and guidelines; the 2026 draft amendments are flagged, not applied | In force on 4 December 2026 | 4 December 2026 |
+| Personal Data Protection Law, its Implementing Regulation and SDAIA's related regulations and guidelines; the 2026 draft amendments are flagged, not applied | In force on 4 December 2026 | 4 December 2026 (7 December 2026 for the transfers and data subject requests skills) |
 
 The skills cite the source of every requirement they apply: the NDI question, level, specification and page, or the article and paragraph of the Law or Regulation. The `saudi-ndi` skill carries the acceptance evidence and acceptance criteria for all 42 maturity questions and 252 levels, so you do not need to attach the NDI document. The skills are plain Markdown in the open [Agent Skills](https://agentskills.io) format, run no code and fetch nothing. They are maintained by [Goava](https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills), a Saudi data management software company.
 
@@ -13,14 +13,16 @@ The skills cite the source of every requirement they apply: the NDI question, le
 
 [Install](#install) · [Sources](#sources-and-versions) · [Evaluation cases](evals/README.md)
 
-## The four skills
+## The six skills
 
 | Plugin | Skill | What it does |
 |---|---|---|
 | `saudi-ndi` | [`saudi-ndi`](plugins/saudi-ndi/skills/saudi-ndi/SKILL.md) | One skill with three modes. **Check:** Reviews a draft evidence document against the acceptance criteria for its maturity question and level and against the submission rules (approval under the authority matrix, current version, naming, formats, size). Lists what is missing; the verdict is about that evidence item only. **Plan:** For each question and target level: the cumulative evidence list and what each item must show, related specifications, file names, owners, approvers and a deadline plan worked back from the filling window's close. **Gap assessment:** Interviews you domain by domain, checks what exists against each level's acceptance evidence, estimates the level of each question, lists specification gaps by priority, and outputs a gap register and roadmap. Results are internal estimates per question with counts only: no score, percentage or band. |
-| `saudi-pdpl` | [`pdpl-records-of-processing`](plugins/saudi-pdpl/skills/pdpl-records-of-processing/SKILL.md) | Interviews you about a processing activity and produces record-of-processing (RoPA) entries with the fields the Implementing Regulation requires, each followed by a processing activity card that the other two PDPL skills can reuse. |
+| `saudi-pdpl` | [`pdpl-records-of-processing`](plugins/saudi-pdpl/skills/pdpl-records-of-processing/SKILL.md) | Interviews you about a processing activity and produces record-of-processing (RoPA) entries with the fields the Implementing Regulation requires, each followed by a processing activity card that the other PDPL skills can reuse. |
 | `saudi-pdpl` | [`pdpl-breach-triage`](plugins/saudi-pdpl/skills/pdpl-breach-triage/SKILL.md) | Triages a personal data breach: harm test, the 72-hour clock, draft notices to SDAIA and to data subjects, and an incident record. Lists the verified reporting duties to sector regulators (SAMA, CMA, NCA, CST) next to SDAIA's. Reuses a pasted processing activity card and flags any contradiction with it. |
 | `saudi-pdpl` | [`pdpl-impact-assessment`](plugins/saudi-pdpl/skills/pdpl-impact-assessment/SKILL.md) | Screens whether an impact assessment (DPIA) is required, then drafts one with the required minimum elements and a risk register. Reuses a pasted processing activity card and flags any contradiction with it. |
+| `saudi-pdpl` | [`pdpl-transfers`](plugins/saudi-pdpl/skills/pdpl-transfers/SKILL.md) | Assesses a transfer or disclosure of personal data to a party outside the Kingdom: purpose, the three conditions, exemptions with appropriate safeguards, onward transfers and whether a transfer risk assessment is required. Produces a worksheet marking each condition evidenced, not evidenced or unknown, with questions for a qualified reviewer. Never says a transfer is lawful or a country adequate, and never drafts contractual clauses. |
+| `saudi-pdpl` | [`pdpl-data-subject-requests`](plugins/saudi-pdpl/skills/pdpl-data-subject-requests/SKILL.md) | Handles a data subject's request (to be informed, access, a copy, correction, destruction, withdrawal of consent, stopping marketing): the right, the deadline with the dates worked out, limits and refusal grounds as the texts word them, a request log entry, a decision worksheet and a draft response in Arabic and English. Sends nothing. |
 
 ## Example prompts
 
@@ -35,6 +37,8 @@ The skills cite the source of every requirement they apply: the NDI question, le
 - «اكتشفنا صباح اليوم أن ملف إكسل يحتوي على أسماء وأرقام هويات 3,000 عميل أُرسل بالخطأ إلى جهة خارجية. ما الخطوات والمدد؟ وجهّز مسودة الإشعار لسدايا.»
 - "We are launching CCTV with facial recognition at our branches. Do we need an impact assessment under the PDPL? If so, draft it with a risk register."
 - "A laptop with an encrypted disk was stolen last night. Do we have to notify SDAIA within 72 hours?"
+- "Our HR system will move to a cloud provider's data centre in Germany, with support staff in India. What do we need to check under the PDPL before we go live?"
+- «تلقينا عبر البريد الإلكتروني يوم 3 نوفمبر طلباً من عميل يريد نسخة من جميع بياناته الشخصية لدينا. ما المدة المتاحة للرد؟ وجهّز مسودة الرد.»
 
 ## Install
 
@@ -73,7 +77,7 @@ From 0.3.0 the three NDI skills `ndi-evidence-check`, `ndi-evidence-plan` and `n
 
 ### Download a skill
 
-Each [release](https://github.com/GoavaTech/ndi-pdpl-skills/releases/latest) from 0.1.1 onwards has a zip of every skill among its assets, named after the skill and the version, for example `saudi-ndi-<version>.zip` (the `saudi-ndi` skill) or `pdpl-breach-triage-<version>.zip`. Each zip holds one skill folder with its `SKILL.md`, its `references/` folder and a copy of `NOTICE`. The asset `saudi-ndi-plugin-<version>.zip` holds the whole `saudi-ndi` plugin folder with its one skill, and `saudi-pdpl-plugin-<version>.zip` the `saudi-pdpl` plugin folder with its three skills.
+Each [release](https://github.com/GoavaTech/ndi-pdpl-skills/releases/latest) from 0.1.1 onwards has a zip of every skill among its assets, named after the skill and the version, for example `saudi-ndi-<version>.zip` (the `saudi-ndi` skill) or `pdpl-breach-triage-<version>.zip`. Each zip holds one skill folder with its `SKILL.md`, its `references/` folder and a copy of `NOTICE`. The asset `saudi-ndi-plugin-<version>.zip` holds the whole `saudi-ndi` plugin folder with its one skill, and `saudi-pdpl-plugin-<version>.zip` the `saudi-pdpl` plugin folder with its five skills.
 
 To build a skill zip yourself, zip one skill folder, for example `plugins/saudi-ndi/skills/saudi-ndi`, so that the zip contains the folder `saudi-ndi` with `SKILL.md` inside it.
 
@@ -86,7 +90,7 @@ To build a skill zip yourself, zip one skill folder, for example `plugins/saudi-
 
 ### `npx skills` and GitHub CLI
 
-[`npx skills`](https://github.com/vercel-labs/skills) (needs Node.js) and [`gh skill`](https://cli.github.com/manual/gh_skill) (GitHub CLI, in preview) find the four skills under `plugins/*/skills/` and install them for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents:
+[`npx skills`](https://github.com/vercel-labs/skills) (needs Node.js) and [`gh skill`](https://cli.github.com/manual/gh_skill) (GitHub CLI, in preview) find the six skills under `plugins/*/skills/` and install them for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents:
 
 ```
 npx skills add GoavaTech/ndi-pdpl-skills
@@ -157,9 +161,9 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 Check with `gemini skills list`. Install verified with Gemini CLI 0.72.0, before the plugin folders were renamed in 0.2.2.
 
-## What version 0.3.1 contains
+## What version 0.4.0 contains
 
-Four skills in two plugins, their reference files, 42 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon in the `saudi-pdpl` plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source (the repository root for `LICENSE` and `NOTICE`, `shared/pdpl/` for the PDPL references) and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
+Six skills in two plugins, their reference files, 54 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon in the `saudi-pdpl` plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source (the repository root for `LICENSE` and `NOTICE`, `shared/pdpl/` for the PDPL references) and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
 
 ## Sources and versions
 
@@ -173,7 +177,7 @@ Four skills in two plugins, their reference files, 42 [evaluation cases](evals/R
 | PDPL (breach triage: sector reporting) | SAMA Cyber Security Framework 3.3.15 (1.0, May 2017) and IT Governance Framework 3.3.8 (November 2021); CMA Cybersecurity Guidelines for Capital Market Institutions 4.3.7; NCA ECC-2:2024 and Cybersecurity Violations schedule (October 2026); CST RT13 and RT08 (second versions, October 2023); Telecommunications and IT Act, Art. 23(3) | verified 7 December 2026 |
 | PDPL | Draft amendments to the Implementing Regulation (public consultation 6 October to 5 November 2026), from a published law-firm summary | **not in force**; flagged only |
 
-The NDI content was verified on 6 December 2026 against the English and Arabic editions of NDI v2.0, and the PDPL content on 4 December 2026. Each skill states its verification date and warns the user when the conversation is more than six months later. The NDI reference files restate SDAIA's level descriptions, acceptance evidence and acceptance criteria in close paraphrase, with SDAIA's own words in quotation marks; SDAIA's document remains the authority, and if SDAIA issues a newer edition you can attach it and the skills follow it. That material is SDAIA's and is not covered by Goava's licence: see [NOTICE](NOTICE).
+The NDI content was verified on 6 December 2026 against the English and Arabic editions of NDI v2.0, and the PDPL content on 4 December 2026 (the transfers and data subject requests skills on 7 December 2026). Each skill states its verification date and warns the user when the conversation is more than six months later. The NDI reference files restate SDAIA's level descriptions, acceptance evidence and acceptance criteria in close paraphrase, with SDAIA's own words in quotation marks; SDAIA's document remains the authority, and if SDAIA issues a newer edition you can attach it and the skills follow it. That material is SDAIA's and is not covered by Goava's licence: see [NOTICE](NOTICE).
 
 ## Human review
 
