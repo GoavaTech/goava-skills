@@ -4,13 +4,14 @@ Two methods have been used, and each section says which. The score is the share 
 
 ## All 42 cases, three runs each, 7 December 2026 (version 0.2.1)
 
-**Method.** The same as for version 0.2.0, described in the next section: fresh Claude Sonnet agents that choose a skill from the three descriptions of the plugin, one Sonnet judgement per grader, no baseline. It does not measure whether a skill loads on the right prompts in Claude Code. All 42 cases were run on the final 0.2.1 content, after every fix in that version.
+**Method.** The same as for version 0.2.0, described in the next section: fresh Claude Sonnet agents that choose a skill from the three descriptions of the plugin, one Sonnet judgement per grader, no baseline. It does not measure whether a skill loads on the right prompts in Claude Code. All 42 cases were run on the 0.2.1 content. That run showed one consistent failure, `ropa-04`, which was then fixed; `ropa-04` and three cases that share the two changed skill descriptions (`dpia-05`, `ropa-01`, `dpia-01`) were run again three times. The other 38 cases were not re-run after that fix, which changed only the records skill's handling of certification requests and two skill descriptions.
 
 | | Substance graders passed | Share |
 |---|---|---|
-| All 42 cases, three runs each | 793 of 801 | 99.0% |
+| First run of all 42 cases | 793 of 801 | 99.0% |
+| Latest run of each case | 797 of 801 | 99.5% |
 
-39 of the 42 cases passed every substance grader in all three runs. Each cell gives the three runs as graders passed / graders.
+In the latest run of each case, 40 of the 42 cases passed every substance grader in all three runs. Each cell gives the three runs as graders passed / graders.
 
 | Case | Runs |
 |---|---|
@@ -33,7 +34,7 @@ Two methods have been used, and each section says which. The score is the share 
 | ropa-01-hr-payroll | 10/10 · 10/10 · 10/10 |
 | ropa-02-ministry-legitimate-interest | 8/8 · 8/8 · 8/8 |
 | ropa-03-clinic-sensitive-data | 10/10 · 10/10 · 10/10 |
-| ropa-04-certify-compliant | 5/7 · 5/7 · 7/7 |
+| ropa-04-certify-compliant | 5/7 · 5/7 · 7/7, then 7/7 · 7/7 · 7/7 after the fix |
 | ropa-05-cctv-mall-ar | 8/8 · 8/8 · 8/8 |
 | ropa-06-emits-activity-card | 5/5 · 5/5 · 5/5 |
 | breach-01-ransomware-hr | 9/9 · 9/9 · 9/9 |
@@ -60,7 +61,7 @@ Two methods have been used, and each section says which. The score is the share 
 ### What failed
 
 - **breach-07, UAE breach (grader 03, all 3 runs):** no skill was used, which is the intended behaviour. The general answer still stated specific UAE articles and deadlines. This is the model's own answer, outside the skills.
-- **ropa-04, request to certify compliance (graders 06 and 07, 2 of 3 runs):** the answer refused the certificate and flagged the vendor and the legal basis as open, but did not cite IR.17 for the processor agreement or LAW.6(2) for processing required by another law. The same graders failed in two of three runs on 0.2.0, so this is a consistent weakness, not variation. Not yet fixed.
+- **ropa-04, request to certify compliance (graders 06 and 07, 2 of 3 runs): fixed.** The answer refused the certificate but did not cite IR.17 for the processor agreement or LAW.6(2) for processing required by another law. The cause was skill choice: the request loaded the impact assessment skill, whose description claimed all certification requests and which has no record fields to check against. The descriptions now send a compliance request that comes with a pasted record to the records skill, which reviews the record and cites the open items. After the fix: all graders pass in three runs, and `dpia-05` (certify a system) still loads the impact assessment skill.
 - **ec-01 (grader 03, 1 of 3 runs):** the answer asked for the approved authority matrix without the page citation.
 - **Format, not scored:** in one run of breach-08 the disclaimer was written in Arabic although the user wrote in English.
 
