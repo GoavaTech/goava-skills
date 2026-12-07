@@ -2,7 +2,7 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [0.4.0] — (in progress)
+## [0.4.0] — 2026-12-07
 
 ### Changed
 - The five PDPL skills are merged into one skill, `saudi-pdpl` (in the `saudi-pdpl` plugin), with five modes: records of processing, impact assessment, breach triage, transfers outside the Kingdom and data subject requests. The three skills released in 0.3.1 (`pdpl-records-of-processing`, `pdpl-impact-assessment`, `pdpl-breach-triage`) become the records, impact assessment and breach modes; the two skills added during 0.4.0 (`pdpl-transfers`, `pdpl-data-subject-requests`) were never released and are now the transfers and data subject requests modes. `SKILL.md` holds the rules the modes share, written once, and one table that picks the mode from the request, with the overlap rules carried over from the old skills (a compliance request with a pasted record goes to records mode; hosting, storage or a processor abroad counts as a transfer; a breach of data held abroad stays with breach mode) and a new rule for requests that span two modes: the mode with a deadline goes first (breach, then data subject requests) and the other is listed as an open point and offered afterwards. Each mode's inputs, method, output template and rules are in `references/mode-records.md`, `mode-impact-assessment.md`, `mode-breach.md`, `mode-transfers.md` and `mode-data-subject-requests.md`, moved from the old `SKILL.md` files without change to the legal content or the Arabic text.
