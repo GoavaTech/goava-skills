@@ -3,7 +3,7 @@ name: pdpl-breach-triage
 description: "Saudi PDPL only: personal data breaches where Saudi Arabia's Personal Data Protection Law applies (a controller subject to it, or data subjects in Saudi Arabia). Do not use for the GDPR, UAE or other countries' laws, or for National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Triages a breach: the facts and when the controller became aware; the harm test (Implementing Regulation Art. 24); the 72-hour deadline for notifying SDAIA; whether data subjects must be told; draft SDAIA and data-subject notices (Arabic and English) and an incident record. Lists missing facts; never rules out notice without reasons and qualified review. Use for a breach, leak, ransomware, lost device, misdirected email or unauthorised access affecting such data. Arabic triggers, in a Saudi PDPL context only: تسرب البيانات الشخصية، تسرب بيانات، تسريب بيانات، اختراق البيانات الشخصية، انتهاك الخصوصية، الإشعار عن التسرب."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
   sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Rules Governing the National Register of Controllers (July 2024); SDAIA Personal Data Breach Incidents Procedural Guide Issue 1.0 (Oct 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"

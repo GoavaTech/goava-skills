@@ -2,6 +2,18 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.1.3] — 2026-12-07
+
+### Changed
+- All six skills: outputs no longer end with a "Maintained by Goava" footer line and link, in response to feedback from an outside reviewer. Every answer still ends with the disclaimer line, unchanged. The rule "Goava appears only in the footer line" is replaced by a rule that outputs do not name Goava or promote any product or service. The footer line is removed from the output templates, from the fixed Arabic lines in `terms-ar.md` and `pdpl-basics.md`, and from SECURITY.md.
+- Evaluation cases: the `fmt-footer` graders are replaced by `fmt-no-promotion` graders (no Goava mention, no goava.sa link, no promotion), and the three should-not-apply cases check that the answer carries no Goava mention.
+
+### Added
+- `shared/`: the single source of each reference file copied into several skills (`shared/ndi/`, `shared/pdpl/`); the root `LICENSE` and `NOTICE` remain the sources of their copies.
+- `scripts/maintain.py` (Python standard library only, outside the plugins): `sync` copies the sources to every skill, `check` lists any copy that differs or is missing, `lint` runs structural checks (skill front matter, description length, one version across manifests and skills, plugin file types and sizes, no symbolic links).
+- `.github/workflows/check.yml`: runs `check` and `lint` on pull requests and on `main`, with read-only permissions.
+- CONTRIBUTING.md explains the sources, the sync and the checks. The plugins remain Markdown only; SECURITY.md and the READMEs name the one maintenance script outside them.
+
 ## [0.1.2] — 2026-12-06
 
 ### Changed

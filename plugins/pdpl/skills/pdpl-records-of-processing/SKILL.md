@@ -3,7 +3,7 @@ name: pdpl-records-of-processing
 description: "Saudi PDPL only: processing where Saudi Arabia's Personal Data Protection Law applies (an organisation subject to it, or data subjects in Saudi Arabia). Do not use for GDPR records, other countries' laws, or National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Builds record-of-processing (RoPA) entries: interviews the user one processing activity at a time and drafts entries with every field required by Implementing Regulation Art. 33 and PDPL Art. 31, plus guidance fields from SDAIA's records guideline. Checks the legal basis, flags sensitive data, processors and transfers outside the Kingdom, flags when an impact assessment is needed, and lists gaps. Use when such an organisation asks for a record of processing activities, RoPA, processing register or PDPL data inventory. Arabic triggers, in a Saudi PDPL context only: سجل أنشطة معالجة البيانات الشخصية، سجلات أنشطة المعالجة، سجل المعالجة، المسوغ النظامي."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
   sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Regulation on Personal Data Transfer outside the Kingdom v2.0 (Aug 2024); SDAIA Personal Data Processing Activities Records Guideline v1.0 (Aug 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"

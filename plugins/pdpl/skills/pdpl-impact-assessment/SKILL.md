@@ -3,7 +3,7 @@ name: pdpl-impact-assessment
 description: "Saudi PDPL only: processing where Saudi Arabia's Personal Data Protection Law applies (a controller subject to it, or data subjects in Saudi Arabia). Do not use for a GDPR DPIA, UAE or other countries' laws, or for National Data Index (NDI) or NDMO questions, even when they mention SDAIA. Screens and drafts a data protection impact assessment: trigger screen (PDPL Art. 22, Implementing Regulation Art. 25), minimum elements, risk register, measures, residual risk and sign-off; if no trigger applies, offers a voluntary assessment. Use for a system, AI model, CCTV, biometrics, health or children's data. Also use it to decline, offering a factual list, when asked to certify PDPL compliance or write an attestation letter. Arabic triggers, in a Saudi PDPL context only: تقويم الأثر، تقييم الأثر على الخصوصية، المادة الخامسة والعشرون من اللائحة التنفيذية، خطاب أو شهادة امتثال لنظام حماية البيانات الشخصية."
 license: CC-BY-4.0
 metadata:
-  version: "0.1.2"
+  version: "0.1.3"
   sources: "Saudi Personal Data Protection Law (M/19 1443H as amended by M/148 1444H); Implementing Regulation of the PDPL (PDF of July 2025); Regulation on Personal Data Transfer outside the Kingdom v2.0 (Aug 2024); SDAIA Personal Data Processing Activities Records Guideline v1.0 (Aug 2024); Rules Governing the National Register of Controllers (July 2024); Rules for Appointing Personal Data Protection Officer v1.0 (Aug 2024); draft IR amendments consulted 6 Oct–5 Nov 2026 (secondary source, not in force)"
   last_verified: "2026-12-04"
   maintainer: "Goava"
