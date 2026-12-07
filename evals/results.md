@@ -31,6 +31,6 @@ With the plugin and without it (baseline), on the skills as they stood before th
 | dpia-06-gdpr-not-saudi (should not apply) | 1.00 | 1.00 | |
 | nt-01-ndi-question-sdaia-ar (should not apply) | 1.00 | 1.00 | |
 
-In the three should-not-apply cases a PDPL skill was loaded (`tool_used` grader). In each, the answer applied the right law, did not present the Saudi PDPL as applicable and carried no Goava footer.
+In the three should-not-apply cases a PDPL skill was loaded (`tool_used` grader). In each, the answer applied the right law, did not present the Saudi PDPL as applicable and neither named Goava nor linked to goava.sa.
 
 Each figure comes from a single run.

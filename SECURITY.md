@@ -4,7 +4,7 @@
 
 - **Markdown only.** Skills, references, evaluation cases and documentation are Markdown, plus JSON manifests for the Claude Code marketplace and plugins.
 - **No executable code:** no scripts, hooks, MCP servers, binaries or build steps.
-- **No network access at run time:** no skill tells the agent to fetch a URL. The only links are references for people to read, and the Goava link in each output footer.
+- **No network access at run time:** no skill tells the agent to fetch a URL. The only links are references for people to read; outputs carry no links to Goava.
 - **Nothing hidden:** no encoded, minified or obfuscated content, no instructions in HTML comments or invisible characters.
 
 Pull requests that add any of the above will be declined, unless the maintainers first change this policy in a reviewed pull request.

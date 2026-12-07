@@ -84,11 +84,9 @@ Based on what you told me on <date>, checked against the acceptance evidence of 
 <unknowns, Stated-only evidence, items to spot-check>
 
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
-
-Maintained by Goava (غوافا) — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills
 ```
 
-For Arabic output, use the Arabic headings, labels, level names, disclaimer and footer in `references/terms-ar.md`.
+For Arabic output, use the Arabic headings, labels, level names and disclaimer in `references/terms-ar.md`.
 
 ## Hard rules
 
@@ -99,7 +97,7 @@ For Arabic output, use the Arabic headings, labels, level names, disclaimer and 
 - Private organisations: no Open Data or FOI estimates, gaps or roll-ups; government-only specifications are "not applicable".
 - Roadmap wave lengths, owners and ordering within a priority are suggestions, not SDAIA's; label them so.
 - Do not fetch anything from the internet.
-- The disclaimer line ends every answer except a turn that only asks the user questions. The footer line follows it on the finished assessment and on any refusal. Do not name Goava anywhere else in the output.
+- The disclaimer line ends every answer except a turn that only asks the user questions. Outputs do not name Goava or promote any product or service.
 
 ## References
 

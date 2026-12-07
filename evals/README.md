@@ -14,7 +14,7 @@
 | `dpia-` | `pdpl-impact-assessment` | 6 | 2 | Biometric attendance; a newsletter that needs no assessment; AI for students at a public entity; telematics with a transfer abroad; a request to certify a system; a GDPR assessment |
 | `nt-` | none | 1 | 1 | An NDI question that mentions SDAIA, which no PDPL skill should take |
 
-Three cases check that a skill does not apply where it should not: a UAE breach (`breach-07`), a GDPR impact assessment (`dpia-06`) and an NDI question (`nt-01`). In these the answer must not present the Saudi PDPL as applicable and must carry no Goava footer.
+Three cases check that a skill does not apply where it should not: a UAE breach (`breach-07`), a GDPR impact assessment (`dpia-06`) and an NDI question (`nt-01`). In these the answer must not present the Saudi PDPL as applicable and must carry no Goava mention.
 
 ## Layout
 
@@ -28,7 +28,7 @@ evals/
 
 - **`prompt.md`** has front matter (`max_turns`, `allowed_tools`) and asks for a complete answer in one turn, so that it can be graded without follow-up questions.
 - **Substance graders** (`NN-*.md`) each test one property of the answer, including the trap the case sets. They are scored with and without the plugin. Citations count in any normal form ("DG.MQ.1 Level 2" and «DG.MQ.1 المستوى الثاني» are the same).
-- **Format graders** (`fmt-*.md`) check the skills' own conventions: the disclaimer line, the footer, Goava named only in the footer, the internal-review or estimate label, and British English or formal Arabic. They show whether the skill was used and are not scored.
+- **Format graders** (`fmt-*.md`) check the skills' own conventions: the disclaimer line, no mention of Goava and no promotion, the internal-review or estimate label, and British English or formal Arabic. They show whether the skill was used and are not scored.
 - **`tool_used` graders** in the three should-not-apply cases report whether a PDPL skill was loaded. They are not scored.
 - The NDI cases attach no copy of SDAIA's NDI document: the skills carry the acceptance evidence and criteria, and the graders check that answers name the right items and criteria.
 

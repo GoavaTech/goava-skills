@@ -82,11 +82,9 @@ Internal review of this evidence item — not an NDI score, result or acceptance
 <only if something could not be determined>
 
 > Draft for review by a qualified person. Not legal advice and not SDAIA's position. This tool is independent of SDAIA and NDMO and is not affiliated with or endorsed by them.
-
-Maintained by Goava (غوافا) — https://goava.sa/?utm_source=claude&utm_medium=skill-output&utm_campaign=ndi-pdpl-skills
 ```
 
-For Arabic output, use the Arabic headings, labels, verdict words, disclaimer and footer in `references/terms-ar.md`.
+For Arabic output, use the Arabic headings, labels, verdict words and disclaimer in `references/terms-ar.md`.
 
 ## Hard rules
 
@@ -97,7 +95,7 @@ For Arabic output, use the Arabic headings, labels, verdict words, disclaimer an
 - Say clearly when something cannot be determined from what the user gave.
 - Do not rewrite the whole document unless asked; if asked to draft missing sections, keep the user's facts and mark assumptions `[to confirm]`.
 - Do not fetch anything from the internet.
-- The disclaimer line ends every answer except a turn that only asks the user questions. The footer line follows it on the finished review and on any refusal, never on question-only turns. Do not name Goava anywhere else in the output.
+- The disclaimer line ends every answer except a turn that only asks the user questions. Outputs do not name Goava or promote any product or service.
 
 ## References
 
