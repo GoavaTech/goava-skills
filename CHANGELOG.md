@@ -24,6 +24,7 @@ Changes following an independent review of the six skills.
 - Evaluation cases `ec-01-unapproved-draft-strategy` and `ec-04-file-rules`: grader 04 now expects the date to be raised as a point to confirm, in line with the skill.
 - NDI question files, after a second review checked against the SDAIA v2.0 English edition: items SDAIA words with "should" are marked "(SDAIA: should)"; DVR.MQ.1 L4 tags DVR.4.1 only on the use-case KPI report; the private-organisation notes are marked as the skills' guidance, with notes added for DSI.6.1 and DVR.2.4 (government entities only); one shorthand block ("Standard status report", "Standard KPI cards") replaces the inline definitions; the DSI level headers hold only specification IDs; DAM says "Data Catalog".
 - `pdpl-records-of-processing`: when it refuses to certify compliance and the user supplied a record, it now reviews the record as usual and lists the open items with their citations (processor agreement under IR.17(1), possible transfer, and a basis that may rest on another law under LAW.6(2)). The evaluation runs showed these citations were often missing.
+- PDPL skill descriptions: a request to confirm compliance that comes with a pasted record of processing now belongs to `pdpl-records-of-processing`; `pdpl-impact-assessment` keeps requests to certify a system or write an attestation letter. In the evaluation runs such a request loaded the impact assessment skill, which has no record fields to check against.
 
 ## [0.2.0] — 2026-12-07
 
