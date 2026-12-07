@@ -2,7 +2,10 @@
 Arabic domain name: «جودة البيانات». 4 questions; the NDMO standard has 4 controls and 13 specifications in this domain.
 Sources: SDAIA, *National Data Index*, v2.0, November 2026, English and Arabic editions (PDF page numbers, equal to the printed page numbers in the English edition); NDMO, *Data Management and Personal Data Protection Standards*, v1.5, January 2021 (priorities and scope). For every level this file gives what the level means (Appendix I) and each acceptance evidence item with what its acceptance criteria require (Appendix II), in SDAIA's order. The items follow SDAIA's English edition closely but are Goava's paraphrase; words in quotation marks are SDAIA's own. The NDI text is SDAIA's material (see NOTICE). If the user attaches a newer edition of the NDI, that edition overrides this file.
 
-Entry format: `Lx Name · specs · EN pages (App I, App II) · changed in v2.0 · builds on`, then **Meaning** (Appendix I's level description) and **Evidence**: each acceptance evidence item, its specification in square brackets, and after "must show:" what the acceptance criteria require. "Builds on Lx" ("Everything for Lx, plus") means Appendix I makes the level cumulative: it needs everything for the level below as well. "Changed in v2.0: <parts>" marks a level that SDAIA changed in substance between NDI v1.1 and v2.0, and names the parts that changed: description (Appendix I level description), acceptance evidence (Appendix I) or acceptance criteria (Appendix II). Changes of wording only, or only of the regulatory reference (for example "NDMO" becoming "SDAIA"), are not flagged. The related specifications did not change in any level. All 252 levels were compared with v1.1 on 6 December 2026: a level without the flag did not change in substance.
+Entry format: `Lx Name · specs · EN pages (App I, App II) · changed in v2.0 · builds on`, then **Meaning** (Appendix I's level description) and **Evidence**: each acceptance evidence item, its specification in square brackets, and after "must show:" what the acceptance criteria require. Where SDAIA words the requirement to provide an item with "should" rather than "must" or "shall", the item is marked "(SDAIA: should)". "Should" inside an item that SDAIA otherwise words with "must" is not marked; for example, every KPI report's "The report should also include:" before the improvement recommendations and supporting documents. "Builds on Lx" ("Everything for Lx, plus") means Appendix I makes the level cumulative: it needs everything for the level below as well. "Changed in v2.0: <parts>" marks a level that SDAIA changed in substance between NDI v1.1 and v2.0, and names the parts that changed: description (Appendix I level description), acceptance evidence (Appendix I) or acceptance criteria (Appendix II). Changes of wording only, or only of the regulatory reference (for example "NDMO" becoming "SDAIA"), are not flagged. The related specifications did not change in any level. All 252 levels were compared with v1.1 on 6 December 2026: a level without the flag did not change in substance.
+
+Shorthand used below (each expands to the full list wherever it appears):
+- **Standard KPI cards** — one card per indicator, each with: name/code; owner; coordinator; description; objective measured (naming the specification or process it belongs to); formula; unit (e.g. %, number); baseline; target; measurement frequency (monthly/quarterly/half-yearly/yearly); data sources; collection method (manual/automated); polarity (+ means higher is better, − means lower is better); current value against target; status (e.g. achieved/delayed/not achieved). The report must also give improvement recommendations drawn from actual values and attach the source documents for the data used.
 
 ## DQ.MQ.1 — Data quality plan
 Pages: EN edition App I pp. 33–34, App II pp. 130–133 · AR edition App I p. 31, App II pp. 118–120.
@@ -23,17 +26,17 @@ Question (paraphrase): Has the entity drawn up, and is it carrying out, a DQ pla
   - DQ implementation plan [DQ.1.2] — must show: recent; approved by the entity's authority holder; aimed at improving the entity's data; roadmap of activities and milestones for putting DQ management in place, covering at least what this domain's specifications need; resources and budget assigned to delivering the plan.
 
 ### L3 Activated · specs: — · EN App I p. 33, App II p. 131 · changed in v2.0: acceptance criteria · builds on L2
-Private organisations: part of this level relies on SDAIA's National Register of Data Quality Challenges, a national platform; treat that part as optional / not applicable.
+Private organisations (the skills' guidance, not SDAIA's text): part of this level relies on SDAIA's National Register of Data Quality Challenges, a national platform; treat that part as optional / not applicable.
 - Meaning: The plan and roadmap are being carried out, and DQ roles and responsibilities are clearly set in line with the Data Management Organization structure.
 - Evidence: Everything for L2, plus:
-  - DQ plan implementation status report — must show: up to date and approved; covers plan and roadmap; where every initiative or project stands (started / in progress / completed / delayed) with reasons for delays or obstacles; percentage progress of activities and milestones, naming what has actually been done; proof of progress (e.g. reports, photos, documents, meeting minutes); the DQ challenges identified and the processes to deal with them on a set timeline, coordinated with SDAIA and recorded in the "National Register of Data Quality Challenges" (held on the National Data Governance Platform), as Royal Court Circular No. 94115 (25/11/1447 AH) requires. (All items except the last, the DQ-challenges item, are the "standard status-report contents".)
+  - DQ plan implementation status report — must show: up to date and approved; covers plan and roadmap; where every initiative or project stands (started / in progress / completed / delayed) with reasons for delays or obstacles; percentage progress of activities and milestones, naming what has actually been done; proof of progress (e.g. reports, photos, documents, meeting minutes); the DQ challenges identified and the processes to deal with them on a set timeline, coordinated with SDAIA and recorded in the "National Register of Data Quality Challenges" (held on the National Data Governance Platform), as Royal Court Circular No. 94115 (25/11/1447 AH) requires.
   - DQ roles and responsibilities report — must show: up to date and approved; how far the defined DQ roles are in place; the DQ roles of Data Stewards; their responsibilities in DQ operations; list of employees assigned to the DQ roles.
   - Report on resources for the DQ plan — must show: up to date and approved; current state of the resources allocated; the people, processes and tools needed for DQ activities.
 
 ### L4 Managed · specs: — · EN App I p. 33, App II pp. 131–132 · changed in v2.0: acceptance criteria · builds on L3
 - Meaning: Delivery of the DQ plan and activities is tracked against KPIs set in advance.
 - Evidence: Everything for L3, plus:
-  - DQ plan KPI monitoring report — must show: up to date; approved by the authority holder; how effectively the plan is being delivered; KPIs including at least DQ plan effectiveness, DQ challenges, and total time to resolve DQ challenges against target timelines; one card per KPI with at least: name/code, owner, coordinator, description, objective measured (naming the specification or process it belongs to), formula, unit, baseline, target, measurement frequency (monthly / quarterly / twice-yearly / yearly), data sources, collection method (manual/automated), polarity (+/-), current value against target, status (achieved / delayed / not achieved etc.); the report also gives improvement recommendations drawn from actual values and supporting documents for the data used. (Called "standard KPI cards" below.)
+  - DQ plan KPI monitoring report — must show: up to date; approved by the authority holder; how effectively the plan is being delivered; KPIs including at least DQ plan effectiveness, DQ challenges, and total time to resolve DQ challenges against target timelines; one card per KPI with at least: name/code, owner, coordinator, description, objective measured (naming the specification or process it belongs to), formula, unit, baseline, target, measurement frequency (monthly / quarterly / twice-yearly / yearly), data sources, collection method (manual/automated), polarity (+/-), current value against target, status (achieved / delayed / not achieved etc.); the report also gives improvement recommendations drawn from actual values and supporting documents for the data used.
 
 ### L5 Pioneer · specs: — · EN App I p. 34, App II p. 133 · changed in v2.0: acceptance criteria · builds on L4
 - Meaning: The plan and activities are watched regularly for optimisation and improvement, and DQ management is built into the data lifecycle and the Software Development Lifecycle (SDLC).
@@ -76,7 +79,7 @@ Question (paraphrase): Has the entity built and applied practices that manage an
 ### L4 Managed · specs: DQ.3.2 · EN App I pp. 35–36, App II pp. 136–138 · builds on L3
 - Meaning: Effectiveness of DQ practices is tracked with pre-defined KPIs; agreed DQ thresholds are monitored against pre-defined SLAs; the issue-resolution process is monitored for effectiveness.
 - Evidence: Everything for L3, plus:
-  - KPI monitoring report on DQ practices — must show: up to date; approved by the authority holder; KPIs covering at least: issues resolved against issues reported; issues resolved after their deadline; total time to produce a remediation plan for a newly found issue; total time to resolve an issue (root-cause fix); standard KPI cards (fields at DQ.MQ.1 L4).
+  - KPI monitoring report on DQ practices — must show: up to date; approved by the authority holder; KPIs covering at least: issues resolved against issues reported; issues resolved after their deadline; total time to produce a remediation plan for a newly found issue; total time to resolve an issue (root-cause fix); standard KPI cards.
   - DQ threshold monitoring report — must show: approved; threshold values for each DQ rule monitored and updated.
   - Issue-resolution process monitoring report [DQ.3.2] — must show: up to date and approved; at least the same four measures (resolved vs reported; resolved late; time to remediation plan; time to root-cause fix).
 
@@ -119,7 +122,7 @@ Question (paraphrase): Has the entity set up and applied practices to monitor it
 ### L4 Managed · specs: DQ.3.1 · EN App I pp. 37–38, App II pp. 140–141 · builds on L3
 - Meaning: DQ trends and reporting are tracked against pre-defined KPIs and set targets.
 - Evidence: Everything for L3, plus:
-  - DQ monitoring trends with KPIs [DQ.3.1] — must show: up to date; approved by the authority holder; how effectively monitoring is carried out; KPIs covering at least: issues reported through the implemented DQ rules; issues reported by Data Catalog users; number of DQ rules deployed; standard KPI cards (fields at DQ.MQ.1 L4).
+  - DQ monitoring trends with KPIs [DQ.3.1] — must show: up to date; approved by the authority holder; how effectively monitoring is carried out; KPIs covering at least: issues reported through the implemented DQ rules; issues reported by Data Catalog users; number of DQ rules deployed; standard KPI cards.
 
 ### L5 Pioneer · specs: — · EN App I p. 38, App II p. 141 · builds on L4
 - Meaning: Monitoring and reporting practices are reviewed periodically and improved as business and technical requirements change.
@@ -141,7 +144,7 @@ Question (paraphrase): Has the entity set DQ standards and definitions for its d
   - Existing list of data standards and definitions — must show: up to date and approved; the current DQ standards listed and the data definitions explained.
 
 ### L2 Defined · specs: — · EN App I pp. 38–39, App II p. 142
-Private organisations: identifying datasets for the National Data Catalog (NDC) is optional / not applicable; the internal definitions still apply.
+Private organisations (the skills' guidance, not SDAIA's text): identifying datasets for the National Data Catalog (NDC) is optional / not applicable; the internal definitions still apply.
 - Meaning: Definitions and standards exist for a set of domains or attributes, in line with the DQ dimensions; metadata definitions are given for all data attributes, consistent with the DQ definitions; the datasets whose metadata should go on the NDC are identified.
 - Evidence:
   - Data standards for data elements — must show: up to date and approved; the standards developed for data elements.
@@ -149,20 +152,20 @@ Private organisations: identifying datasets for the National Data Catalog (NDC) 
   - Datasets to be published on the NDC — must show: up to date and approved; the datasets identified for publication.
 
 ### L3 Activated · specs: — · EN App I p. 39, App II p. 142 · builds on L2
-Private organisations: onboarding and publishing to the National Data Catalog (NDC), a national platform, is optional / not applicable.
+Private organisations (the skills' guidance, not SDAIA's text): onboarding and publishing to the National Data Catalog (NDC), a national platform, is optional / not applicable.
 - Meaning: The entity is onboarded on the NDC and has populated its metadata definitions there; it develops and applies its own standards for entity-specific domains or attributes; it uploads metadata to the NDC as required.
 - Evidence: Everything for L2, plus:
   - Report on standards and definitions uploaded to the NDC — must show: up to date and approved; proof that the entity's data standards and definitions are published on the NDC.
   - Entity-specific list of applied definitions and standards — must show: up to date and approved; the approved entity-specific definitions and data standards.
 
 ### L4 Managed · specs: — · EN App I p. 39, App II pp. 142–143 · builds on L3
-Private organisations: the NDC-related part of the monitoring is optional / not applicable.
+Private organisations (the skills' guidance, not SDAIA's text): the NDC-related part of the monitoring is optional / not applicable.
 - Meaning: Data definitions and standardisation processes are reviewed and tracked through pre-defined KPIs.
 - Evidence: Everything for L3, plus:
-  - KPI monitoring report on definitions and standardisation — must show: up to date; approved by the authority holder; KPIs covering at least: percentage of data elements defined; percentage of business metadata attributes defined and published to the NDC; percentage of technical metadata attributes defined and published on the NDC; standard KPI cards (fields at DQ.MQ.1 L4).
+  - KPI monitoring report on definitions and standardisation — must show: up to date; approved by the authority holder; KPIs covering at least: percentage of data elements defined; percentage of business metadata attributes defined and published to the NDC; percentage of technical metadata attributes defined and published on the NDC; standard KPI cards.
 
 ### L5 Pioneer · specs: — · EN App I p. 39, App II p. 143 · builds on L4
-Private organisations: the NDC-related part of the improvement work is optional / not applicable.
+Private organisations (the skills' guidance, not SDAIA's text): the NDC-related part of the improvement work is optional / not applicable.
 - Meaning: Standards are created proactively for all new and future systems and keep being improved across the entity's data systems; regular checks confirm that standards and definitions exist and are applied for the datasets.
 - Evidence: Everything for L4, plus:
   - Continuous improvement report on standards and definitions, in the entity and on the NDC — must show: up to date and approved; based on KPI results and domain developments; periodic review documents and their results; improvement mechanisms; improvements made, with supporting documents.

@@ -2,7 +2,10 @@
 Arabic domain name: «حوكمة البيانات». 4 questions; the NDMO standard has 8 controls and 28 specifications in this domain.
 Sources: SDAIA, *National Data Index*, v2.0, November 2026, English and Arabic editions (PDF page numbers, equal to the printed page numbers in the English edition); NDMO, *Data Management and Personal Data Protection Standards*, v1.5, January 2021 (priorities and scope). For every level this file gives what the level means (Appendix I) and each acceptance evidence item with what its acceptance criteria require (Appendix II), in SDAIA's order. The items follow SDAIA's English edition closely but are Goava's paraphrase; words in quotation marks are SDAIA's own. The NDI text is SDAIA's material (see NOTICE). If the user attaches a newer edition of the NDI, that edition overrides this file.
 
-Entry format: `Lx Name · specs · EN pages (App I, App II) · changed in v2.0 · builds on`, then **Meaning** (Appendix I's level description) and **Evidence**: each acceptance evidence item, its specification in square brackets, and after "must show:" what the acceptance criteria require. "Builds on Lx" ("Everything for Lx, plus") means Appendix I makes the level cumulative: it needs everything for the level below as well. "Changed in v2.0: <parts>" marks a level that SDAIA changed in substance between NDI v1.1 and v2.0, and names the parts that changed: description (Appendix I level description), acceptance evidence (Appendix I) or acceptance criteria (Appendix II). Changes of wording only, or only of the regulatory reference (for example "NDMO" becoming "SDAIA"), are not flagged. The related specifications did not change in any level. All 252 levels were compared with v1.1 on 6 December 2026: a level without the flag did not change in substance.
+Entry format: `Lx Name · specs · EN pages (App I, App II) · changed in v2.0 · builds on`, then **Meaning** (Appendix I's level description) and **Evidence**: each acceptance evidence item, its specification in square brackets, and after "must show:" what the acceptance criteria require. Where SDAIA words the requirement to provide an item with "should" rather than "must" or "shall", the item is marked "(SDAIA: should)". "Should" inside an item that SDAIA otherwise words with "must" is not marked; for example, every KPI report's "The report should also include:" before the improvement recommendations and supporting documents. "Builds on Lx" ("Everything for Lx, plus") means Appendix I makes the level cumulative: it needs everything for the level below as well. "Changed in v2.0: <parts>" marks a level that SDAIA changed in substance between NDI v1.1 and v2.0, and names the parts that changed: description (Appendix I level description), acceptance evidence (Appendix I) or acceptance criteria (Appendix II). Changes of wording only, or only of the regulatory reference (for example "NDMO" becoming "SDAIA"), are not flagged. The related specifications did not change in any level. All 252 levels were compared with v1.1 on 6 December 2026: a level without the flag did not change in substance.
+
+Shorthand used below (each expands to the full list wherever it appears):
+- **Standard KPI cards** — one card per indicator, each with: name/code; owner; coordinator; description; objective measured (naming the specification or process it belongs to); formula; unit (e.g. %, number); baseline; target; measurement frequency (monthly/quarterly/half-yearly/yearly); data sources; collection method (manual/automated); polarity (+ means higher is better, − means lower is better); current value against target; status (e.g. achieved/delayed/not achieved). The report must also give improvement recommendations drawn from actual values and attach the source documents for the data used.
 
 ## DG.MQ.1 — DM & PDP strategy and plan
 Pages: EN edition App I pp. 19–20, App II pp. 95–98 · AR edition App I pp. 18–19, App II pp. 91–93.
@@ -28,12 +31,12 @@ Question (paraphrase): Does the entity have a DM & PDP strategy and an implement
 - Meaning: The entity has turned the strategy into a DM & PDP implementation plan and is carrying it out across all DM domains.
 - Evidence: Everything for L2, plus:
   - DM & PDP implementation plan [DG.1.3] — must show: initiatives covering all DM domains; a prioritised list of initiatives with descriptions; a three-year roadmap that closes the gaps between current and target state.
-  - Implementation status report — must show: where every initiative or project stands (started / in progress / completed / delayed) with an explanation of delays or obstacles; percentage progress of plan and roadmap activities and milestones, naming what has actually been done; proof of progress (e.g. reports, photos, documents, meeting minutes). (Called "the standard status-report contents" below.)
+  - Implementation status report — must show: where every initiative or project stands (started / in progress / completed / delayed) with an explanation of delays or obstacles; percentage progress of plan and roadmap activities and milestones, naming what has actually been done; proof of progress (e.g. reports, photos, documents, meeting minutes).
 
 ### L4 Managed · specs: — · EN App I p. 20, App II pp. 96–97 · builds on L3
 - Meaning: Delivery of the strategy and plan is tracked in every DM domain against KPIs set in advance.
 - Evidence: Everything for L3, plus:
-  - KPI monitoring report on the strategy and plan — must show: up to date; approved by the entity's authority holder; effectiveness measured against the KPIs and scorecards defined in the strategy and plan; one card per KPI with at least: name/code, owner, coordinator, description, objective measured (naming the specification or process it belongs to), formula, unit, baseline, target, measurement frequency (monthly / quarterly / twice-yearly / yearly), data sources, collection method (manual/automated), polarity (+/-), current value against target, status (achieved / delayed / not achieved etc.); the report also gives improvement recommendations drawn from the actual values and supporting documents for the data used. (Called "standard KPI cards" below.)
+  - KPI monitoring report on the strategy and plan — must show: up to date; approved by the entity's authority holder; effectiveness measured against the KPIs and scorecards defined in the strategy and plan; one card per KPI with at least: name/code, owner, coordinator, description, objective measured (naming the specification or process it belongs to), formula, unit, baseline, target, measurement frequency (monthly / quarterly / twice-yearly / yearly), data sources, collection method (manual/automated), polarity (+/-), current value against target, status (achieved / delayed / not achieved etc.); the report also gives improvement recommendations drawn from the actual values and supporting documents for the data used.
 
 ### L5 Pioneer · specs: DG.6.1 DG.7.2 · EN App I p. 20, App II pp. 97–98 · changed in v2.0: acceptance criteria · builds on L4
 - Meaning: The strategy is refreshed and improved regularly in line with current good practice in every DM domain; the plan is reviewed and revised regularly to follow strategy changes and shifting business needs.
@@ -70,14 +73,14 @@ Question (paraphrase): Has the entity written and put into effect DM policies, s
 ### L4 Managed · specs: DG.7.1 DG.5.2 DG.5.3 · EN App I pp. 21–22, App II pp. 100–102 · changed in v2.0: description · builds on L3
 - Meaning: Policies, standards and processes are tracked against pre-defined KPIs, and compliance with SDAIA's regulatory requirements is audited periodically.
 - Evidence: Everything for L3, plus:
-  - KPI monitoring report on policies and standards [DG.7.1, KPIs 3 and 6] — must show: up to date; approved by the authority holder; KPIs taken from the DM strategy and implementation plan; standard KPI cards (fields at DG.MQ.1 L4), recommendations and supporting data.
+  - KPI monitoring report on policies and standards [DG.7.1, KPIs 3 and 6] — must show (SDAIA: should): up to date; approved by the authority holder; KPIs taken from the DM strategy and implementation plan; standard KPI cards, recommendations and supporting data.
   - Compliance audit results report [DG.5.2] — must show: outcome of each compliance-monitoring procedure; compliant / non-compliant for each specification; explanation of each result with sufficient evidence; a remediation recommendation for every non-compliance; accountable stakeholder and target completion date per recommendation.
   - Compliance monitoring report [DG.5.3] — must show: a periodic compliance audit procedure in place with compliance points monitored; aligned with the national DM & DG compliance framework; compliance audit scores produced by the periodic audits.
 
 ### L5 Pioneer · specs: — · EN App I p. 22, App II p. 102 · builds on L4
 - Meaning: Policies are reviewed and updated regularly as things change, and innovative mechanisms make policy compliance monitoring efficient and effective.
 - Evidence: Everything for L4, plus:
-  - Continuous improvement report on DM, DG and PDP policies — must show: based on KPI results and relevant developments; reviews carried out; results of each review; improvements made, with supporting documents; innovative mechanisms the entity built for monitoring compliance with DM & PDP policies and standards.
+  - Continuous improvement report on DM, DG and PDP policies — must show (SDAIA: should): based on KPI results and relevant developments; reviews carried out; results of each review; improvements made, with supporting documents; innovative mechanisms the entity built for monitoring compliance with DM & PDP policies and standards.
 
 
 ## DG.MQ.3 — Data Management Organization roles
@@ -119,7 +122,7 @@ Question (paraphrase): Has the entity created, and made operational, every role 
 ### L4 Managed · specs: DG.7.1 · EN App I p. 24, App II pp. 111–112 · builds on L3
 - Meaning: The organisation and its structure are fully in place and operating; roles are tracked through pre-defined KPIs and periodically updated and improved.
 - Evidence: Everything for L3, plus:
-  - KPI monitoring report on DM Organization roles [DG.7.1, KPI 1] — must show: up to date; approved by the authority holder; KPIs taken from the strategy and implementation plan; standard KPI cards (fields at DG.MQ.1 L4), recommendations and supporting data.
+  - KPI monitoring report on DM Organization roles [DG.7.1, KPI 1] — must show (SDAIA: should): up to date; approved by the authority holder; KPIs taken from the strategy and implementation plan; standard KPI cards, recommendations and supporting data.
 
 ### L5 Pioneer · specs: — · EN App I pp. 24–25, App II p. 112 · builds on L4
 - Meaning: The entity periodically reviews and revises the responsibilities of DMO staff, data owners, business data specialists and the IT Data Stewards.
@@ -152,19 +155,19 @@ Question (paraphrase): Does the entity run change management for DM, covering aw
   - Change management status report — training and awareness [DG.3.1] — must show: training delivered to staff across all DM domains; activities raising awareness of SDAIA's laws, policies and regulatory requirements (e.g. emails, publications, lectures, workshops); activities raising awareness of SDAIA's national DM, DG & PDP strategy; awareness activities on the DM domains of the national DM & PDP framework, aimed at the relevant DM & PDP roles.
   - Change management status report — communication [DG.6.2] — must show: evidence of ongoing communication on DM, DG & PDP programme activities and key decisions; storage of DM & DG documents and artefacts; measurement of DM & DG KPIs; updates to DM & DG policies and processes; updates on compliance reports, implementation plans and the DM & DG regulatory environment.
   - Stakeholder engagement and socialisation plan status report [DG.1.4] — must show: the identified stakeholders are being engaged to build and improve the DM & PDP programme.
-  - Data Governance Approvals Register [DG.8.1] — must show: the CDO's DG decisions with their justifications; DM & DG committee decisions.
-  - Data Management Issue Tracking Register [DG.8.2] — must show: a sample of DM & DG issues raised by business and technical users; evidence those issues were resolved.
+  - Data Governance Approvals Register [DG.8.1] — must show (SDAIA: should): the CDO's DG decisions with their justifications; DM & DG committee decisions.
+  - Data Management Issue Tracking Register [DG.8.2] — must show (SDAIA: should): a sample of DM & DG issues raised by business and technical users; evidence those issues were resolved.
   - Version control evidence [DG.8.3] — must show: a sample register, record or document created by the entity, showing its domain name, issue date, update dates, version control and the changes made.
 
 ### L4 Managed · specs: DG.7.1 · EN App I p. 26, App II pp. 115–116 · changed in v2.0: acceptance criteria · builds on L3
 - Meaning: Progress and effectiveness of change management are tracked with pre-defined KPIs.
 - Evidence: Everything for L3, plus:
-  - Change management KPI monitoring report [DG.7.1, KPIs 2, 4, 5, 7, 8] — must show: up to date; approved by the authority holder; KPIs from the change management plan covering at least: periodic meetings of the internal DM/DG/PDP committee; training and awareness sessions completed; attendance rates at those sessions; time taken to resolve DM & PDP issues; number of change requests resolved and closed; number of data sharing requests received; standard KPI cards (fields at DG.MQ.1 L4), recommendations and supporting data.
+  - Change management KPI monitoring report [DG.7.1, KPIs 2, 4, 5, 7, 8] — must show: up to date; approved by the authority holder; KPIs from the change management plan covering at least: periodic meetings of the internal DM/DG/PDP committee; training and awareness sessions completed; attendance rates at those sessions; time taken to resolve DM & PDP issues; number of change requests resolved and closed; number of data sharing requests received; standard KPI cards, recommendations and supporting data.
 
 ### L5 Pioneer · specs: — · EN App I pp. 26–27, App II p. 116 · builds on L4
 - Meaning: Change management is reviewed regularly and keeps developing through innovative mechanisms and methods in DM areas.
 - Evidence: Everything for L4, plus:
-  - Change management continuous improvement report — must show: based on KPI results and the entity's own innovative methods; reviews carried out; results of each review; improvements made, with supporting documents; the innovative change-management mechanisms and methods used.
+  - Change management continuous improvement report — must show (SDAIA: should): based on KPI results and the entity's own innovative methods; reviews carried out; results of each review; improvements made, with supporting documents; the innovative change-management mechanisms and methods used.
 
 ## Specifications in the DG domain (NDMO Standards v1.5)
 

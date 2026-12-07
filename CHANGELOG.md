@@ -22,6 +22,7 @@ Changes following an independent review of the six skills.
 - NDI skills: approval is treated the same way in all three. G6, the 2024 platform guide's general approval criterion, applies to every piece of evidence, so an unapproved or draft document is not ready (Partial in a gap assessment, never Seen or Stated, and "Awaiting approval" in a plan); outputs say G6 should be confirmed against the platform's current instructions and do not present it as an item's own criterion.
 - «نضيء» is used consistently as the index's Arabic name; the platform's former name («منصة «نضيء»») was taken from it, and v2.0 calls it «منصة حوكمة البيانات الوطنية».
 - Evaluation cases `ec-01-unapproved-draft-strategy` and `ec-04-file-rules`: grader 04 now expects the date to be raised as a point to confirm, in line with the skill.
+- NDI question files, after a second review checked against the SDAIA v2.0 English edition: items SDAIA words with "should" are marked "(SDAIA: should)"; DVR.MQ.1 L4 tags DVR.4.1 only on the use-case KPI report; the private-organisation notes are marked as the skills' guidance, with notes added for DSI.6.1 and DVR.2.4 (government entities only); one shorthand block ("Standard status report", "Standard KPI cards") replaces the inline definitions; the DSI level headers hold only specification IDs; DAM says "Data Catalog".
 
 ## [0.2.0] — 2026-12-07
 
