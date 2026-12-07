@@ -47,5 +47,7 @@ Score = L × I (1–25). Bands: 1–4 Low; 5–9 Medium; 10–16 High; 20–25 V
 ## Residual risk
 
 - Re-score after measures (IR.25(2)(h) asks whether the measures are suitable).
-- If any residual risk is High or Very high, say that the processing may harm data subjects' privacy and that IR.25(4) requires addressing the causes and reassessing. Do not "accept" it on the user's behalf.
-- Acceptance of Medium or Low residual risk is a decision for the accountable person named in the sign-off, not for this skill.
+- IR.25(4) applies whenever the assessment shows that the processing would harm data subjects' privacy, whatever the score: address the causes and reassess. The bands below are this suggested method, not the Law's test.
+- Suggested threshold: treat any High or Very high residual risk as showing such harm, and say that IR.25(4) requires addressing the causes and reassessing.
+- Medium residual risk: do not treat it as acceptable by default. Put it to the qualified reviewer as the question "does this amount to harm to privacy under IR.25(4)?".
+- Only where the reviewer concludes there is no such harm is acceptance of the remaining Medium or Low risk a decision for the accountable person named in the sign-off. Never accept risk on the user's behalf.

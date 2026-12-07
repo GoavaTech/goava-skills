@@ -85,4 +85,4 @@ Terms from the official text (see `pdpl-basics.md`) are used where they exist. L
 | C11 Disclosure | الإفصاح |
 | C12 Transfer outside the Kingdom | النقل إلى خارج المملكة |
 | C13 Retention and destruction | مدة الاحتفاظ والإتلاف † |
-| Differences from the activity card | اختلافات عن بطاقة نشاط المعالجة † |
+| Differences from the activity card | أوجه الاختلاف عن بطاقة نشاط المعالجة † |

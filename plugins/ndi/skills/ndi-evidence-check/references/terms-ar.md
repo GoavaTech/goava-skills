@@ -2,7 +2,7 @@
 
 Sources: SDAIA, «المؤشر الوطني للبيانات», version 2.0, November 2026, Arabic edition (pages given where known), and its v1.1 Arabic edition (November 2024) for terms v2.0 left unchanged. Single terms only, copied so that answers in Arabic use SDAIA's own wording.
 
-Use these terms as written; do not translate NDI terms yourself. If a term you need is not here, write the English term in brackets after your Arabic sentence and say that the official Arabic term was not checked.
+Where a term is in this file, use its Arabic as written and never substitute your own translation. Evidence-item names and other NDI terms that are not in this file have no checked Arabic in these skills: keep the official English name, follow it with a short plain Arabic gloss in brackets marked with an asterisk, and add the unofficial-gloss line (under "Every skill" below) once at the end of the answer, before the disclaimer. For example: `Data Governance Approvals Register` (سجل اعتمادات حوكمة البيانات*).
 
 ## The index
 
@@ -106,6 +106,7 @@ The NDI terms in these lines come from the tables above; the rest is the skills'
 
 **Every skill**
 - Disclaimer: «مسودة تتطلب مراجعة شخص مؤهل. ليست استشارة قانونية ولا تعبّر عن موقف سدايا. هذه الأداة مستقلة عن سدايا ومكتب إدارة البيانات الوطنية، وليست تابعة لهما ولا معتمدة منهما.»
+- Unofficial-gloss line, once per answer that has glosses: «* ترجمة توضيحية غير رسمية، والمعتمد هو الاسم الوارد في النسخة الرسمية من المؤشر.»
 - Edition used, when the user mentions a newer edition without attaching it: «تستند هذه الإجابة إلى الإصدار 2.0 من المؤشر الوطني للبيانات (نوفمبر 2026)، وقد لا تعكس إصداراً أحدث. أرفقوا الإصدار الأحدث لتُبنى الإجابة عليه.»
 - Declining a score: «لا يصدر الدرجة أو المستوى أو حالة الامتثال إلا تقييم سدايا، القائم على تدقيق الأدلة الداعمة والزيارات الميدانية لفرق التدقيق المتخصصة.»
 
@@ -137,12 +138,12 @@ The NDI terms in these lines come from the tables above; the rest is the skills'
 | Summary · Evidence register · Milestones · Decisions for you | الملخص · سجل الأدلة الداعمة · المراحل الرئيسية · قرارات مطلوبة منكم |
 | What each item must show | ما يجب أن يتضمنه كل دليل |
 | Owner · Approver · Depends on · Draft due · Approval due · Upload due · Status | المسؤول · جهة الاعتماد · يعتمد على · موعد المسودة · موعد الاعتماد · موعد الرفع · الحالة |
-| Not started · Drafting · In review · Awaiting approval · Approved · Uploaded · Returned by auditor | لم يبدأ · قيد الإعداد · قيد المراجعة · بانتظار الاعتماد · معتمد · مرفوع · أُعيد للتصحيح |
+| Not started · Drafting · In review · Awaiting approval · Approved · Uploaded · Returned by auditor | لم يبدأ · قيد الإعداد · قيد المراجعة · بانتظار الاعتماد · معتمد · مرفوع · أعاده المدقق للتصحيح |
 
 **ndi-gap-assessment**
 | English | Arabic |
 |---|---|
-| NDI gap assessment | تحليل الفجوات للمؤشر الوطني للبيانات |
+| NDI gap assessment | تحليل الفجوات وفق المؤشر الوطني للبيانات |
 | Internal estimate — not an NDI score or result. | تقدير داخلي — ليس درجة أو نتيجة في المؤشر الوطني للبيانات. |
 | Question estimates · Estimated level · Confidence · What the next level needs | تقدير أسئلة النضج · المستوى المقدَّر · درجة الثقة · متطلبات المستوى التالي |
 | Summary (counts only) | الملخص (أعداد فقط) |

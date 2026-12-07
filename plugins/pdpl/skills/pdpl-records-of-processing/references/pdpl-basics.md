@@ -19,7 +19,7 @@ This file is identical in the three pdpl skills.
 
 Cite paragraphs as `IR.24(1)(a)` (article 24, paragraph 1, item a). The Competent Authority under the Law is currently SDAIA (Saudi Data & AI Authority), «سدايا».
 
-The Law's articles have no headings of their own. The Arabic and English article titles used for LAW articles in these skills are labels written for these skills, not part of the Law; in outputs do not name their author. Titles for IR, TFR and NRC articles are the instruments' own.
+In Arabic outputs, cite in this form: «المادة (20) من النظام»، «الفقرة (1) من المادة (24) من اللائحة التنفيذية». Do not add article titles; these references give none.
 
 ## Who is bound (LAW.2)
 

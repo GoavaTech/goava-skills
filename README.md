@@ -138,7 +138,7 @@ gemini skills install https://github.com/GoavaTech/ndi-pdpl-skills.git --path pl
 
 Check with `gemini skills list`. Install verified with Gemini CLI 0.72.0.
 
-## What version 0.2.0 contains
+## What version 0.2.1 contains
 
 Six skills in two plugins, their reference files, 42 [evaluation cases](evals/README.md) and documentation. The plugins are Markdown and JSON, plus a PNG icon per plugin, and contain no code. Outside the plugins, the repository has one maintenance script (`scripts/maintain.py`) that keeps the copied files in step with their single source in `shared/` and checks the repository's structure ([CONTRIBUTING](CONTRIBUTING.md)). Changes are listed in the [CHANGELOG](CHANGELOG.md).
 

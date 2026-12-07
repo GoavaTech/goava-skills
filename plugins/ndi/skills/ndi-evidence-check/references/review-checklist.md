@@ -16,9 +16,9 @@ Sources: SDAIA, *National Data Index*, version 2.0, November 2026, English editi
 | Size | 5 MB or less (ask the user if unknown) | G9 |
 | Name | follows the naming pattern for compliance (`DG_C_1_1`) or maturity (`DG_M_1`) evidence | G7 |
 | Opens and is legible | not corrupt; scans readable; no missing pages | G2, G4 |
-| Current | the latest version; dated in the current year, or a later review or re-approval this year | G5 |
+| Current | the latest version, still in force (not expired or superseded). If it was issued or approved before the current year, result **Cannot determine**: tell the user to confirm against the platform's current instructions whether a current-year version or re-approval is needed (this skill's reading of G5, which comes from the 2024 guide) | G5 |
 | Approved | approval is visible (signature, decision number, approval record) where the criteria or the document type require it | G6, N1 |
-| Approver | authority holder, or a delegate under the authority matrix; matrix attached | N1, N2 |
+| Approver | where the item's acceptance criteria name the approver (for example a committee or "the authorized official"), that approver; otherwise the authority holder, or a delegate under the authority matrix, with the matrix attached | N5; N1, N2 |
 
 ## C. Content checks (acceptance criteria)
 
@@ -28,7 +28,7 @@ For each acceptance criterion of the evidence item (the elements after "must sho
 - **Not met**: absent.
 - **Cannot determine**: needs information not in the file (for example who signed, whether a register is in use).
 
-Partly met counts as **not ready**: compliance status has no partial credit (p. 17), and acceptance needs every criterion.
+Partly met counts as **not ready**. This is the skills' cautious convention, not a published SDAIA rule: SDAIA publishes no partial-credit rule for maturity evidence, so every listed criterion is treated as required.
 
 ## D. Consistency checks
 
@@ -41,7 +41,7 @@ Partly met counts as **not ready**: compliance status has no partial credit (p. 
 
 - Watermarks or words such as "draft", "مسودة", "for discussion", tracked changes or comments left in.
 - No approval where approval is required; approval by someone who is not the authority holder and no authority matrix.
-- Dates from a previous year with no current-year update.
+- A version that has expired or been superseded. (A date in a previous year is not a red flag on its own: see "Current" in B.)
 - Template placeholders ("[Entity name]", "XX%", "lorem ipsum").
 - Generic content copied from a template or another entity, with no entity-specific facts.
 - A screenshot or photo offered where the criteria ask for an approved document or report.

@@ -90,6 +90,14 @@ Question (paraphrase): Has the entity set up, and does it apply, rules and proce
   - Periodic reviews and outcomes of PDP practices — must show: updated PDP and privacy process and practice documents; record of the review work; documents (policies and procedures against privacy breaches) revised in response to issues found, e.g. a risk reassessment; proof of those reviews.
   - Automation and change management for PDP — must show: how changes to PDP processes were handled; continuous improvement mechanisms showing effective change management; proof of process automation (e.g. updated workflow, system changes) that carries the changes.
 
+## Where the PDPL asks for more (not an NDI criterion)
+
+The text above restates SDAIA's and NDMO's wording unchanged. In a few places the binding PDPL rule, as cited in the pdpl skills, is stricter or more specific. Report these as "PDPL point to check", not as NDI acceptance criteria, and point to the pdpl skills for detail:
+
+- **Consent** (PDP.4.1, "explicit or implicit consent"): under the PDPL, consent must meet IR.11(1), and explicit consent is required for sensitive data, credit data and decisions based solely on automated processing (IR.11(2)).
+- **Records** (PDP.5.1, "24+ months", "the regulator (NDMO)"): the PDPL record of processing activities is kept while the processing continues and for five years after the activity ends (IR.33(1)), and made available to SDAIA, currently the Competent Authority, on request (IR.33(4), LAW.31).
+- **Breach notification** (PDP.3.1, PDP.3.2, "within 72 hours"): the 72 hours run from when the controller becomes aware of the incident, for incidents that meet the IR.24(1) threshold; data subjects are notified without undue delay where IR.24(5) applies.
+
 ## Specifications in the PDP domain (NDMO Standards v1.5)
 
 | ID | Control | Short label (paraphrase) | Priority | Binds | Cited at (NDI v2.0) |

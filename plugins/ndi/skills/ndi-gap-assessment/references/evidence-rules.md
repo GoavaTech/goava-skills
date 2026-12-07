@@ -24,7 +24,7 @@ General criteria for supporting evidence (guide p. 5, §3.1):
 | G2 | **Not damaged:** files open and are not corrupt or faulty. |
 | G3 | **Accurate:** each piece of evidence matches the acceptance criteria given for it. |
 | G4 | **Clear:** the content is legible and understandable. |
-| G5 | **Current:** the latest version, including the current year. |
+| G5 | **Current:** the latest version, including the current year. (These skills read "including the current year" as a point to confirm against the platform's current instructions, not as an automatic failure for an earlier date.) |
 | G6 | **Approved by the entity.** (Read with N1–N2.) |
 | G7 | **Named** according to the naming rules below, which follow the NDI document. |
 | G8 | **Allowed formats only:** `.pdf`, `.docx`, `.xlsx`, `.xls`, `.pptx`, `.jpg`, `.jpeg`, `.png`. |

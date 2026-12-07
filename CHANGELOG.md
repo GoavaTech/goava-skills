@@ -2,6 +2,24 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] — 2026-12-07
+
+Changes following an independent review of the six skills.
+
+### Fixed
+- `pdpl-breach-triage`: the duty to notify SDAIA does not depend on registration on SDAIA's platform. The skill asks whether the controller is registered; if not, it recommends starting registration at once and contacting SDAIA, recording the attempts, and flags the point for qualified review, without naming any other channel. The 72 hours are counted as consecutive hours, including weekends and public holidays, in Saudi time unless the user gives another zone; the skill flags this reading because the texts do not mention business hours. It says when another country's law may also apply.
+- `pdpl-impact-assessment`: IR.25(4) applies whenever the assessment shows harm to data subjects' privacy, whatever the score. High or Very high residual risk is treated as such harm by the suggested method; Medium residual risk is put to the reviewer as a question rather than left to acceptance.
+- `ndi-gap-assessment`: one rule for reaching a level, the one in `index-method.md` (cumulative levels need every lower level); `SKILL.md` and `scoring-estimate.md` now agree. Lower-level gaps are still listed.
+- `ndi-evidence-check`: an approval or issue date before the current year is a point to confirm against the platform's current instructions, not a failure. Where an item's criteria name the approver, that approver is checked.
+- NDI skills: "partly met is not ready" is presented as the skills' cautious convention, not as SDAIA's rule, and no longer cites p. 17.
+- NDI personal data protection domain: a note in `questions-pdp.md` points to the PDPL where it asks for more (explicit consent, IR.11(2); record retention and availability to SDAIA, IR.33(1), IR.33(4); breach awareness and thresholds, IR.24). SDAIA's restated wording is unchanged.
+- NDI Arabic outputs: Arabic terms from `terms-ar.md` are used where they exist; evidence-item names stay in their official English with a short Arabic gloss marked as unofficial, and a fixed Arabic line says so.
+- Disclaimer: one rule in both plugins; every answer, including questions-only turns, ends with it.
+- PDPL skills: the unused note on article titles is replaced by the Arabic citation form; the records skill flags registration for public entities and controllers whose main activity is processing (NRC.2); the English and Arabic data-subject notices now match, with the apology marked optional in both.
+- `ndi-evidence-plan`: working days are Sunday to Thursday, less official holidays.
+- Arabic wording: «تحليل الفجوات وفق المؤشر الوطني للبيانات»، «أعاده المدقق للتصحيح»، «أوجه الاختلاف عن بطاقة نشاط المعالجة».
+- Evaluation cases `ec-01-unapproved-draft-strategy` and `ec-04-file-rules`: grader 04 now expects the date to be raised as a point to confirm, in line with the skill.
+
 ## [0.2.0] — 2026-12-07
 
 ### Added

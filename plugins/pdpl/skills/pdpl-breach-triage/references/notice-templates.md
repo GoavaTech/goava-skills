@@ -7,7 +7,7 @@ Paraphrased by Goava; not SDAIA's text. The templates' wording is Goava's draft;
 
 ```markdown
 ### Draft notice to SDAIA — personal data breach
-Deadline: <awareness time + 72 h, with time zone> · Channel: SDAIA breach notification service on the national data governance platform (G-BRE p. 5)
+Deadline: <awareness time + 72 h, with time zone> · Channel: SDAIA breach notification service on the national data governance platform (G-BRE p. 5); if the controller is not registered, see "Not defined in the texts" in `breach-rules.md`
 
 (a) Description of the incident — IR.24(1)(a)
 - What happened and how:
@@ -38,6 +38,8 @@ Subject: Important: an incident involving your personal data
 
 Dear <name or "customer">,
 
+We are writing to inform you of an incident involving your personal data that we hold. [Optional, for the reviewer to decide: We apologise for any concern this may cause.]
+
 What happened: On <date> we found that <plain description>. [IR.24(5)(a)]
 
 What this could mean for you: <potential risks, e.g. phishing messages or attempted fraud>. [IR.24(5)(b)]
@@ -47,6 +49,10 @@ What we have done: <measures taken to stop it and limit the effects>. [IR.24(5)(
 What you can do: <specific advice, e.g. change your password, watch for messages asking for codes, contact your bank>. [IR.24(5)(d)]
 
 Contact us: <controller name>, <DPO if any>, <channel>. [IR.24(5)(c)]
+
+Yours sincerely,
+
+<controller name>
 ```
 
 ## C. Notice to data subjects, Arabic
@@ -58,7 +64,7 @@ Contact us: <controller name>, <DPO if any>, <channel>. [IR.24(5)(c)]
 
 السلام عليكم ورحمة الله وبركاته، وبعد،
 
-نود إحاطتكم بحادثة تتعلق ببياناتكم الشخصية لدينا، ونعتذر عمّا قد تسببه من قلق.
+نود إحاطتكم بحادثة تتعلق ببياناتكم الشخصية لدينا. [اختياري، يقرره المراجع: ونعتذر عمّا قد تسببه من قلق.]
 
 ما الذي حدث: في تاريخ <التاريخ> تبيّن لنا أن <وصف مبسط للحادثة>. [م 24(5)(أ) من اللائحة]
 
@@ -75,7 +81,7 @@ Contact us: <controller name>, <DPO if any>, <channel>. [IR.24(5)(c)]
 <اسم جهة التحكم>
 ```
 
-Remove the bracketed article references before sending; they are for the reviewer.
+Remove the bracketed article references before sending; they are for the reviewer. The two language versions must say the same: if the reviewer keeps or drops the optional apology, do the same in both.
 
 ## D. Incident record
 
