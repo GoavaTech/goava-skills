@@ -17,7 +17,7 @@ Sources: SDAIA, *National Data Index*, version 2.0, November 2026, English editi
 | Name | follows the naming pattern for compliance (`DG_C_1_1`) or maturity (`DG_M_1`) evidence | G7 |
 | Opens and is legible | not corrupt; scans readable; no missing pages | G2, G4 |
 | Current | the latest version, still in force (not expired or superseded). If it was issued or approved before the current year, result **Cannot determine**: tell the user to confirm against the platform's current instructions whether a current-year version or re-approval is needed (this skill's reading of G5, which comes from the 2024 guide) | G5 |
-| Approved | approval is visible (signature, decision number, approval record) where the criteria or the document type require it | G6, N1 |
+| Approved | approval is visible (signature, decision number, approval record). Applies to every piece of evidence under G6, the 2024 guide's general criterion (confirm against the platform's current instructions), and also under the item's own criteria where they require approval | G6, N1, N5 |
 | Approver | where the item's acceptance criteria name the approver (for example a committee or "the authorized official"), that approver; otherwise the authority holder, or a delegate under the authority matrix, with the matrix attached | N5; N1, N2 |
 
 ## C. Content checks (acceptance criteria)
@@ -40,7 +40,7 @@ Partly met counts as **not ready**. This is the skills' cautious convention, not
 ## E. Red flags (always report)
 
 - Watermarks or words such as "draft", "مسودة", "for discussion", tracked changes or comments left in.
-- No approval where approval is required; approval by someone who is not the authority holder and no authority matrix.
+- No approval, or a draft (G6, and the item's criteria where they require approval); approval by someone who is not the authority holder and no authority matrix.
 - A version that has expired or been superseded. (A date in a previous year is not a red flag on its own: see "Current" in B.)
 - Template placeholders ("[Entity name]", "XX%", "lorem ipsum").
 - Generic content copied from a template or another entity, with no entity-specific facts.

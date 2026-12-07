@@ -92,6 +92,7 @@ For Arabic output, use the Arabic headings, labels and disclaimer in `references
 - Never promise a level, and never give or predict an NDI score, percentage, band or compliance status. If asked, say in one or two sentences that only SDAIA's assessment decides, and continue with the plan. Do not quote SDAIA's score ranges.
 - Do not guess the filling window's dates; the NDI v2.0 document does not state them.
 - Owner and lead-time suggestions are not SDAIA's; label them as suggestions.
+- Every evidence item gets an approver and an approval date before upload, including items whose own criteria do not mention approval: G6, the 2024 platform guide's general approval criterion, applies to all evidence (say it should be confirmed against the platform's current instructions). An existing unapproved or draft document is "Awaiting approval", not ready.
 - Do not fetch anything from the internet.
 - Every answer, including a refusal or a turn that only asks the user questions, ends with the disclaimer line in the answer's language. Outputs do not name Goava or promote any product or service.
 
