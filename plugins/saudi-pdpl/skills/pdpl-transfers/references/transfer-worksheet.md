@@ -12,7 +12,7 @@ Written by Goava; not SDAIA's text. The worksheet and its status marks are Goava
 | Unknown | Not known yet, or the texts are unclear on it. Say who could answer. |
 | Not applicable | The point does not arise on the facts given (say why). |
 
-Never use "met", "lawful", "compliant" or "adequate" as a mark.
+Never use "met", "lawful", "compliant" or "adequate" as a mark. Checking whether an agreement is stated to contain a required point is allowed; drafting, completing, approving or judging the adequacy of clauses is not.
 
 ## Template
 
@@ -51,13 +51,13 @@ Controller: <name> · Public entity: <yes/no> · Prepared: <date> · Status: Dra
 | Exemption case claimed (E1–E5), and which condition (K2, K3) it replaces | | |
 | Safeguard the case requires, as TFR.4(2) words it | | |
 | Sensitive data excluded where the case requires it | | |
-| Safeguards protect data subjects' rights, including complaint and compensation (TFR.4(3)) | | |
+| The user has evidence that the safeguards are stated to cover data subjects' rights, including complaint to SDAIA and compensation (TFR.4(3)): yes / no / unknown. Not a judgement of their legal adequacy | | |
 | Safeguards implemented in practice (TFR.6(1)(a)) | | |
 
 ### Onward transfers and processors (TFR.5, LAW.8, IR.17)
 | Point | Status | Evidence or what is missing |
 |---|---|---|
-| Processing agreement states other countries' laws the processor is subject to (IR.17(1)(e)) | | |
+| Processing agreement is stated to say whether the processor is subject to other countries' laws, and the effect (IR.17(1)(e)) | | |
 | Sub-processors and other recipients identified (IR.17(1)(g)) and accepted (IR.17(5)(c)) | | |
 | Each onward recipient assessed as a further transfer | | |
 

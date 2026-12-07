@@ -21,6 +21,13 @@ Cite paragraphs as `IR.24(1)(a)` (article 24, paragraph 1, item a). The Competen
 
 In Arabic outputs, cite in this form: «المادة (20) من النظام»، «الفقرة (1) من المادة (24) من اللائحة التنفيذية». Do not add article titles; these references give none.
 
+## English and Arabic
+
+SDAIA publishes each instrument in English and Arabic. The sources used here do not say which language version is authoritative, so do not state that either one prevails. Where the two differ on a point that matters:
+- give both readings, each with its article;
+- work on the more cautious reading (the one that protects the data subject more or gives the controller less room), and say which one you used;
+- put the difference to the qualified reviewer.
+
 ## Who is bound (LAW.2)
 
 - Any processing of personal data in the Kingdom, by any means, including processing from outside the Kingdom of data about individuals residing in the Kingdom (LAW.2(1)).
@@ -146,6 +153,6 @@ These lines are Goava's own plain formal Arabic, not text from the official Arab
 
 | English | Arabic |
 |---|---|
-| The texts used here do not say | لا تتناول النصوص المعتمدة هنا هذه المسألة |
+| The texts used here do not say | لا تتناول النصوص المستند إليها هنا هذه المسألة |
 | Questions for the qualified reviewer | أسئلة للمراجع المؤهل |
 | Evidenced / Not evidenced / Unknown / Not applicable | مُثبَت / غير مُثبَت / غير معروف / لا ينطبق |

@@ -42,10 +42,11 @@ Dear <name>,
 
 We received your request on <date> to <right>. We have <done what can be done>.
 
-We have not <provided / corrected / destroyed> <the part, described without disclosing protected information>, because <reason, in plain words>, as provided in <article>. [LAW.9, LAW.16, LAW.18, IR.5(1)(a), IR.5(2), IR.6, IR.7(1), IR.8(3) as applicable]
+We have not <provided / corrected / destroyed> <the part, described without disclosing protected information>, because <reason, in plain words>, as provided in <article>. [LAW.9, LAW.16, LAW.18, IR.5(1)(a), IR.5(2), IR.6, IR.8(3) as applicable]
 <For retained data: We are required to keep <category> until <date or event> under <article>, after which it will be destroyed. [LAW.18(2)]>
+<For data held back pending review: We are still reviewing whether <category>, which we use for <purpose>, must be destroyed now. We will tell you our decision by <date, within the deadline>. [LAW.4(5), IR.8(1)(a)]>
 
-If you disagree, you may contact <channel / DPO>. You may also submit a complaint to the Saudi Data & AI Authority (SDAIA) within 90 days of the matter or of becoming aware of it. [LAW.34, IR.37(1)]
+If you disagree, you may contact <channel / DPO>. You may also submit a complaint to the Saudi Data & AI Authority (SDAIA), normally within 90 days of the matter or of becoming aware of it; SDAIA may accept a later complaint where there were real reasons that prevented it being made in time. [LAW.34, IR.37(1)]
 
 Yours sincerely,
 <controller>
@@ -60,7 +61,7 @@ Dear <name>,
 
 We received your request on <date> to <right>. We are not able to act on it, because <reason, in plain words, specific to this request>, as provided in <article>. [IR.3(2), or LAW.9 / LAW.16 / LAW.18 as applicable]
 
-If you disagree, you may contact <channel / DPO>. You may also submit a complaint to the Saudi Data & AI Authority (SDAIA) within 90 days of the matter or of becoming aware of it. [LAW.34, IR.37(1)]
+If you disagree, you may contact <channel / DPO>. You may also submit a complaint to the Saudi Data & AI Authority (SDAIA), normally within 90 days of the matter or of becoming aware of it; SDAIA may accept a later complaint where there were real reasons that prevented it being made in time. [LAW.34, IR.37(1)]
 
 Yours sincerely,
 <controller>
@@ -89,7 +90,7 @@ Subject: Your request about your personal data — reference <ref>
 
 Dear <name>,
 
-We received your request on <date>. We need more time to complete it, because <the reason: the effort it requires / the multiple requests we have received from you>. We will respond by <date>, which is no later than 30 days after the original deadline of <date>. [IR.3(1)(a)]
+We received your request on <date>. We need more time to complete it, because of <the reason: the additional effort it requires, which could not be foreseen and is unusual / the multiple requests we have received from you>. We will complete your request and tell you the result by <date>, which is within 30 days after the original deadline of <date>. [IR.3(1)(a)]
 
 Yours sincerely,
 <controller>
@@ -106,7 +107,7 @@ Yours sincerely,
 
 السلام عليكم ورحمة الله وبركاته، وبعد،
 
-فقد تلقينا بتاريخ <التاريخ> طلبكم <الوصول إلى / الحصول على نسخة من / تصحيح / إتلاف> بياناتكم الشخصية <أو: العدول عن موافقتكم على معالجة بياناتكم الشخصية / إيقاف تلقي المواد التسويقية>، ونفيدكم بأنه قد تم تنفيذ طلبكم <أو: نرفق لكم نسخة منها بصيغة <الصيغة>>. [المادة (3) والمواد (5) إلى (8) والمادة (12) من اللائحة التنفيذية، بحسب الحال]
+فقد تلقينا بتاريخ <التاريخ> طلبكم المتعلق بـ<الوصول إلى بياناتكم الشخصية / الحصول على نسخة من بياناتكم الشخصية / تصحيح بياناتكم الشخصية / إتلاف بياناتكم الشخصية / العدول عن موافقتكم على معالجة بياناتكم الشخصية / إيقاف تلقي المواد الدعائية أو التوعوية أو التسويقية>، ونفيدكم بأنه قد نُفِّذ طلبكم <أو: ونرفق لكم نسخة من بياناتكم الشخصية بصيغة <الصيغة>>. [المادة (3) والمواد (5) إلى (8) والمادة (12) من اللائحة التنفيذية، بحسب الحال]
 
 <في حال التصحيح: وقد صُححت البيانات وأُشعرت الجهات التي أُفصح لها عنها. [الفقرة (2) من المادة (22) من اللائحة التنفيذية]>
 <في حال الإتلاف: وقد أُتلفت البيانات بما في ذلك النسخ الاحتياطية، وطُلب من الجهات التي أُفصح لها عنها إتلافها. [الفقرة (2) من المادة (8) من اللائحة التنفيذية]>
@@ -129,10 +130,11 @@ Yours sincerely,
 
 فقد تلقينا بتاريخ <التاريخ> طلبكم <الحق المطلوب>، ونفيدكم بأنه قد تم <ما نُفذ>.
 
-ولم يتسنَّ لنا <تقديم / تصحيح / إتلاف> <الجزء، دون الإفصاح عن معلومات محمية>، وذلك لأن <السبب بعبارة واضحة>، استناداً إلى <المادة>. [المادتان (9) و(16) والمادة (18) من النظام، والمواد (5) و(6) و(7) و(8) من اللائحة التنفيذية، بحسب الحال]
-<في حال الاحتفاظ: ويلزمنا الاحتفاظ بـ<الفئة> حتى <التاريخ أو الواقعة> استناداً إلى <المادة>، ثم تُتلف. [الفقرة (2) من المادة (18) من النظام]>
+ولم يتسنَّ لنا <تقديم / تصحيح / إتلاف> <الجزء، دون الإفصاح عن معلومات محمية>، وذلك لأن <السبب بعبارة واضحة>، استناداً إلى <المادة>. [المادتان (9) و(16) والمادة (18) من النظام، والمواد (5) و(6) و(8) من اللائحة التنفيذية، بحسب الحال]
+<في حال الاحتفاظ: ويلزمنا الاحتفاظ بـ<الفئة> حتى <التاريخ أو الواقعة> استناداً إلى <المادة>، وستُتلف بعد انقضاء ذلك. [الفقرة (2) من المادة (18) من النظام]>
+<في حال البيانات المعلّقة لحين المراجعة: ولا نزال ندرس مدى وجوب إتلاف <الفئة> التي نستخدمها لـ<الغرض> في الوقت الحالي، وسنحيطكم بقرارنا في موعد أقصاه <التاريخ، ضمن المدة النظامية>. [الفقرة (5) من المادة (4) من النظام، والفقرة الفرعية (أ) من الفقرة (1) من المادة (8) من اللائحة التنفيذية]>
 
-وإن لم توافقوا على ذلك فيمكنكم التواصل عبر <الوسيلة / مسؤول حماية البيانات الشخصية>، كما يحق لكم تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) خلال مدة لا تتجاوز (90) يوماً من تاريخ الحادثة محل الشكوى أو علمكم بها. [المادة (34) من النظام، والفقرة (1) من المادة (37) من اللائحة التنفيذية]
+وفي حال عدم موافقتكم على ذلك، يمكنكم التواصل عبر <الوسيلة / مسؤول حماية البيانات الشخصية>، كما يحق لكم تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) خلال مدة لا تتجاوز (90) يوماً من تاريخ الحادثة محل الشكوى أو علمكم بها، وللهيئة تقدير قبول الشكوى بعد ذلك إذا وُجدت أسباب واقعية حالت دون تقديمها في الموعد. [المادة (34) من النظام، والفقرة (1) من المادة (37) من اللائحة التنفيذية]
 
 وتقبلوا خالص التحية،
 <جهة التحكم>
@@ -149,7 +151,7 @@ Yours sincerely,
 
 فقد تلقينا بتاريخ <التاريخ> طلبكم <الحق المطلوب>، ونعتذر عن تنفيذه لأن <السبب بعبارة واضحة ومحددة لهذا الطلب>، استناداً إلى <المادة>. [الفقرة (2) من المادة (3) من اللائحة التنفيذية، أو المادة (9) أو (16) أو (18) من النظام، بحسب الحال]
 
-وإن لم توافقوا على ذلك فيمكنكم التواصل عبر <الوسيلة / مسؤول حماية البيانات الشخصية>، كما يحق لكم تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) خلال مدة لا تتجاوز (90) يوماً من تاريخ الحادثة محل الشكوى أو علمكم بها. [المادة (34) من النظام، والفقرة (1) من المادة (37) من اللائحة التنفيذية]
+وفي حال عدم موافقتكم على ذلك، يمكنكم التواصل عبر <الوسيلة / مسؤول حماية البيانات الشخصية>، كما يحق لكم تقديم شكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا) خلال مدة لا تتجاوز (90) يوماً من تاريخ الحادثة محل الشكوى أو علمكم بها، وللهيئة تقدير قبول الشكوى بعد ذلك إذا وُجدت أسباب واقعية حالت دون تقديمها في الموعد. [المادة (34) من النظام، والفقرة (1) من المادة (37) من اللائحة التنفيذية]
 
 وتقبلوا خالص التحية،
 <جهة التحكم>
@@ -166,7 +168,7 @@ Yours sincerely,
 
 فقد تلقينا بتاريخ <التاريخ> طلبكم <الحق المطلوب>، وقبل تنفيذه نحتاج إلى التحقق من هويتكم <و/أو: إيضاح البيانات أو الأنظمة المقصودة>. [الفقرة الفرعية (ج) من الفقرة (1) من المادة (3) من اللائحة التنفيذية]
 
-نأمل <الحد الأدنى المطلوب، مثل الرد من عنوان البريد الإلكتروني المسجل لدينا>، دون إرسال أي بيانات إضافية.
+نأمل <الحد الأدنى المطلوب، مثل الرد من عنوان البريد الإلكتروني المسجل لدينا>، مع عدم إرسال أي بيانات تزيد على ذلك.
 <في حال التصحيح: نأمل تزويدنا بـ<المستند الداعم المطلوب>، وسيُتلف بعد الانتهاء من التحقق. [الفقرة (2) من المادة (7) من اللائحة التنفيذية]>
 
 وتقبلوا خالص التحية،
@@ -182,7 +184,7 @@ Yours sincerely,
 
 السلام عليكم ورحمة الله وبركاته، وبعد،
 
-فقد تلقينا بتاريخ <التاريخ> طلبكم، ونحيطكم علماً بأن تنفيذه يتطلب مدة إضافية، وذلك لأن <المبرر: ما يتطلبه التنفيذ من جهد إضافي غير متوقع أو غير معتاد / تعدد الطلبات المقدمة منكم>. وسنرد عليكم في موعد أقصاه <التاريخ>، بما لا يزيد على (ثلاثين) يوماً إضافية بعد الموعد الأصلي <التاريخ>. [الفقرة الفرعية (أ) من الفقرة (1) من المادة (3) من اللائحة التنفيذية]
+فقد تلقينا بتاريخ <التاريخ> طلبكم، ونحيطكم علماً بأن تنفيذ طلبكم يستلزم مدة إضافية، نظراً إلى <ما يتطلبه تنفيذه من جهد إضافي غير متوقع أو غير معتاد / تعدد الطلبات المقدمة منكم>. وسننفذ طلبكم ونوافيكم بالنتيجة في موعد أقصاه <التاريخ>، أي في حدود (ثلاثين) يوماً إضافية من الموعد الأصلي الموافق <التاريخ>. [الفقرة الفرعية (أ) من الفقرة (1) من المادة (3) من اللائحة التنفيذية]
 
 وتقبلوا خالص التحية،
 <جهة التحكم>

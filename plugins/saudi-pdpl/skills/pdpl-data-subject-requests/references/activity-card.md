@@ -10,7 +10,7 @@ This file is identical in the five pdpl skills.
 One short description of one processing activity, through its data life cycle (collection, use, storage, disclosure, transfer, destruction), that the pdpl skills share:
 - `pdpl-records-of-processing` writes the card after each record entry.
 - `pdpl-impact-assessment` and `pdpl-breach-triage` take a pasted card (or a pasted record entry) instead of asking the same questions again.
-- `pdpl-transfers` takes C1, C5, C6 and C10–C12 from a pasted card, and `pdpl-data-subject-requests` takes C1, C5, C6, C9–C11 and C13; the citations they use are in their own references. Neither is in the table below.
+- `pdpl-transfers` takes C1, C3–C6 and C9–C12 from a pasted card (storage abroad in C9 is a transfer to assess, whatever C12 says), and `pdpl-data-subject-requests` takes C1, C5, C6, C9–C11 and C13; the citations they use are in their own references. Neither is in the table below.
 
 So the record, the impact assessment and the breach scope describe the activity in the same way, and any difference shows up as a flagged contradiction.
 

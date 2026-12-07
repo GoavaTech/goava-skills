@@ -9,6 +9,7 @@ Paraphrased by Goava; not SDAIA's text. The log, the worksheet and the way the d
 - [Binding] It may extend by no more than an additional 30 days, if it notifies the data subject **in advance** of the extension and the reasons, where:
   - English: implementation requires disproportionate effort, or the controller receives multiple requests from the data subject;
   - Arabic: implementation requires additional effort that is unexpected or unusual («جهداً إضافياً غير متوقع أو غير معتاد»), or the controller receives multiple requests from the data subject.
+  - [Goava method] Work on the narrower Arabic wording of the effort ground, give both readings and put the difference to the reviewer (see "English and Arabic" in `pdpl-basics.md`).
 - [Binding] Some actions have their own timing, inside the 30 days: stop advertising or awareness material immediately on request (IR.28(3)(c)); stop processing without undue delay on withdrawal of consent (IR.12(3)) and stop direct marketing without undue delay (IR.29(3)); notify recipients of a correction without delay (IR.7(3), IR.22(2)(b)).
 - [Binding, a different clock] Where data was collected from a third party, the IR.4(1) information goes to the data subject within 30 days, without undue delay (IR.4(3)). That is a duty at collection, not a response to a request.
 
@@ -20,7 +21,7 @@ Paraphrased by Goava; not SDAIA's text. The log, the worksheet and the way the d
 | Which calendar (Gregorian or Hijri) | Count in the calendar the user gives the date in; say so |
 | Whether day 1 is the day of receipt or the next day | Count from the day after receipt (received + 30) and say the texts used here do not say; if the user's practice differs, show both dates |
 | Whether the clock starts at receipt, at identity verification or when missing information arrives | Count from receipt, the more cautious reading; say the texts used here do not say whether a request for verification or information pauses the period |
-| Whether a request received on a weekend or holiday counts from that day | Count from the day received |
+| Whether a request received on a weekend or holiday counts from that day | Do not move the start to the next working day: the period still runs from the day after the day received |
 | What happens if the controller does not respond in time | The texts used here do not say; the data subject may complain to SDAIA (LAW.34, IR.37(1)). See the pending draft below |
 
 ## 3. The arithmetic to show [Goava method]
@@ -72,11 +73,11 @@ One entry per request, including oral ones. Categories and references only; no c
 | Data found: systems and categories | | | — |
 | Deadline (with the arithmetic) | | | IR.3(1)(a) |
 | Extension: ground and advance notice | | | IR.3(1)(a) |
-| Access/copy limits: LAW.9(1)(a)–(b), LAW.16(1)–(6), rights of others, other individuals' data | | | LAW.9, IR.5, IR.6 |
+| Access limits: LAW.9(1)(a)–(b), LAW.16(1)–(6); for copies, IR.6 (and LAW.9/LAW.16 only as a reading to confirm); rights of others; other individuals' data | | | LAW.9, IR.5, IR.6 |
 | Correction: restriction while checked; documents destroyed after; recipients notified | | | IR.7, IR.22, LAW.17 |
-| Destruction: IR.8(1) case; LAW.18 retention; recipients and backups | | | IR.8, LAW.18 |
+| Destruction: IR.8(1) case; data still needed (LAW.4(5) and IR.8(1)(a): reviewer); LAW.18 retention; recipients and backups | | | LAW.4(5), IR.8, LAW.18 |
 | Withdrawal / marketing: stop; recipients notified; other bases | | | IR.12, IR.28(3), IR.29(3) |
-| Refusal ground (IR.3(2)) as the texts word it, with reasons | | | IR.3(2) |
+| Refusal ground (IR.3(2)) in both language versions, on the Arabic (narrower) reading, with reasons | | | IR.3(2) |
 | Draft response type | | | — |
 | Qualified reviewer's decision | | | — |
 ```

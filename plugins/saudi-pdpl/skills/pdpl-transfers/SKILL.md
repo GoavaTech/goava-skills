@@ -1,6 +1,6 @@
 ---
 name: pdpl-transfers
-description: "Saudi PDPL only: a transfer or disclosure of personal data to a party outside Saudi Arabia under Saudi Arabia's Personal Data Protection Law. Do not use for the GDPR or other countries' laws, for NDI or NDMO questions, or for a breach, even of data held abroad (use breach triage). Assesses one flow against PDPL Art. 29 and the Transfer Regulation: purpose, conditions, SDAIA's list, exemptions with safeguards, onward transfers and the transfer risk assessment. Produces a worksheet marking each condition evidenced, not evidenced or unknown, with gaps and questions for a qualified reviewer. Never decides that a transfer is lawful or a country adequate; never drafts contractual clauses. Use for cloud, processors, group companies or support abroad. Arabic triggers, in a Saudi PDPL context only: نقل البيانات الشخصية إلى خارج المملكة، الإفصاح لجهة خارج المملكة، الضمانات المناسبة، البنود التعاقدية القياسية."
+description: "Saudi PDPL only: a transfer or disclosure of personal data to a party outside Saudi Arabia under Saudi Arabia's Personal Data Protection Law. Do not use for the GDPR or other countries' laws, for NDI or NDMO questions, or for a breach, even of data held abroad (use breach triage). Assesses a flow against PDPL Art. 29 and the Transfer Regulation: purpose, conditions, SDAIA's list, exemptions with safeguards, onward transfers and the transfer risk assessment. Produces a worksheet marking each condition evidenced, not evidenced or unknown, with questions for a qualified reviewer. Never decides that a transfer is lawful or a country adequate; never drafts contractual clauses. Use for cloud, processors or group companies abroad. Arabic triggers, in a Saudi PDPL context only: نقل البيانات الشخصية إلى خارج المملكة، الإفصاح لجهة خارج المملكة، تقويم مخاطر نقل البيانات الشخصية، البنود التعاقدية القياسية."
 license: CC-BY-4.0
 metadata:
   version: "0.4.0"
@@ -36,9 +36,9 @@ Helps a controller assess a transfer or disclosure of personal data to a party o
 
 ## Inputs to ask for
 
-Ask in one or two short batches; proceed with what is known and mark the rest "Unknown". Never ask for real personal data; categories and counts are enough. If the user pastes a processing activity card or a record entry, read `references/activity-card.md`, take its facts (C1, C5, C6, C10–C12 especially), do not ask those questions again, and flag every contradiction with what the user now says.
+Ask in one or two short batches; proceed with what is known and mark the rest "Unknown". Never ask for real personal data; categories and counts are enough. If the user pastes a processing activity card or a record entry, read `references/activity-card.md`, take its facts from C1, C3–C6 and C9–C12, do not ask those questions again, and flag every contradiction with what the user now says. Storage, hosting or backups outside the Kingdom in C9 are a flow to assess even if C12 says there is no transfer; flag that as a contradiction between C9 and C12.
 
-1. Controller: name; public entity or not (LAW.1(17)).
+1. Controller: name; public entity or not (LAW.1(17)); the purpose and legal basis of the processing.
 2. The flow: recipient, its role (processor, group company, other controller, public body), country or international organisation, and how the data goes (hosting, remote access, export, disclosure).
 3. Data categories (any sensitive or credit data), data subjects and approximate numbers.
 4. Frequency and duration: one-off, limited period, continuous.
@@ -50,12 +50,12 @@ Ask in one or two short batches; proceed with what is known and mark the rest "U
 
 ## Method
 
-1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md` and `references/transfer-rules.md`. Every point you state must come from `transfer-rules.md`, marked there as binding text, SDAIA document (named only), Goava method or texts silent.
+1. **Set up.** Apply the freshness check. Read `references/pdpl-basics.md` and `references/transfer-rules.md`. Every point you state must come from `transfer-rules.md` or `pdpl-basics.md` (for example the definitions of sensitive and credit data), marked as binding text, SDAIA document (named only), Goava method or texts silent.
 2. **One flow at a time.** Split the user's description into flows (one recipient, one country, one purpose) and agree the order.
-3. **Transfer or disclosure at all?** Apply section 1 of `transfer-rules.md`. If the characterisation is unclear (remote access, processor abroad, a zone), assess the flow anyway and put the question to the reviewer.
+3. **Transfer or disclosure at all?** Apply section 1 of `transfer-rules.md`: data sent to, hosted or backed up abroad is within the definition of transfer (LAW.1(9)); a processor is not a disclosure recipient (LAW.1(8)). Where the characterisation is genuinely open (remote access or viewing from abroad with no copy held there, a zone), assess the flow anyway and put the question to the reviewer.
 4. **Purpose.** Match the purpose to P1–P6 (section 2). A purpose outside the list is "Not evidenced"; note the English/Arabic difference in TFR.2.
 5. **Conditions.** Mark K1–K3 (section 3). For K2 use only what the user found on SDAIA's current list, with the date; never state adequacy yourself. If extreme necessity is relied on, apply section 4.
-6. **Exemption.** If adequacy or minimum data cannot be evidenced, or the user relies on a safeguard, identify the case E1–E5 and the safeguard the text names for it (section 5). Check the sensitive-data limit and the English/Arabic wording point. Note that K1 is never exempted. Note revocation (TFR.6).
+6. **Exemption.** If adequacy or minimum data cannot be evidenced, or the user relies on a safeguard, identify the case E1–E5 and the safeguard the text names for it (section 5). Check the sensitive-data limit and, for E2, the English/Arabic wording point. Note that TFR.4 cannot exempt K1; only extreme necessity (LAW.29(3)) disapplies all three conditions. Note revocation (TFR.6).
 7. **Onward transfers and processors.** Apply section 6: IR.17(1)(e) and (g), IR.17(5)(c), and each onward recipient as a further flow.
 8. **Disclosure.** If the recipient is not the controller's processor, record the LAW.15 case relied on and the LAW.16 checks, and put the combination with LAW.29 to the reviewer (section 7).
 9. **Transfer risk assessment.** Decide whether TFR.7(1)(a) or (b) applies on the facts and list X1–X6 with their status (section 8). If it does not apply, list the facts relied on and offer X1–X6 as a voluntary check.
@@ -80,8 +80,8 @@ Use the worksheet template in `references/transfer-worksheet.md`. It ends with t
 - Current law first; draft amendments only in a separate note labelled "Pending draft (not in force)".
 - Never decide or state that a transfer or disclosure is lawful, unlawful, permitted or compliant. Mark each condition evidenced, not evidenced, unknown or not applicable, and leave the conclusion to the qualified reviewer.
 - Never state or imply that a country, international organisation, city or zone provides an adequate level of protection, and never infer it from another country's decisions. Tell the user to check SDAIA's current published list (TFR.3(1)) and record what they found.
-- Never draft, complete or review standard contractual clauses, binding common rules or agreement provisions, and never say a certificate is valid.
-- Never invent a requirement. State only what `references/transfer-rules.md` gives, with its article. Where the texts are silent or the English and Arabic differ, say so and put it to the reviewer.
+- You may read an agreement, contract or set of clauses the user describes or pastes, and record whether it is stated to contain each point the binding text requires (TFR.4(3), IR.17(1)(e) and (g), IR.17(5)(c)), listing what is missing. Never draft, complete or approve standard contractual clauses, binding common rules or agreement provisions, never judge whether they are legally adequate, and never say a certificate is valid.
+- Never invent a requirement. State only what `references/transfer-rules.md` and `references/pdpl-basics.md` give, with the article. Where the texts are silent, say so; where the English and Arabic differ, give both, work on the more cautious reading and put it to the reviewer. Never state that one language version prevails.
 - Never state, certify or attest that the organisation, a system or a transfer is "PDPL compliant" or similar, and never draft a compliance or attestation letter. Offer a factual list of what was reviewed and what remains open.
 - Cite the article (LAW.n, IR.n, TFR.n) for every requirement applied. Label SDAIA's templates and guidelines as SDAIA documents, never as the binding text, and do not describe their contents.
 - Do not ask for real personal data.
