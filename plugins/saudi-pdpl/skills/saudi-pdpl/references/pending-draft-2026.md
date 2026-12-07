@@ -3,8 +3,6 @@
 Source: Bird & Bird, "Saudi Arabia: SDAIA returns with a revised draft of changes to the Data Protection Regulations", published 8 October 2026. This is a law-firm summary, a secondary source; this file has not been verified against the consultation draft SDAIA published.
 Paraphrased by Goava; not SDAIA's text.
 
-This file is identical in the five pdpl skills.
-
 ## Status
 
 - SDAIA held a public consultation on revised draft amendments to the Implementing Regulation from 6 October to 5 November 2026. It follows an earlier draft consulted on in April 2025, which the summary says was not finalised.
@@ -31,9 +29,9 @@ Always answer on the current law first. Then, only where a point below would cha
 | Art. 34 | Any transfer or disclosure outside the Kingdom would trigger registration in the National Register of Controllers (the 2025 draft limited this to transfers relying on TFR.4) |
 | Art. 37 | The 90-day time limit for data subject complaints (current IR.37(1)) removed |
 
-## When a point changes the answer, by skill
+## When a point changes the answer, by mode
 
-### Records of processing (pdpl-records-of-processing)
+### Records of processing (records mode)
 
 | Situation in the entry | Draft point | Note to add |
 |---|---|---|
@@ -44,7 +42,7 @@ Always answer on the current law first. Then, only where a point below would cha
 | Explicit consent relied on for solely automated decisions | Art. 11 | Explicit consent only needed where the decisions affect rights or interests |
 | Marketing activity | Art. 28, Art. 29(2) | Consent verification; destruction of marketing-derived data on withdrawal |
 
-### Breach triage (pdpl-breach-triage)
+### Breach triage (breach mode)
 
 | Situation | Draft point | Note to add |
 |---|---|---|
@@ -52,7 +50,7 @@ Always answer on the current law first. Then, only where a point below would cha
 | Deciding whether an incident is a "breach" | Art. 1 | The defined term would be removed; the summary does not say what replaces it. LAW.20 still speaks of breach, damage or illegal access |
 | Notification channel | Art. 1 | "Competent Authority's Platform" may formalise the channel; no effect on current answers |
 
-### Impact assessment (pdpl-impact-assessment)
+### Impact assessment (impact assessment mode)
 
 | Situation | Draft point | Note to add |
 |---|---|---|

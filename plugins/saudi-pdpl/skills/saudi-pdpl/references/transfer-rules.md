@@ -122,3 +122,16 @@ Every point below is marked with what kind of text it rests on:
 ## 10. Pending draft (not in force)
 
 Use `pending-draft-2026.md`, "All reported changes": draft Art. 34 (registration in the National Register for any transfer or disclosure outside the Kingdom) and draft Art. 23(2) (storage within the Kingdom). Add the note only where it would change the answer.
+
+## 11. Short list for records mode and impact assessment mode
+
+[Goava method] Records mode and impact assessment mode do not assess a transfer in full; they list what is still to be checked and never decide whether it is lawful. For each transfer or disclosure outside the Kingdom, list these points, each with the codes and articles of the section named, and mark each one unverified (records mode), or verified or unverified (impact assessment mode), unless the user evidences it:
+
+1. **Purpose** (LAW.29(1), TFR.2): P1–P6, section 2.
+2. **Conditions** (LAW.29(2)): K1–K3, section 3; for K2, only what the user found on SDAIA's current list (TFR.3).
+3. **Exemptions with safeguards** (TFR.4): E1–E5 and the safeguard the text names for each, section 5.
+4. **Onward transfers** (TFR.5): section 6.
+5. **Transfer risk assessment** (TFR.7(1)): section 8.
+6. **Extreme necessity** (LAW.29(3)): section 4.
+
+Records mode puts them in "Transfers to follow up": recipient, country, data categories, purpose claimed, mechanism claimed (if any), and which of points 1–5 are unverified. For the full worksheet, offer transfers mode.
