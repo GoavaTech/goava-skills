@@ -2,7 +2,7 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [0.3.0] — (in progress)
+## [0.3.0] — 2026-12-07
 
 ### Changed
 - The three NDI skills `ndi-evidence-check`, `ndi-evidence-plan` and `ndi-gap-assessment` are merged into one skill, `saudi-ndi` (in the `saudi-ndi` plugin), with three modes: check an evidence document, plan the evidence for target levels, and run an internal gap assessment. `SKILL.md` holds the rules the three shared and how to choose the mode; each mode's inputs, method, output template and rules are in `references/mode-check.md`, `references/mode-plan.md` and `references/mode-gap.md`, moved from the old `SKILL.md` files. Where the old skills stated a shared rule in different words, the strictest wording is kept.
