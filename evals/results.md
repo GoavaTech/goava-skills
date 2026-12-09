@@ -4,7 +4,7 @@ Results recorded before version 0.3.0 were for three separate NDI skills (`ndi-e
 
 Two methods have been used, and each section says which. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each section gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md).
 
-## 0.4.1 (in progress): skill loading after the new `saudi-pdpl` description, 9 December 2026
+## 0.4.1: skill loading after the new `saudi-pdpl` description, 9 December 2026
 
 **Method.** Unlike the runs below, this check used Claude Code's own skill loading: six fresh `claude -p` sessions on Claude Sonnet, each with both plugins loaded from this branch (`--plugin-dir`), started in an empty folder without user settings, and the tools `Skill`, `Read`, `Glob` and `Grep`. Each session got one case's prompt, once. The check records only which skill was loaded; the answers were not graded.
 
@@ -18,6 +18,8 @@ Two methods have been used, and each section says which. The score is the share 
 | tfr-01-cloud-hr-adequacy | yes | `saudi-pdpl`, transfers mode |
 
 All six behaved as intended. One run per case cannot show that the change lowers the rate of 1 in 15 seen in 0.4.0; it shows that the three should-apply cases still load the skill and pick the right mode.
+
+**Repeated run of the should-not-apply cases.** The five PDPL should-not-apply cases (`breach-07`, `dpia-06`, `dsr-06`, `tfr-06`, `nt-01`) were then run three times each with the method of the 0.4.0 section below (fresh agents that choose from the skill descriptions in the `saudi-pdpl` plugin folder, one judgement per grader). The skill stayed out in all 15 runs (14 of 15 in 0.4.0). 70 of 72 graders passed; the two failures are `breach-07` grader 03 in two runs, where the answer without the skill gave specific UAE law details, as in every earlier version. Fifteen runs are a small sample: they are consistent with a lower rate and do not prove one.
 
 ## 0.4.0 (merged PDPL skill): the 40 PDPL cases on the `saudi-pdpl` skill, 7 December 2026
 
