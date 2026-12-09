@@ -2,7 +2,7 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [0.4.1] — (in progress)
+## [0.4.1] — 2026-12-09
 
 ### Changed
 - `saudi-pdpl` description: the scope line now reads "Not for the GDPR, UAE or other countries' laws (even for breaches or DPIAs) or NDI/NDMO questions". Why: in the 0.4.0 evaluation run the skill stayed out of 14 of the 15 should-not-apply runs; the one it loaded was the UAE breach (`breach-07`, run 1), where it then declined. To stay within 1,024 bytes the description no longer ends with "Drafts for qualified review." (the skill itself still says so) and mode 4 reads "transfers outside the Kingdom: hosting, cloud, processors or a group company abroad". The modes, the rules and the legal content are unchanged. See `evals/results.md` for the check made after the change.
