@@ -199,7 +199,7 @@ The skills draft; people decide. They never submit, send or publish anything the
 ## Licence
 
 - Goava's own content: [CC BY 4.0](LICENSE), except the material listed under "Material excluded from the licence" in [NOTICE](NOTICE). The skills contain no code. When you reuse it, credit it as: "Based on ndi-pdpl-skills by Goava (https://goava.sa), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes were made." (Leave out "Changes were made." if you made none.)
-- Not covered by the licence: SDAIA and NDMO material, including the NDI acceptance evidence and criteria restated in the NDI reference files; the laws and regulations; and names, marks and the plugin icons, which carry Goava's logo. See [NOTICE](NOTICE).
+- Not covered by the licence: SDAIA and NDMO material, including the NDI acceptance evidence and criteria restated in the NDI reference files; the laws and regulations; and names and marks. See [NOTICE](NOTICE).
 
 See also [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and [CHANGELOG.md](CHANGELOG.md).
 
