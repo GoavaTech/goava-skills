@@ -1,7 +1,7 @@
 {
   "name": "saudi-pdpl",
   "displayName": "Saudi PDPL records, breaches, DPIAs, transfers and requests",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "One skill with five modes for the Saudi Personal Data Protection Law (PDPL): records of processing, breach triage with the 72-hour clock, data protection impact assessments, transfers outside the Kingdom and data subject requests. Drafts for review by a qualified person; not legal advice; independent of SDAIA.",
   "author": {
     "name": "Goava",
