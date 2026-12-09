@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Agent skills for Saudi data governance practitioners: SDAIA National Data Index (NDI) evidence and self-assessment, and Personal Data Protection Law (PDPL) records, breaches, impact assessments, transfers outside the Kingdom and data subject requests. Independent; not affiliated with SDAIA.",
-    "version": "0.4.0"
+    "version": "0.4.1"
   },
   "plugins": [
     {
       "name": "saudi-ndi",
       "source": "./plugins/saudi-ndi",
       "description": "National Data Index (NDI v2.0) skill with three modes: check a draft evidence file, plan the evidence for target levels, and run an internal gap assessment. Outputs are internal estimates, never NDI scores. SDAIA material is excluded from the licence (see NOTICE).",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "license": "CC-BY-4.0",
       "keywords": ["ndi", "nudhee", "sdaia", "ndmo", "data-governance", "saudi-arabia", "evidence", "maturity-assessment"],
       "category": "compliance"
@@ -22,7 +22,7 @@
       "name": "saudi-pdpl",
       "source": "./plugins/saudi-pdpl",
       "description": "Saudi Personal Data Protection Law (PDPL) skill with five modes: records of processing activities, personal data breach triage and notices, data protection impact assessments, transfers outside the Kingdom, and data subject requests. Drafts for review by a qualified person.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "license": "CC-BY-4.0",
       "keywords": ["pdpl", "saudi-arabia", "privacy", "data-protection", "ropa", "breach-notification", "dpia", "data-transfers", "data-subject-rights", "sdaia"],
       "category": "compliance"

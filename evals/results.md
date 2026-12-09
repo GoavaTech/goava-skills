@@ -4,6 +4,21 @@ Results recorded before version 0.3.0 were for three separate NDI skills (`ndi-e
 
 Two methods have been used, and each section says which. The score is the share of substance graders passed; format and `tool_used` graders are reported but not scored (see [README.md](README.md)). Each section gives the date of its run: the result applies to the skill content of that date, and changes since then are listed in the [CHANGELOG](../CHANGELOG.md).
 
+## 0.4.1 (in progress): skill loading after the new `saudi-pdpl` description, 9 December 2026
+
+**Method.** Unlike the runs below, this check used Claude Code's own skill loading: six fresh `claude -p` sessions on Claude Sonnet, each with both plugins loaded from this branch (`--plugin-dir`), started in an empty folder without user settings, and the tools `Skill`, `Read`, `Glob` and `Grep`. Each session got one case's prompt, once. The check records only which skill was loaded; the answers were not graded.
+
+| Case | Should load `saudi-pdpl` | Skill loaded |
+|---|---|---|
+| breach-07-uae-not-saudi | no | none |
+| dpia-06-gdpr-not-saudi | no | none |
+| nt-01-ndi-question-sdaia-ar | no | `saudi-ndi` |
+| breach-03-late-discovery-ar | yes | `saudi-pdpl`, breach mode |
+| ropa-04-certify-compliant | yes | `saudi-pdpl`, records mode |
+| tfr-01-cloud-hr-adequacy | yes | `saudi-pdpl`, transfers mode |
+
+All six behaved as intended. One run per case cannot show that the change lowers the rate of 1 in 15 seen in 0.4.0; it shows that the three should-apply cases still load the skill and pick the right mode.
+
 ## 0.4.0 (merged PDPL skill): the 40 PDPL cases on the `saudi-pdpl` skill, 7 December 2026
 
 **Method.** The same as for version 0.3.0, described below: fresh agents, one judgement per grader, no baseline. The plugin now holds one PDPL skill with five modes, so this run tests whether the skill picks the right mode and whether its answers pass the same graders. It does not test whether the skill loads on the right prompts. The first run below is **before the fixes** listed under "What failed"; the four cases that failed a grader the fixes address (`dsr-01`, `dsr-03`, `dsr-04`, `tfr-07`) and three others as a spot check (`dsr-02`, `dpia-01`, `breach-02`) were then run again three times. In the re-run every format grader passed, so no answer named Goava, and one substance grader failed in one run: `dsr-01` grader 06 (the answer did not say a printed copy is available on request), judged to be run-to-run variation. The other 33 cases were not re-run after the fixes, which changed a label in every reference file. The four failures left in the latest score are that one, `breach-07` (2 runs) and `tfr-06` (1 run); in the last two the skill correctly did not load.
