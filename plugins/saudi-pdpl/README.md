@@ -40,6 +40,6 @@ The plugin is Markdown only: the skill's instructions and reference files. It ru
 
 Every output is a draft for review by a qualified person. It is not legal advice and not SDAIA's position, and the skill does not certify that an organisation complies with the PDPL. Breach deadlines run in real time: do not wait for the skill's output to start your incident process. The skill is independent of SDAIA and NDMO and are not affiliated with or endorsed by them. Full text: [DISCLAIMER.md](https://github.com/GoavaTech/ndi-pdpl-skills/blob/main/DISCLAIMER.md); other ways to install, including a zip of the skill for Claude.ai: [repository README](https://github.com/GoavaTech/ndi-pdpl-skills/blob/main/README.md).
 
-Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); the laws, SDAIA material, Goava's name and the plugin icon are excluded ([NOTICE](NOTICE)). Report a problem: [issues](https://github.com/GoavaTech/ndi-pdpl-skills/issues).
+Licence: CC BY 4.0 for Goava's content ([LICENSE](LICENSE)); the laws, SDAIA material and Goava's name are excluded ([NOTICE](NOTICE)). Report a problem: [issues](https://github.com/GoavaTech/ndi-pdpl-skills/issues).
 
 Maintained by Goava (غوافا) — [goava.sa](https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills)

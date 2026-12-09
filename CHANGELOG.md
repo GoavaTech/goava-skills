@@ -8,6 +8,7 @@ All notable changes are recorded here. Versions follow [Semantic Versioning](htt
 - `saudi-pdpl` description: the scope line now reads "Not for the GDPR, UAE or other countries' laws (even for breaches or DPIAs) or NDI/NDMO questions". Why: in the 0.4.0 evaluation run the skill stayed out of 14 of the 15 should-not-apply runs; the one it loaded was the UAE breach (`breach-07`, run 1), where it then declined. To stay within 1,024 bytes the description no longer ends with "Drafts for qualified review." (the skill itself still says so) and mode 4 reads "transfers outside the Kingdom: hosting, cloud, processors or a group company abroad". The modes, the rules and the legal content are unchanged. See `evals/results.md` for the check made after the change.
 
 ### Fixed
+- NOTICE no longer mentions plugin icons, since neither plugin has one: point 3 of "Material excluded from the licence" now covers names and marks only. The licence terms are otherwise unchanged. The README and both plugin READMEs no longer list the plugin icons as excluded.
 - SECURITY.md named 0.3.1 as the current release; it is 0.4.0.
 
 ## [0.4.0] — 2026-12-07
