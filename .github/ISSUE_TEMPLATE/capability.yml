@@ -1,0 +1,28 @@
+name: Request a capability
+description: A task a data management office or privacy team does repeatedly that the skills do not cover
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A new capability goes in as a mode or a reference file in an existing skill, and only if it is a task done repeatedly, the official texts cover it so every requirement can be cited, and it comes with evaluation cases. See "Adding a capability" in the README.
+  - type: textarea
+    id: task
+    attributes:
+      label: The task
+      description: Who does it, how often, and what they need at the end.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official texts that govern it
+      description: NDI questions or specifications, articles of the Law or a regulation, or SDAIA guidelines, with versions.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: An example request
+      description: What a user would type, in English or Arabic. No personal data.

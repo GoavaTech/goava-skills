@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/GoavaTech/ndi-pdpl-skills/security/advisories/new
+    about: Security issues, harmful instructions in a skill, or personal data in the repository. Please do not open a public issue for these (see SECURITY.md).
+  - name: About Goava, the maintainer
+    url: https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills
+    about: Goava («غوافا») maintains these skills. For anything that is not about the skills, write to info@goava.sa.

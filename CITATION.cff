@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use or adapt these skills, please cite them as below. The licence asks you to credit Goava: see NOTICE."
+title: "ndi-pdpl-skills: Agent Skills for SDAIA's National Data Index (NDI) and the Saudi Personal Data Protection Law (PDPL)"
+type: software
+authors:
+  - name: "Goava"
+    alias: "غوافا"
+    website: "https://goava.sa"
+    email: "info@goava.sa"
+    country: SA
+repository-code: "https://github.com/GoavaTech/ndi-pdpl-skills"
+url: "https://github.com/GoavaTech/ndi-pdpl-skills"
+license: CC-BY-4.0
+abstract: >-
+  Two open agent skills in the Agent Skills format, in Arabic and English.
+  saudi-ndi checks NDI v2.0 evidence documents, plans evidence for target
+  levels and runs an internal gap assessment. saudi-pdpl drafts records of
+  processing, triages personal data breaches, drafts impact assessments,
+  assesses transfers outside the Kingdom and handles data subject requests.
+  Independent; not affiliated with or endorsed by SDAIA or NDMO. Outputs are
+  drafts for review by a qualified person.
+keywords:
+  - agent-skills
+  - ndi
+  - pdpl
+  - sdaia
+  - ndmo
+  - data-governance
+  - privacy
+  - saudi-arabia
+  - arabic

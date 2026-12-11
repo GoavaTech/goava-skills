@@ -2,6 +2,19 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.2] — unreleased
+
+Documentation and repository files only. The skills, their reference files and the evaluation cases are unchanged.
+
+### Added
+- README: a one-line summary under the title with badges (latest release, licence, check workflow); an "At a glance" table (what the skills are, for whom, languages, agents, what they are made of, licence, maintainer, independence); a quick start table with the install command for each supported agent; a section per skill listing its modes; a worked example of what check mode returns, taken from its output template; a short Arabic summary («بالعربية»); and an "About Goava" section with links to goava.sa and the announcement post.
+- Issue forms for corrections to a rule or citation, wrong or unsafe answers and capability requests, each warning not to paste personal data; a link to private security reporting; a pull request template with the checks from CONTRIBUTING.md.
+- `CITATION.cff`, so that GitHub offers "Cite this repository" with Goava as the author.
+
+### Changed
+- SECURITY.md gives info@goava.sa as the email for security reports, and names 0.4.2 as the current release (it named 0.4.0).
+- CONTRIBUTING.md points to the issue forms, and no longer mentions an Arabic version line in the README.
+
 ## [0.4.1] — 2026-12-09
 
 ### Changed

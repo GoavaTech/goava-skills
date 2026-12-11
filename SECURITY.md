@@ -20,10 +20,14 @@ Pull requests that add any of the above will be declined, unless the maintainers
 Report a security issue, a harmful or wrong instruction in a skill, or content that should not be here (for example copied third-party text or personal data):
 
 - through GitHub's private vulnerability reporting on this repository (the **Security** tab, then **Report a vulnerability**), or
-- by email to **security@goava.sa**, with the subject "ndi-pdpl-skills security".
+- by email to **info@goava.sa**, with the subject "ndi-pdpl-skills security".
 
 Please do not open a public issue for a security problem. Include the file, the line or section, and what happens. We acknowledge reports within five working days.
 
 ## Supported versions
 
-Only the latest release is supported. The current release is 0.4.0.
+Only the latest release is supported. The current release is 0.4.2.
+
+---
+
+Maintained by Goava (غوافا) — [goava.sa](https://goava.sa/?utm_source=github&utm_medium=skills&utm_campaign=ndi-pdpl-skills)

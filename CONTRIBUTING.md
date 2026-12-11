@@ -11,6 +11,8 @@ Thank you for helping. Corrections from practitioners are the most valuable cont
 5. **Language.** British English; formal Modern Standard Arabic. Arabic NDI terms come only from SDAIA's Arabic edition, never from your own translation.
 6. **No promotion.** No product claims, prices, customer or partner names.
 
+To report a wrong rule or citation, a wrong answer, or to ask for a capability, use the [issue forms](https://github.com/GoavaTech/ndi-pdpl-skills/issues/new/choose). Issues are public: never paste personal data or confidential documents.
+
 ## One skill per plugin
 
 Each plugin holds one skill named after it: `saudi-ndi` and `saudi-pdpl`. Each skill's reference files, including its mode files, exist once, in `plugins/<plugin>/skills/<plugin>/references/`, and are edited there. A new capability goes in as a mode or a reference file, not as a new skill; see "Adding a capability" in the [README](README.md#adding-a-capability) for the conditions.
@@ -40,7 +42,7 @@ Installs follow `main`, so users only see that something changed when the versio
 
 - bumps `version` in the three manifests: `.claude-plugin/marketplace.json` (three times: `metadata.version` and each plugin entry) and both `plugins/*/.claude-plugin/plugin.json` files, plus `metadata.version` in each `SKILL.md`;
 - adds a CHANGELOG.md entry for the new version;
-- updates the README lines that name the current version (English and Arabic) and the current release in SECURITY.md.
+- updates the README line that names the current version ("What version … contains") and the current release in SECURITY.md.
 
 Use a patch version (0.1.x) for corrections and packaging, a minor version for new modes or new source editions.
 

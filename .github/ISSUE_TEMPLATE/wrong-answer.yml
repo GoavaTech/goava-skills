@@ -1,0 +1,47 @@
+name: Wrong or unsafe answer
+description: A skill gave a wrong answer, picked the wrong mode, loaded when it should not have, or said something it must not say
+title: "[Answer] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Use a made-up or redacted example: no personal data, no names of people or organisations, no confidential documents.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - saudi-ndi
+        - saudi-pdpl
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent, model and skill version
+      description: For example "Claude Code 2.x, Claude Opus, saudi-pdpl 0.4.2" or "Claude.ai, uploaded zip 0.4.1"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What you asked
+      description: The request, redacted.
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What the skill answered
+      description: The part that is wrong, quoted or summarised.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have answered, and why
+      description: Cite the NDI question and page or the article of the Law or Regulation where you can.
+    validations:
+      required: true

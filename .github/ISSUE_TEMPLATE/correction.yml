@@ -1,0 +1,46 @@
+name: Correction to a rule or citation
+description: A wrong page, article or question ID, a misread criterion, or a rule that has changed
+title: "[Correction] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Corrections from practitioners are the most valuable contribution. Do not paste personal data, confidential documents or anything your organisation has not cleared for publication: this issue is public.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - saudi-ndi
+        - saudi-pdpl
+        - Both, or the documentation
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: File and section
+      description: For example plugins/saudi-ndi/skills/saudi-ndi/references/questions-dq.md, DQ.MQ.2 Level 3
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What the skill says now
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What the source says
+      description: Quote the source briefly.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Document, version or date, and page or article. For example "SDAIA, NDI v2.0 (November 2026), English edition, p. 41" or "Implementing Regulation, Art. 24(1)".
+    validations:
+      required: true
